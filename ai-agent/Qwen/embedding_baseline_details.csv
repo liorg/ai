@@ -1,0 +1,61 @@
+question_id,chapter,intent,language,query,latency_ms,k,found,precision,recall,hit,rr,ndcg
+Q001,09-schedules,how_to,en,How do I run a schedule immediately?,2634.889897999983,5,2,0.4,0.4,1,1.0,0.5941097337931843
+Q001,09-schedules,how_to,en,How do I run a schedule immediately?,2634.889897999983,10,4,0.4,0.8,1,1.0,0.7943614249596437
+Q001,09-schedules,how_to,en,How do I run a schedule immediately?,2634.889897999983,20,4,0.2,0.8,1,1.0,0.7943614249596437
+Q001,09-schedules,how_to,he,איך מריצים תזמון עכשיו?,2701.964007000015,5,2,0.4,0.4,1,1.0,0.5309719078307141
+Q001,09-schedules,how_to,he,איך מריצים תזמון עכשיו?,2701.964007000015,10,2,0.2,0.4,1,1.0,0.5189444128431752
+Q001,09-schedules,how_to,he,איך מריצים תזמון עכשיו?,2701.964007000015,20,4,0.2,0.8,1,1.0,0.6725653880492166
+Q002,02-signing-in,how_to,en,Can I sign in without entering a password?,2591.2569170000097,5,1,0.2,1.0,1,1.0,0.938506417451168
+Q002,02-signing-in,how_to,en,Can I sign in without entering a password?,2591.2569170000097,10,1,0.1,1.0,1,1.0,0.9773045483349287
+Q002,02-signing-in,how_to,en,Can I sign in without entering a password?,2591.2569170000097,20,1,0.05,1.0,1,1.0,0.9773045483349287
+Q002,02-signing-in,how_to,he,אפשר להתחבר בלי להזין סיסמה?,3584.6438519999992,5,0,0.0,0.0,0,0.0,0.052967688951465995
+Q002,02-signing-in,how_to,he,אפשר להתחבר בלי להזין סיסמה?,3584.6438519999992,10,1,0.1,1.0,1,0.16666666666666666,0.39842820474402785
+Q002,02-signing-in,how_to,he,אפשר להתחבר בלי להזין סיסמה?,3584.6438519999992,20,1,0.05,1.0,1,0.16666666666666666,0.39842820474402785
+Q003,02-signing-in,how_to,en,How do I reset a forgotten password?,3347.511455000131,5,2,0.4,1.0,1,1.0,1.0
+Q003,02-signing-in,how_to,en,How do I reset a forgotten password?,3347.511455000131,10,2,0.2,1.0,1,1.0,1.0
+Q003,02-signing-in,how_to,en,How do I reset a forgotten password?,3347.511455000131,20,2,0.1,1.0,1,1.0,1.0
+Q003,02-signing-in,how_to,he,איך מאפסים סיסמה ששכחתי?,2841.2735009999324,5,1,0.2,0.5,1,1.0,0.38656565720663316
+Q003,02-signing-in,how_to,he,איך מאפסים סיסמה ששכחתי?,2841.2735009999324,10,2,0.2,1.0,1,1.0,0.6520299661084721
+Q003,02-signing-in,how_to,he,איך מאפסים סיסמה ששכחתי?,2841.2735009999324,20,2,0.1,1.0,1,1.0,0.6520299661084721
+Q004,03-phones,explain,en,What is the difference between a linked phone and Cloud API?,2919.5229200001904,5,2,0.4,0.5,1,1.0,0.7610549474692551
+Q004,03-phones,explain,en,What is the difference between a linked phone and Cloud API?,2919.5229200001904,10,2,0.2,0.5,1,1.0,0.7610549474692551
+Q004,03-phones,explain,en,What is the difference between a linked phone and Cloud API?,2919.5229200001904,20,3,0.15,0.75,1,1.0,0.825240794436699
+Q004,03-phones,explain,he,מה ההבדל בין טלפון מקושר ל-Cloud API?,2943.054370000027,5,2,0.4,0.5,1,1.0,0.7610549474692551
+Q004,03-phones,explain,he,מה ההבדל בין טלפון מקושר ל-Cloud API?,2943.054370000027,10,3,0.3,0.75,1,1.0,0.8383424084064495
+Q004,03-phones,explain,he,מה ההבדל בין טלפון מקושר ל-Cloud API?,2943.054370000027,20,3,0.15,0.75,1,1.0,0.8383424084064495
+Q005,03-phones,troubleshoot,en,Why is the Add Phone button greyed out?,3617.5230390001616,5,3,0.6,1.0,1,1.0,0.8075900978365448
+Q005,03-phones,troubleshoot,en,Why is the Add Phone button greyed out?,3617.5230390001616,10,3,0.3,1.0,1,1.0,0.8075900978365448
+Q005,03-phones,troubleshoot,en,Why is the Add Phone button greyed out?,3617.5230390001616,20,3,0.15,1.0,1,1.0,0.8075900978365448
+Q005,03-phones,troubleshoot,he,למה כפתור הוספת טלפון מושבת?,3572.0764560001044,5,2,0.4,0.6666666666666666,1,1.0,0.7753439004794501
+Q005,03-phones,troubleshoot,he,למה כפתור הוספת טלפון מושבת?,3572.0764560001044,10,3,0.3,1.0,1,1.0,0.8580769068440552
+Q005,03-phones,troubleshoot,he,למה כפתור הוספת טלפון מושבת?,3572.0764560001044,20,3,0.15,1.0,1,1.0,0.8580769068440552
+Q006,05-scenarios,how_to,en,How can I export a scenario to a file?,2675.2584799999113,5,3,0.6,1.0,1,1.0,0.9602089972579939
+Q006,05-scenarios,how_to,en,How can I export a scenario to a file?,2675.2584799999113,10,3,0.3,1.0,1,1.0,0.9869162305192769
+Q006,05-scenarios,how_to,en,How can I export a scenario to a file?,2675.2584799999113,20,3,0.15,1.0,1,1.0,0.9869162305192767
+Q006,05-scenarios,how_to,he,איך מייצאים תרחיש לקובץ?,2837.2615679998034,5,0,0.0,0.0,0,0.0,0.0
+Q006,05-scenarios,how_to,he,איך מייצאים תרחיש לקובץ?,2837.2615679998034,10,1,0.1,0.3333333333333333,1,0.1111111111111111,0.08343815207734356
+Q006,05-scenarios,how_to,he,איך מייצאים תרחיש לקובץ?,2837.2615679998034,20,1,0.05,0.3333333333333333,1,0.1111111111111111,0.08343815207734356
+Q007,05-scenarios,explain,en,What happens if I override a published scenario during import?,2774.79250600004,5,2,0.4,0.5,1,1.0,0.811707273259134
+Q007,05-scenarios,explain,en,What happens if I override a published scenario during import?,2774.79250600004,10,3,0.3,0.75,1,1.0,0.8849236454108328
+Q007,05-scenarios,explain,en,What happens if I override a published scenario during import?,2774.79250600004,20,4,0.2,1.0,1,1.0,0.9375343693881849
+Q007,05-scenarios,explain,he,מה קורה אם אני דורס תרחיש מפורסם בזמן ייבוא?,4607.763401000057,5,0,0.0,0.0,0,0.0,0.0
+Q007,05-scenarios,explain,he,מה קורה אם אני דורס תרחיש מפורסם בזמן ייבוא?,4607.763401000057,10,0,0.0,0.0,0,0.0,0.0
+Q007,05-scenarios,explain,he,מה קורה אם אני דורס תרחיש מפורסם בזמן ייבוא?,4607.763401000057,20,0,0.0,0.0,0,0.0,0.0
+Q008,05-scenarios,explain,en,What is the difference between saving and publishing a scenario?,2939.514933000055,5,3,0.6,1.0,1,1.0,1.0
+Q008,05-scenarios,explain,en,What is the difference between saving and publishing a scenario?,2939.514933000055,10,3,0.3,1.0,1,1.0,1.0
+Q008,05-scenarios,explain,en,What is the difference between saving and publishing a scenario?,2939.514933000055,20,3,0.15,1.0,1,1.0,1.0
+Q008,05-scenarios,explain,he,מה ההבדל בין שמירה לפרסום של תרחיש?,3091.053380999938,5,2,0.4,0.6666666666666666,1,1.0,0.7852134991855584
+Q008,05-scenarios,explain,he,מה ההבדל בין שמירה לפרסום של תרחיש?,3091.053380999938,10,2,0.2,0.6666666666666666,1,1.0,0.7852134991855584
+Q008,05-scenarios,explain,he,מה ההבדל בין שמירה לפרסום של תרחיש?,3091.053380999938,20,2,0.1,0.6666666666666666,1,1.0,0.7852134991855584
+Q009,09-schedules,how_to,en,Where can I check whether a scheduled call ran last night?,2857.5240199998007,5,3,0.6,0.75,1,1.0,0.8525321426132367
+Q009,09-schedules,how_to,en,Where can I check whether a scheduled call ran last night?,2857.5240199998007,10,3,0.3,0.75,1,1.0,0.8525321426132367
+Q009,09-schedules,how_to,en,Where can I check whether a scheduled call ran last night?,2857.5240199998007,20,3,0.15,0.75,1,1.0,0.8525321426132367
+Q009,09-schedules,how_to,he,איפה בודקים אם שיחה מתוזמנת התבצעה אתמול בלילה?,4465.068734999932,5,0,0.0,0.0,0,0.0,0.0
+Q009,09-schedules,how_to,he,איפה בודקים אם שיחה מתוזמנת התבצעה אתמול בלילה?,4465.068734999932,10,0,0.0,0.0,0,0.0,0.0
+Q009,09-schedules,how_to,he,איפה בודקים אם שיחה מתוזמנת התבצעה אתמול בלילה?,4465.068734999932,20,0,0.0,0.0,0,0.0,0.0
+Q010,09-schedules,how_to,en,Which API endpoint runs an existing schedule immediately?,3285.962651999853,5,1,0.2,0.5,1,1.0,0.7911043622741993
+Q010,09-schedules,how_to,en,Which API endpoint runs an existing schedule immediately?,3285.962651999853,10,1,0.1,0.5,1,1.0,0.7911043622741993
+Q010,09-schedules,how_to,en,Which API endpoint runs an existing schedule immediately?,3285.962651999853,20,2,0.1,1.0,1,1.0,0.8638208607639049
+Q010,09-schedules,how_to,he,איזה endpoint ב-API מריץ תזמון קיים מיד?,2980.3641129999505,5,0,0.0,0.0,0,0.0,0.0
+Q010,09-schedules,how_to,he,איזה endpoint ב-API מריץ תזמון קיים מיד?,2980.3641129999505,10,0,0.0,0.0,0,0.0,0.0
+Q010,09-schedules,how_to,he,איזה endpoint ב-API מריץ תזמון קיים מיד?,2980.3641129999505,20,0,0.0,0.0,0,0.0,0.0

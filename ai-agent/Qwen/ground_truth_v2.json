@@ -1,0 +1,2072 @@
+[
+  {
+    "id": "Q001",
+    "chapter": "09-schedules",
+    "category": "ui_action",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I run a schedule immediately?",
+      "he": "איך מריצים תזמון עכשיו?"
+    },
+    "relevant": {
+      "record::run-schedule-now": 3,
+      "09-schedules.md::3::0": 3,
+      "record::09-schedules#running-one-now": 2,
+      "09-schedules.md::0::0": 2,
+      "operation::schedule_run": 1,
+      "16-troubleshooting.md::20::0": 2
+    }
+  },
+  {
+    "id": "Q002",
+    "chapter": "02-signing-in",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "Can I sign in without entering a password?",
+      "he": "אפשר להתחבר בלי להזין סיסמה?"
+    },
+    "relevant": {
+      "02-signing-in.md::2::0": 3,
+      "record::02-signing-in#signing-in": 1,
+      "02-signing-in.md::0::0": 1
+    }
+  },
+  {
+    "id": "Q003",
+    "chapter": "02-signing-in",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I reset a forgotten password?",
+      "he": "איך מאפסים סיסמה ששכחתי?"
+    },
+    "relevant": {
+      "02-signing-in.md::5::0": 3,
+      "record::02-signing-in#forgotten-password": 2,
+      "operation::auth_email_forgot_password": 1
+    }
+  },
+  {
+    "id": "Q004",
+    "chapter": "03-phones",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What is the difference between a linked phone and Cloud API?",
+      "he": "מה ההבדל בין טלפון מקושר ל-Cloud API?"
+    },
+    "relevant": {
+      "03-phones.md::4::0": 3,
+      "03-phones.md::8::0": 2,
+      "03-phones.md::9::0": 2,
+      "record::03-phones#two-kinds-of-phone": 2
+    }
+  },
+  {
+    "id": "Q005",
+    "chapter": "03-phones",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "en": "Why is the Add Phone button greyed out?",
+      "he": "למה כפתור הוספת טלפון מושבת?"
+    },
+    "relevant": {
+      "03-phones.md::7::0": 3,
+      "record::16-troubleshooting#add-phone-is-greyed-out": 2,
+      "16-troubleshooting.md::61::0": 3
+    }
+  },
+  {
+    "id": "Q006",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How can I export a scenario to a file?",
+      "he": "איך מייצאים תרחיש לקובץ?"
+    },
+    "relevant": {
+      "05-scenarios.md::7::0": 3,
+      "record::save-or-publish": 2,
+      "record::05-scenarios#export-and-import": 2,
+      "operation::scenario_io_export_metadata": 1
+    }
+  },
+  {
+    "id": "Q007",
+    "chapter": "05-scenarios",
+    "category": "edge_case",
+    "intent": "explain",
+    "queries": {
+      "en": "What happens if I override a published scenario during import?",
+      "he": "מה קורה אם אני דורס תרחיש מפורסם בזמן ייבוא?"
+    },
+    "relevant": {
+      "05-scenarios.md::8::0": 3,
+      "05-scenarios.md::10::0": 2,
+      "05-scenarios.md::12::0": 2,
+      "record::16-troubleshooting#importing-a-scenario-says-the-name-already-exists": 1,
+      "16-troubleshooting.md::37::0": 3
+    }
+  },
+  {
+    "id": "Q008",
+    "chapter": "05-scenarios",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What is the difference between saving and publishing a scenario?",
+      "he": "מה ההבדל בין שמירה לפרסום של תרחיש?"
+    },
+    "relevant": {
+      "05-scenarios.md::12::0": 3,
+      "record::05-scenarios#saving-vs-publishing": 2,
+      "record::save-or-publish": 2
+    }
+  },
+  {
+    "id": "Q009",
+    "chapter": "09-schedules",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "Where can I check whether a scheduled call ran last night?",
+      "he": "איפה בודקים אם שיחה מתוזמנת התבצעה אתמול בלילה?"
+    },
+    "relevant": {
+      "09-schedules.md::4::0": 3,
+      "09-schedules.md::5::0": 2,
+      "record::09-schedules#the-log": 2,
+      "operation::schedule_call_list": 1,
+      "16-troubleshooting.md::9::0": 2
+    }
+  },
+  {
+    "id": "Q010",
+    "chapter": "09-schedules",
+    "category": "api",
+    "intent": "how_to",
+    "queries": {
+      "en": "Which API endpoint runs an existing schedule immediately?",
+      "he": "איזה endpoint ב-API מריץ תזמון קיים מיד?"
+    },
+    "relevant": {
+      "operation::schedule_run": 3,
+      "09-schedules.md::3::0": 2,
+      "record::run-schedule-now": 1
+    }
+  },
+  {
+    "id": "Q011",
+    "chapter": "01-what-it-does",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What does ScenarioBot do?",
+      "he": "מה עושה מערכת ScenarioBot?"
+    },
+    "relevant": {
+      "01-what-it-does.md::3::0": 3,
+      "record::01-what-it-does#what-scenariobot-does": 1
+    }
+  },
+  {
+    "id": "Q012",
+    "chapter": "01-what-it-does",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What are the main uses of ScenarioBot?",
+      "he": "מהם השימושים המרכזיים במערכת?"
+    },
+    "relevant": {
+      "01-what-it-does.md::4::0": 3
+    }
+  },
+  {
+    "id": "Q013",
+    "chapter": "01-what-it-does",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What entities do I work with in ScenarioBot?",
+      "he": "עם אילו ישויות עובדים במערכת?"
+    },
+    "relevant": {
+      "01-what-it-does.md::5::0": 3,
+      "record::01-what-it-does#the-six-things-you-work-with": 1
+    }
+  },
+  {
+    "id": "Q014",
+    "chapter": "02-signing-in",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I sign in using GitHub?",
+      "he": "איך מתחברים באמצעות GitHub?"
+    },
+    "relevant": {
+      "02-signing-in.md::3::0": 3
+    }
+  },
+  {
+    "id": "Q015",
+    "chapter": "02-signing-in",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I register a new account?",
+      "he": "איך פותחים חשבון חדש?"
+    },
+    "relevant": {
+      "02-signing-in.md::4::0": 3,
+      "record::02-signing-in#new-accounts": 1
+    }
+  },
+  {
+    "id": "Q016",
+    "chapter": "02-signing-in",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I sign out?",
+      "he": "איך מתנתקים מהחשבון?"
+    },
+    "relevant": {
+      "02-signing-in.md::6::0": 3,
+      "record::02-signing-in#signing-out": 1
+    }
+  },
+  {
+    "id": "Q017",
+    "chapter": "03-phones",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I interpret a phone card?",
+      "he": "איך קוראים את הנתונים בכרטיס טלפון?"
+    },
+    "relevant": {
+      "03-phones.md::2::0": 3
+    }
+  },
+  {
+    "id": "Q018",
+    "chapter": "03-phones",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "Why is my phone card dimmed?",
+      "he": "למה כרטיס הטלפון שלי אפור?"
+    },
+    "relevant": {
+      "03-phones.md::3::0": 3
+    }
+  },
+  {
+    "id": "Q019",
+    "chapter": "03-phones",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I add a phone?",
+      "he": "איך מוסיפים טלפון?"
+    },
+    "relevant": {
+      "03-phones.md::5::0": 3,
+      "record::03-phones#adding-a-phone": 1
+    }
+  },
+  {
+    "id": "Q020",
+    "chapter": "03-phones",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I connect a phone after entering its details?",
+      "he": "איך מחברים טלפון אחרי הזנת הפרטים?"
+    },
+    "relevant": {
+      "03-phones.md::10::0": 3
+    }
+  },
+  {
+    "id": "Q021",
+    "chapter": "03-phones",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I reconnect a phone?",
+      "he": "איך מחברים מחדש טלפון?"
+    },
+    "relevant": {
+      "03-phones.md::12::0": 3,
+      "record::03-phones#reconnecting": 1
+    }
+  },
+  {
+    "id": "Q022",
+    "chapter": "03-phones",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What is removed when I delete a phone?",
+      "he": "מה נמחק כשמוחקים טלפון?"
+    },
+    "relevant": {
+      "03-phones.md::14::0": 3
+    }
+  },
+  {
+    "id": "Q023",
+    "chapter": "04-contacts",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "Why is adding an agent more than filling in a form?",
+      "he": "למה הוספת בוט דורשת יותר ממילוי טופס?"
+    },
+    "relevant": {
+      "04-contacts.md::1::0": 3
+    }
+  },
+  {
+    "id": "Q024",
+    "chapter": "04-contacts",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What details do I enter for a new agent?",
+      "he": "אילו פרטים מזינים לבוט חדש?"
+    },
+    "relevant": {
+      "04-contacts.md::2::0": 3
+    }
+  },
+  {
+    "id": "Q025",
+    "chapter": "04-contacts",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How does the PING stage work?",
+      "he": "איך עובד שלב PING?"
+    },
+    "relevant": {
+      "04-contacts.md::3::0": 3
+    }
+  },
+  {
+    "id": "Q026",
+    "chapter": "04-contacts",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I select the agent's reply during setup?",
+      "he": "איך בוחרים את תשובת הבוט בהגדרה?"
+    },
+    "relevant": {
+      "04-contacts.md::4::0": 3
+    }
+  },
+  {
+    "id": "Q027",
+    "chapter": "04-contacts",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What happens in the PONG stage?",
+      "he": "מה קורה בשלב PONG?"
+    },
+    "relevant": {
+      "04-contacts.md::5::0": 3
+    }
+  },
+  {
+    "id": "Q028",
+    "chapter": "04-contacts",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What does an inactive agent mean?",
+      "he": "מה המשמעות של בוט לא פעיל?"
+    },
+    "relevant": {
+      "04-contacts.md::9::0": 3
+    }
+  },
+  {
+    "id": "Q029",
+    "chapter": "04-contacts",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What does ignoring an agent mean?",
+      "he": "מה המשמעות של התעלמות מבוט?"
+    },
+    "relevant": {
+      "04-contacts.md::10::0": 3
+    }
+  },
+  {
+    "id": "Q030",
+    "chapter": "05-scenarios",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What are the three columns on the scenarios screen?",
+      "he": "מהן שלוש העמודות במסך התרחישים?"
+    },
+    "relevant": {
+      "05-scenarios.md::1::0": 3,
+      "record::05-scenarios#the-three-columns": 1
+    }
+  },
+  {
+    "id": "Q031",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I find an existing scenario?",
+      "he": "איך מוצאים תרחיש קיים?"
+    },
+    "relevant": {
+      "05-scenarios.md::3::0": 3,
+      "record::05-scenarios#finding-one": 1
+    }
+  },
+  {
+    "id": "Q032",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How does the scenario designer work?",
+      "he": "איך עובד עורך התרחישים?"
+    },
+    "relevant": {
+      "05-scenarios.md::4::0": 3,
+      "record::05-scenarios#the-designer": 1
+    }
+  },
+  {
+    "id": "Q033",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I navigate a long scenario?",
+      "he": "איך מנווטים בתרחיש ארוך?"
+    },
+    "relevant": {
+      "05-scenarios.md::5::0": 3
+    }
+  },
+  {
+    "id": "Q034",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I add a component without dragging?",
+      "he": "איך מוסיפים רכיב בלי לגרור אותו?"
+    },
+    "relevant": {
+      "05-scenarios.md::6::0": 3
+    }
+  },
+  {
+    "id": "Q035",
+    "chapter": "05-scenarios",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "How are templates matched during import?",
+      "he": "איך מתאימים תבניות בזמן ייבוא?"
+    },
+    "relevant": {
+      "05-scenarios.md::9::0": 3
+    }
+  },
+  {
+    "id": "Q036",
+    "chapter": "06-components",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What is the difference between EXPECT and SEND?",
+      "he": "מה ההבדל בין EXPECT ל-SEND?"
+    },
+    "relevant": {
+      "06-components.md::1::0": 3,
+      "record::06-components#expect-and-send-which-is-which": 1
+    }
+  },
+  {
+    "id": "Q037",
+    "chapter": "06-components",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How can a scenario receive email?",
+      "he": "איך תרחיש יכול לקבל מייל?"
+    },
+    "relevant": {
+      "06-components.md::3::0": 3
+    }
+  },
+  {
+    "id": "Q038",
+    "chapter": "06-components",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What matching modes are available?",
+      "he": "אילו מצבי התאמה קיימים?"
+    },
+    "relevant": {
+      "06-components.md::4::0": 3
+    }
+  },
+  {
+    "id": "Q039",
+    "chapter": "06-components",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How can I generate a matching pattern?",
+      "he": "איך מייצרים תבנית התאמה?"
+    },
+    "relevant": {
+      "06-components.md::5::0": 3
+    }
+  },
+  {
+    "id": "Q040",
+    "chapter": "06-components",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "Can I set a timeout for an individual step?",
+      "he": "אפשר להגדיר זמן המתנה לרכיב בודד?"
+    },
+    "relevant": {
+      "06-components.md::6::0": 3
+    }
+  },
+  {
+    "id": "Q041",
+    "chapter": "06-components",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What are the two input modes?",
+      "he": "מהם שני מצבי הקלט?"
+    },
+    "relevant": {
+      "06-components.md::8::0": 3
+    }
+  },
+  {
+    "id": "Q042",
+    "chapter": "06-components",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What happens when a reply does not match?",
+      "he": "מה קורה כשהתשובה לא מתאימה?"
+    },
+    "relevant": {
+      "06-components.md::10::0": 3,
+      "record::06-components#when-the-reply-is-wrong": 1
+    }
+  },
+  {
+    "id": "Q043",
+    "chapter": "06-components",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How does a SEND code card generate a reply?",
+      "he": "איך רכיב קוד SEND מייצר תשובה?"
+    },
+    "relevant": {
+      "06-components.md::12::0": 3
+    }
+  },
+  {
+    "id": "Q044",
+    "chapter": "06-components",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How does an EXPECT code card judge a reply?",
+      "he": "איך רכיב קוד EXPECT בודק תשובה?"
+    },
+    "relevant": {
+      "06-components.md::13::0": 3
+    }
+  },
+  {
+    "id": "Q045",
+    "chapter": "07-playback",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What is playback in the scenario designer?",
+      "he": "מהו Playback בעורך התרחישים?"
+    },
+    "relevant": {
+      "07-playback.md::1::0": 3,
+      "record::07-playback#what-it-is": 1
+    }
+  },
+  {
+    "id": "Q046",
+    "chapter": "07-playback",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "Why should I use playback?",
+      "he": "למה כדאי להשתמש ב-Playback?"
+    },
+    "relevant": {
+      "07-playback.md::2::0": 3,
+      "record::07-playback#why-use-it": 1
+    }
+  },
+  {
+    "id": "Q047",
+    "chapter": "07-playback",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "Does playback actually send messages?",
+      "he": "האם Playback באמת שולח הודעות?"
+    },
+    "relevant": {
+      "07-playback.md::3::0": 3
+    }
+  },
+  {
+    "id": "Q048",
+    "chapter": "07-playback",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I return to editing after playback?",
+      "he": "איך חוזרים לעריכה אחרי Playback?"
+    },
+    "relevant": {
+      "07-playback.md::4::0": 3,
+      "record::07-playback#getting-back-to-editing": 1
+    }
+  },
+  {
+    "id": "Q049",
+    "chapter": "08-templates",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What is a message template?",
+      "he": "מהי תבנית הודעה?"
+    },
+    "relevant": {
+      "08-templates.md::1::0": 3,
+      "record::08-templates#what-a-template-is": 1
+    }
+  },
+  {
+    "id": "Q050",
+    "chapter": "08-templates",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "Why are message templates needed?",
+      "he": "למה צריך תבניות הודעה?"
+    },
+    "relevant": {
+      "08-templates.md::2::0": 3,
+      "record::08-templates#why-they-exist": 1
+    }
+  },
+  {
+    "id": "Q051",
+    "chapter": "08-templates",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How does template approval work?",
+      "he": "איך עובד אישור תבניות?"
+    },
+    "relevant": {
+      "08-templates.md::5::0": 3,
+      "record::08-templates#approval-happens-by-itself": 1
+    }
+  },
+  {
+    "id": "Q052",
+    "chapter": "08-templates",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "Are templates shared between Cloud API phones?",
+      "he": "האם תבניות משותפות בין טלפוני Cloud API?"
+    },
+    "relevant": {
+      "08-templates.md::6::0": 3
+    }
+  },
+  {
+    "id": "Q053",
+    "chapter": "08-templates",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I test-send a template?",
+      "he": "איך שולחים תבנית לבדיקה?"
+    },
+    "relevant": {
+      "08-templates.md::8::0": 3
+    }
+  },
+  {
+    "id": "Q054",
+    "chapter": "08-templates",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I use a template inside a scenario?",
+      "he": "איך משתמשים בתבנית בתוך תרחיש?"
+    },
+    "relevant": {
+      "08-templates.md::10::0": 3,
+      "record::08-templates#using-one-in-a-scenario": 1
+    }
+  },
+  {
+    "id": "Q055",
+    "chapter": "09-schedules",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What is a schedule?",
+      "he": "מהו תזמון?"
+    },
+    "relevant": {
+      "09-schedules.md::1::0": 3,
+      "record::09-schedules#what-a-schedule-is": 1
+    }
+  },
+  {
+    "id": "Q056",
+    "chapter": "09-schedules",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I create a scheduled call?",
+      "he": "איך יוצרים שיחה מתוזמנת?"
+    },
+    "relevant": {
+      "09-schedules.md::2::0": 3,
+      "record::09-schedules#creating-one": 1
+    }
+  },
+  {
+    "id": "Q057",
+    "chapter": "09-schedules",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What can prevent a scheduled call from starting?",
+      "he": "מה יכול למנוע התחלת שיחה מתוזמנת?"
+    },
+    "relevant": {
+      "09-schedules.md::5::0": 3,
+      "record::09-schedules#what-can-stop-a-scheduled-call": 1
+    }
+  },
+  {
+    "id": "Q058",
+    "chapter": "09-schedules",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "Is running a schedule now truly instantaneous?",
+      "he": "האם הרצת תזמון עכשיו מתבצעת ממש מיידית?"
+    },
+    "relevant": {
+      "09-schedules.md::3::0": 3,
+      "record::09-schedules#running-one-now": 1
+    }
+  },
+  {
+    "id": "Q059",
+    "chapter": "09-schedules",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "Can I run a schedule that is already firing?",
+      "he": "אפשר להריץ תזמון שכבר נמצא במצב firing?"
+    },
+    "relevant": {
+      "09-schedules.md::3::0": 3,
+      "record::09-schedules#running-one-now": 1
+    }
+  },
+  {
+    "id": "Q060",
+    "chapter": "10-watching-a-call",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What information appears in the live call panel?",
+      "he": "איזה מידע מופיע בחלונית השיחה החיה?"
+    },
+    "relevant": {
+      "10-watching-a-call.md::1::0": 3,
+      "record::10-watching-a-call#what-the-live-panel-shows": 1
+    }
+  },
+  {
+    "id": "Q061",
+    "chapter": "10-watching-a-call",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What do the two live call buttons do?",
+      "he": "מה עושים שני הכפתורים בחלונית השיחה?"
+    },
+    "relevant": {
+      "10-watching-a-call.md::2::0": 3,
+      "record::10-watching-a-call#the-two-buttons": 1
+    }
+  },
+  {
+    "id": "Q062",
+    "chapter": "10-watching-a-call",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "Why do I see a warning about multiple active calls?",
+      "he": "למה מופיעה אזהרה על כמה שיחות פעילות?"
+    },
+    "relevant": {
+      "10-watching-a-call.md::3::0": 3,
+      "record::10-watching-a-call#if-it-warns-about-multiple-active-calls": 1
+    }
+  },
+  {
+    "id": "Q063",
+    "chapter": "10-watching-a-call",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "Why is there no live call panel?",
+      "he": "למה אין חלונית שיחה חיה?"
+    },
+    "relevant": {
+      "10-watching-a-call.md::4::0": 3
+    }
+  },
+  {
+    "id": "Q064",
+    "chapter": "11-reading-a-call",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "Where do I find completed calls?",
+      "he": "איפה מוצאים שיחות שהסתיימו?"
+    },
+    "relevant": {
+      "11-reading-a-call.md::1::0": 3,
+      "record::11-reading-a-call#the-list": 1
+    }
+  },
+  {
+    "id": "Q065",
+    "chapter": "11-reading-a-call",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I read the call flow diagram?",
+      "he": "איך קוראים את תרשים זרימת השיחה?"
+    },
+    "relevant": {
+      "11-reading-a-call.md::2::0": 3,
+      "record::11-reading-a-call#the-flow-diagram": 1
+    }
+  },
+  {
+    "id": "Q066",
+    "chapter": "11-reading-a-call",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What is shown in the Events tab?",
+      "he": "מה מוצג בלשונית Events?"
+    },
+    "relevant": {
+      "11-reading-a-call.md::3::0": 3,
+      "record::11-reading-a-call#the-events-tab": 1
+    }
+  },
+  {
+    "id": "Q067",
+    "chapter": "11-reading-a-call",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I use events and the flow diagram together?",
+      "he": "איך משתמשים יחד באירועים ובתרשים הזרימה?"
+    },
+    "relevant": {
+      "11-reading-a-call.md::4::0": 3,
+      "record::11-reading-a-call#using-the-two-together": 1
+    }
+  },
+  {
+    "id": "Q068",
+    "chapter": "12-chat-view",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How does the conversation list work?",
+      "he": "איך עובדת רשימת השיחות?"
+    },
+    "relevant": {
+      "12-chat-view.md::3::0": 3,
+      "record::12-chat-view#the-conversation-list": 1
+    }
+  },
+  {
+    "id": "Q069",
+    "chapter": "12-chat-view",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What does the Connect button in chat do?",
+      "he": "מה עושה כפתור Connect בצ׳אט?"
+    },
+    "relevant": {
+      "12-chat-view.md::4::0": 3
+    }
+  },
+  {
+    "id": "Q070",
+    "chapter": "12-chat-view",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What is the 24-hour messaging window?",
+      "he": "מהו חלון ההודעות של 24 שעות?"
+    },
+    "relevant": {
+      "12-chat-view.md::5::0": 3,
+      "record::12-chat-view#the-24-hour-window": 1
+    }
+  },
+  {
+    "id": "Q071",
+    "chapter": "12-chat-view",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I send a template from chat?",
+      "he": "איך שולחים תבנית מתוך הצ׳אט?"
+    },
+    "relevant": {
+      "12-chat-view.md::7::0": 3,
+      "record::12-chat-view#sending-a-template": 1
+    }
+  },
+  {
+    "id": "Q072",
+    "chapter": "12-chat-view",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I simulate a button press in chat?",
+      "he": "איך מדמים לחיצה על כפתור בצ׳אט?"
+    },
+    "relevant": {
+      "12-chat-view.md::8::0": 3
+    }
+  },
+  {
+    "id": "Q073",
+    "chapter": "13-executions",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What are parallel executions?",
+      "he": "מהן הרצות מקביליות?"
+    },
+    "relevant": {
+      "13-executions.md::1::0": 3,
+      "record::13-executions#what-it-is": 1
+    }
+  },
+  {
+    "id": "Q074",
+    "chapter": "13-executions",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What objects are created by an execution?",
+      "he": "אילו ישויות נוצרות בהרצה מקבילית?"
+    },
+    "relevant": {
+      "13-executions.md::2::0": 3
+    }
+  },
+  {
+    "id": "Q075",
+    "chapter": "13-executions",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I create a parallel execution?",
+      "he": "איך יוצרים הרצה מקבילית?"
+    },
+    "relevant": {
+      "13-executions.md::3::0": 3,
+      "record::13-executions#creating-one-the-wizard": 1
+    }
+  },
+  {
+    "id": "Q076",
+    "chapter": "13-executions",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I select target phones for an execution?",
+      "he": "איך בוחרים טלפוני יעד להרצה?"
+    },
+    "relevant": {
+      "13-executions.md::5::0": 3
+    }
+  },
+  {
+    "id": "Q077",
+    "chapter": "13-executions",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I select the source for an execution?",
+      "he": "איך בוחרים מקור להרצה?"
+    },
+    "relevant": {
+      "13-executions.md::6::0": 3
+    }
+  },
+  {
+    "id": "Q078",
+    "chapter": "13-executions",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What does pending mean for an execution?",
+      "he": "מה המשמעות של Pending בהרצה?"
+    },
+    "relevant": {
+      "13-executions.md::9::0": 3
+    }
+  },
+  {
+    "id": "Q079",
+    "chapter": "13-executions",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I run an execution?",
+      "he": "איך מפעילים הרצה?"
+    },
+    "relevant": {
+      "13-executions.md::10::0": 3,
+      "record::13-executions#running-one": 1
+    }
+  },
+  {
+    "id": "Q080",
+    "chapter": "14-settings",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I verify my phone number?",
+      "he": "איך מאמתים את מספר הטלפון שלי?"
+    },
+    "relevant": {
+      "14-settings.md::3::0": 3
+    }
+  },
+  {
+    "id": "Q081",
+    "chapter": "14-settings",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What happens to verification when I change my number?",
+      "he": "מה קורה לאימות כשמשנים מספר?"
+    },
+    "relevant": {
+      "14-settings.md::6::0": 3
+    }
+  },
+  {
+    "id": "Q082",
+    "chapter": "14-settings",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I manage trusted domains?",
+      "he": "איך מנהלים דומיינים מורשים?"
+    },
+    "relevant": {
+      "14-settings.md::8::0": 3
+    }
+  },
+  {
+    "id": "Q083",
+    "chapter": "14-settings",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I configure email notifications?",
+      "he": "איך מגדירים התראות במייל?"
+    },
+    "relevant": {
+      "14-settings.md::9::0": 3
+    }
+  },
+  {
+    "id": "Q084",
+    "chapter": "14-settings",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I switch to dark mode?",
+      "he": "איך עוברים למצב כהה?"
+    },
+    "relevant": {
+      "14-settings.md::10::0": 3,
+      "record::14-settings#light-and-dark-mode": 1
+    }
+  },
+  {
+    "id": "Q085",
+    "chapter": "15-tips",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "Why should I use a clean phone number?",
+      "he": "למה כדאי להשתמש במספר טלפון נקי?"
+    },
+    "relevant": {
+      "15-tips.md::1::0": 3,
+      "record::15-tips#1-use-a-clean-phone-number": 1
+    }
+  },
+  {
+    "id": "Q086",
+    "chapter": "15-tips",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "Should I keep the linked phone online?",
+      "he": "האם צריך להשאיר את הטלפון המקושר מחובר לאינטרנט?"
+    },
+    "relevant": {
+      "15-tips.md::2::0": 3,
+      "record::15-tips#2-keep-the-phone-powered-on-and-online": 1
+    }
+  },
+  {
+    "id": "Q087",
+    "chapter": "15-tips",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I get help with my setup?",
+      "he": "איך מקבלים עזרה בהגדרת המערכת?"
+    },
+    "relevant": {
+      "15-tips.md::3::0": 3,
+      "record::15-tips#3-getting-help": 1
+    }
+  },
+  {
+    "id": "Q088",
+    "chapter": "16-troubleshooting",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "en": "I added an agent but nothing works. What should I check?",
+      "he": "הוספתי בוט ושום דבר לא עובד, מה לבדוק?"
+    },
+    "relevant": {
+      "16-troubleshooting.md::1::0": 3,
+      "record::16-troubleshooting#a-bot-agent-was-added-but-nothing-works": 1
+    }
+  },
+  {
+    "id": "Q089",
+    "chapter": "16-troubleshooting",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "en": "Why won't a call start for my agent?",
+      "he": "למה שיחה לא מתחילה עבור הבוט שלי?"
+    },
+    "relevant": {
+      "16-troubleshooting.md::2::0": 3
+    }
+  },
+  {
+    "id": "Q090",
+    "chapter": "16-troubleshooting",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "en": "Why does my phone show disconnected?",
+      "he": "למה הטלפון מופיע כמנותק?"
+    },
+    "relevant": {
+      "16-troubleshooting.md::3::0": 3,
+      "record::16-troubleshooting#the-phone-shows-disconnected": 1
+    }
+  },
+  {
+    "id": "Q091",
+    "chapter": "16-troubleshooting",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "en": "Why did my call expire even though the recipient replied?",
+      "he": "למה השיחה פגה למרות שהנמען ענה?"
+    },
+    "relevant": {
+      "16-troubleshooting.md::4::0": 3,
+      "record::16-troubleshooting#a-call-expired-without-a-reply-but-the-person-says-they-answered": 1
+    }
+  },
+  {
+    "id": "Q092",
+    "chapter": "16-troubleshooting",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "en": "Why won't the pattern assistant generate a pattern?",
+      "he": "למה עוזר יצירת התבניות לא מייצר ביטוי?"
+    },
+    "relevant": {
+      "16-troubleshooting.md::5::0": 3
+    }
+  },
+  {
+    "id": "Q093",
+    "chapter": "16-troubleshooting",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "en": "Why is a name missing from my sent message?",
+      "he": "למה חסר שם בהודעה שנשלחה?"
+    },
+    "relevant": {
+      "16-troubleshooting.md::6::0": 3,
+      "record::16-troubleshooting#a-sent-message-has-a-blank-where-a-name-should-be": 1
+    }
+  },
+  {
+    "id": "Q094",
+    "chapter": "16-troubleshooting",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "en": "Why did my code step store nothing?",
+      "he": "למה רכיב הקוד לא שמר שום ערך?"
+    },
+    "relevant": {
+      "16-troubleshooting.md::7::0": 3,
+      "record::16-troubleshooting#a-custom-code-step-ran-fine-but-stored-nothing": 1
+    }
+  },
+  {
+    "id": "Q095",
+    "chapter": "16-troubleshooting",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "en": "Why did editing a scenario change my old reports?",
+      "he": "למה עריכת תרחיש שינתה דוחות ישנים?"
+    },
+    "relevant": {
+      "16-troubleshooting.md::8::0": 3,
+      "record::16-troubleshooting#editing-a-scenario-changed-my-old-reports": 1
+    }
+  },
+  {
+    "id": "Q096",
+    "chapter": "16-troubleshooting",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "en": "Why is publishing blocked?",
+      "he": "למה אי אפשר לפרסם תרחיש?"
+    },
+    "relevant": {
+      "16-troubleshooting.md::10::0": 3,
+      "record::16-troubleshooting#publish-is-blocked": 1
+    }
+  },
+  {
+    "id": "Q097",
+    "chapter": "16-troubleshooting",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "en": "Why is the Save button disabled?",
+      "he": "למה כפתור השמירה מושבת?"
+    },
+    "relevant": {
+      "16-troubleshooting.md::11::0": 3,
+      "record::16-troubleshooting#the-save-button-is-greyed-out": 1
+    }
+  },
+  {
+    "id": "Q098",
+    "chapter": "16-troubleshooting",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "en": "Why has my template been pending for so long?",
+      "he": "למה התבנית שלי ממתינה לאישור כל כך הרבה זמן?"
+    },
+    "relevant": {
+      "16-troubleshooting.md::14::0": 3,
+      "record::16-troubleshooting#a-template-has-been-pending-for-a-long-time": 1
+    }
+  },
+  {
+    "id": "Q099",
+    "chapter": "16-troubleshooting",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "en": "Why is my template missing from the designer?",
+      "he": "למה התבנית שלי לא מופיעה בעורך?"
+    },
+    "relevant": {
+      "16-troubleshooting.md::18::0": 3
+    }
+  },
+  {
+    "id": "Q100",
+    "chapter": "16-troubleshooting",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "en": "Why does saving fail with not in trusted domains?",
+      "he": "למה השמירה נכשלת בגלל דומיין לא מורשה?"
+    },
+    "relevant": {
+      "16-troubleshooting.md::40::0": 3,
+      "record::16-troubleshooting#saving-a-scenario-fails-with-not-in-trusted-domains": 1
+    }
+  },
+  {
+    "id": "Q101",
+    "chapter": "16-troubleshooting",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "en": "Why is my execution stuck on pending?",
+      "he": "למה ההרצה שלי תקועה במצב Pending?"
+    },
+    "relevant": {
+      "16-troubleshooting.md::44::0": 3,
+      "record::16-troubleshooting#an-execution-is-stuck-on-pending": 1
+    }
+  },
+  {
+    "id": "Q102",
+    "chapter": "16-troubleshooting",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "en": "Why does an active schedule never fire?",
+      "he": "למה תזמון פעיל אף פעם לא מופעל?"
+    },
+    "relevant": {
+      "16-troubleshooting.md::57::0": 3,
+      "record::16-troubleshooting#a-schedule-is-active-but-never-fires": 1
+    }
+  },
+  {
+    "id": "Q103",
+    "chapter": "17-glossary",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What is the difference between a draft and a runnable scenario?",
+      "he": "מה ההבדל בין טיוטה לתרחיש שניתן להריץ?"
+    },
+    "relevant": {
+      "17-glossary.md::0::0": 3
+    }
+  },
+  {
+    "id": "Q104",
+    "chapter": "18-api-explorer",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What is the API Explorer?",
+      "he": "מהו API Explorer?"
+    },
+    "relevant": {
+      "18-api-explorer.md::1::0": 3,
+      "record::18-api-explorer#what-it-is": 1
+    }
+  },
+  {
+    "id": "Q105",
+    "chapter": "18-api-explorer",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I send a request from API Explorer?",
+      "he": "איך שולחים בקשה מתוך API Explorer?"
+    },
+    "relevant": {
+      "18-api-explorer.md::3::0": 3,
+      "record::18-api-explorer#sending-a-request": 1
+    }
+  },
+  {
+    "id": "Q106",
+    "chapter": "18-api-explorer",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I inspect an API response?",
+      "he": "איך בודקים תשובה של API?"
+    },
+    "relevant": {
+      "18-api-explorer.md::4::0": 3,
+      "record::18-api-explorer#reading-the-result": 1
+    }
+  },
+  {
+    "id": "Q107",
+    "chapter": "18-api-explorer",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I copy an API request as curl?",
+      "he": "איך מעתיקים בקשת API כפקודת curl?"
+    },
+    "relevant": {
+      "18-api-explorer.md::5::0": 3,
+      "record::18-api-explorer#copy-as-curl": 1
+    }
+  },
+  {
+    "id": "Q108",
+    "chapter": "18-api-explorer",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "Can API Explorer requests change real data?",
+      "he": "האם בקשות ב-API Explorer יכולות לשנות מידע אמיתי?"
+    },
+    "relevant": {
+      "18-api-explorer.md::6::0": 3,
+      "record::18-api-explorer#careful": 1
+    }
+  },
+  {
+    "id": "Q109",
+    "chapter": "19-api-reference",
+    "category": "api",
+    "intent": "how_to",
+    "queries": {
+      "en": "How does API authentication work?",
+      "he": "איך עובד אימות מול ה-API?"
+    },
+    "relevant": {
+      "19-api-reference.md::2::0": 3,
+      "record::19-api-reference#auth": 1
+    }
+  },
+  {
+    "id": "Q110",
+    "chapter": "19-api-reference",
+    "category": "api",
+    "intent": "how_to",
+    "queries": {
+      "en": "Which API checks whether I can add a phone?",
+      "he": "איזה API בודק אם אפשר להוסיף טלפון?"
+    },
+    "relevant": {
+      "19-api-reference.md::9::0": 3,
+      "operation::phone_can_add_retrieve": 3
+    }
+  },
+  {
+    "id": "Q111",
+    "chapter": "19-api-reference",
+    "category": "api",
+    "intent": "how_to",
+    "queries": {
+      "en": "Which API returns the current user?",
+      "he": "איזה API מחזיר את המשתמש הנוכחי?"
+    },
+    "relevant": {
+      "19-api-reference.md::11::0": 3
+    }
+  },
+  {
+    "id": "Q112",
+    "chapter": "19-api-reference",
+    "category": "api",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I send a text message through the API?",
+      "he": "איך שולחים הודעת טקסט דרך ה-API?"
+    },
+    "relevant": {
+      "19-api-reference.md::14::0": 3,
+      "operation::phone_send_text": 3
+    }
+  },
+  {
+    "id": "Q113",
+    "chapter": "19-api-reference",
+    "category": "api",
+    "intent": "how_to",
+    "queries": {
+      "en": "Which endpoint lists active contacts for a phone?",
+      "he": "איזה endpoint מחזיר אנשי קשר פעילים בטלפון?"
+    },
+    "relevant": {
+      "19-api-reference.md::18::0": 3,
+      "operation::phone_contact_list_active": 3
+    }
+  },
+  {
+    "id": "Q114",
+    "chapter": "19-api-reference",
+    "category": "api",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I retrieve a page of conversation messages via API?",
+      "he": "איך שולפים עמוד הודעות משיחה דרך ה-API?"
+    },
+    "relevant": {
+      "19-api-reference.md::19::0": 3,
+      "operation::message_phone_contact_list_paged": 3
+    }
+  },
+  {
+    "id": "Q115",
+    "chapter": "19-api-reference",
+    "category": "api",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I publish a scenario through the API?",
+      "he": "איך מפרסמים תרחיש דרך ה-API?"
+    },
+    "relevant": {
+      "19-api-reference.md::24::0": 3,
+      "operation::scenario_publish": 3
+    }
+  },
+  {
+    "id": "Q116",
+    "chapter": "19-api-reference",
+    "category": "api",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I create a schedule via API?",
+      "he": "איך יוצרים תזמון דרך ה-API?"
+    },
+    "relevant": {
+      "19-api-reference.md::27::0": 3,
+      "operation::schedule_create": 3
+    }
+  },
+  {
+    "id": "Q117",
+    "chapter": "20-rented-phones",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What is a rented phone?",
+      "he": "מהו טלפון מושכר?"
+    },
+    "relevant": {
+      "20-rented-phones.md::1::0": 3,
+      "record::20-rented-phones#what-it-is": 1
+    }
+  },
+  {
+    "id": "Q118",
+    "chapter": "20-rented-phones",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I rent a phone?",
+      "he": "איך שוכרים טלפון?"
+    },
+    "relevant": {
+      "20-rented-phones.md::3::0": 3,
+      "record::20-rented-phones#renting-one": 1
+    }
+  },
+  {
+    "id": "Q119",
+    "chapter": "20-rented-phones",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How can I identify a rented phone in the phone list?",
+      "he": "איך מזהים טלפון מושכר ברשימת הטלפונים?"
+    },
+    "relevant": {
+      "20-rented-phones.md::5::0": 3
+    }
+  },
+  {
+    "id": "Q120",
+    "chapter": "20-rented-phones",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What warnings do I get before rental expiry?",
+      "he": "אילו התראות מקבלים לפני סיום השכירות?"
+    },
+    "relevant": {
+      "20-rented-phones.md::6::0": 3,
+      "record::20-rented-phones#you-get-told-three-times": 1
+    }
+  },
+  {
+    "id": "Q121",
+    "chapter": "20-rented-phones",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "Will I receive a text message about my rental?",
+      "he": "האם אקבל הודעת SMS לגבי השכירות?"
+    },
+    "relevant": {
+      "20-rented-phones.md::7::0": 3,
+      "record::20-rented-phones#and-a-text-message-to-you": 1
+    }
+  },
+  {
+    "id": "Q122",
+    "chapter": "20-rented-phones",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I end a rental?",
+      "he": "איך מסיימים שכירות טלפון?"
+    },
+    "relevant": {
+      "20-rented-phones.md::8::0": 3,
+      "record::20-rented-phones#ending-it": 1
+    }
+  },
+  {
+    "id": "Q123",
+    "chapter": "21-sms",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What is the SMS feature on rented phones?",
+      "he": "מהי תכונת SMS בטלפונים מושכרים?"
+    },
+    "relevant": {
+      "21-sms.md::1::0": 3,
+      "record::21-sms#what-it-is": 1
+    }
+  },
+  {
+    "id": "Q124",
+    "chapter": "21-sms",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "Where can I see SMS conversations?",
+      "he": "איפה רואים שיחות SMS?"
+    },
+    "relevant": {
+      "21-sms.md::2::0": 3,
+      "record::21-sms#the-list": 1
+    }
+  },
+  {
+    "id": "Q125",
+    "chapter": "21-sms",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I read an SMS conversation?",
+      "he": "איך קוראים שיחת SMS?"
+    },
+    "relevant": {
+      "21-sms.md::3::0": 3,
+      "record::21-sms#reading-a-conversation": 1
+    }
+  },
+  {
+    "id": "Q126",
+    "chapter": "21-sms",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What should I check when an SMS doesn't arrive?",
+      "he": "מה לבדוק כאשר SMS לא מגיע?"
+    },
+    "relevant": {
+      "21-sms.md::4::0": 3
+    }
+  },
+  {
+    "id": "Q127",
+    "chapter": "22-languages",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What is the difference between language and country settings?",
+      "he": "מה ההבדל בין הגדרות שפה ומדינה?"
+    },
+    "relevant": {
+      "22-languages.md::1::0": 3,
+      "record::22-languages#two-different-things": 1
+    }
+  },
+  {
+    "id": "Q128",
+    "chapter": "22-languages",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I change the interface language?",
+      "he": "איך משנים את שפת הממשק?"
+    },
+    "relevant": {
+      "22-languages.md::2::0": 3,
+      "record::22-languages#changing-the-language": 1
+    }
+  },
+  {
+    "id": "Q129",
+    "chapter": "22-languages",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "How are countries handled in the phone number field?",
+      "he": "איך מוגדרות מדינות בשדה מספר הטלפון?"
+    },
+    "relevant": {
+      "22-languages.md::5::0": 3,
+      "record::22-languages#countries": 1
+    }
+  },
+  {
+    "id": "Q130",
+    "chapter": "22-languages",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What does the recipient's mother tongue setting affect?",
+      "he": "על מה משפיעה הגדרת שפת האם של הנמען?"
+    },
+    "relevant": {
+      "22-languages.md::6::0": 3,
+      "record::22-languages#mother-tongue-what-the-recipient-gets": 1
+    }
+  },
+  {
+    "id": "Q131",
+    "chapter": "23-unwanted",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What does unwanted mean for an agent?",
+      "he": "מה המשמעות של סימון בוט כ-Unwanted?"
+    },
+    "relevant": {
+      "23-unwanted.md::1::0": 3,
+      "record::23-unwanted#what-it-is": 1
+    }
+  },
+  {
+    "id": "Q132",
+    "chapter": "23-unwanted",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What is included in the first message regarding unsubscribe?",
+      "he": "מה כוללת ההודעה הראשונה לגבי הסרה?"
+    },
+    "relevant": {
+      "23-unwanted.md::2::0": 3,
+      "record::23-unwanted#the-first-message": 1
+    }
+  },
+  {
+    "id": "Q133",
+    "chapter": "23-unwanted",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What is the difference between STOP and the unsubscribe link?",
+      "he": "מה ההבדל בין STOP לקישור ההסרה?"
+    },
+    "relevant": {
+      "23-unwanted.md::3::0": 3,
+      "record::23-unwanted#stop-has-a-window-the-link-does-not": 1
+    }
+  },
+  {
+    "id": "Q134",
+    "chapter": "23-unwanted",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "Does an unsubscribe apply across the system?",
+      "he": "האם בקשת הסרה חלה בכל המערכת?"
+    },
+    "relevant": {
+      "23-unwanted.md::6::0": 3,
+      "record::23-unwanted#it-applies-everywhere-and-it-sticks": 1
+    }
+  },
+  {
+    "id": "Q135",
+    "chapter": "23-unwanted",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How can unwanted status be reversed?",
+      "he": "איך מבטלים סטטוס Unwanted?"
+    },
+    "relevant": {
+      "23-unwanted.md::8::0": 3,
+      "record::23-unwanted#getting-it-undone": 1
+    }
+  },
+  {
+    "id": "Q136",
+    "chapter": "24-mail",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "Where do I find a phone's email address?",
+      "he": "איפה מוצאים את כתובת המייל של הטלפון?"
+    },
+    "relevant": {
+      "24-mail.md::1::0": 3,
+      "record::24-mail#the-address": 1
+    }
+  },
+  {
+    "id": "Q137",
+    "chapter": "24-mail",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What is the phone email feature used for?",
+      "he": "למה משמשת כתובת המייל של הטלפון?"
+    },
+    "relevant": {
+      "24-mail.md::2::0": 3,
+      "record::24-mail#what-it-is-for": 1
+    }
+  },
+  {
+    "id": "Q138",
+    "chapter": "24-mail",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "Where can I read incoming mail?",
+      "he": "איפה קוראים מיילים נכנסים?"
+    },
+    "relevant": {
+      "24-mail.md::3::0": 3,
+      "record::24-mail#the-mail-tab": 1
+    }
+  },
+  {
+    "id": "Q139",
+    "chapter": "24-mail",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What do the mail statuses mean?",
+      "he": "מה המשמעות של הסטטוסים של המיילים?"
+    },
+    "relevant": {
+      "24-mail.md::4::0": 3
+    }
+  },
+  {
+    "id": "Q140",
+    "chapter": "24-mail",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I use incoming mail in a scenario?",
+      "he": "איך משתמשים במייל נכנס בתרחיש?"
+    },
+    "relevant": {
+      "24-mail.md::5::0": 3,
+      "record::24-mail#using-it-in-a-scenario": 1
+    }
+  },
+  {
+    "id": "Q141",
+    "chapter": "24-mail",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What happens to mail when a rental ends?",
+      "he": "מה קורה למיילים כשהשכירות מסתיימת?"
+    },
+    "relevant": {
+      "24-mail.md::7::0": 3,
+      "record::24-mail#mail-is-per-phone-and-it-does-not-outlive-a-rental": 1
+    }
+  },
+  {
+    "id": "Q142",
+    "chapter": "25-plans",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What resources does my plan limit?",
+      "he": "אילו משאבים מוגבלים לפי המסלול שלי?"
+    },
+    "relevant": {
+      "25-plans.md::1::0": 3,
+      "record::25-plans#what-a-plan-limits": 1
+    }
+  },
+  {
+    "id": "Q143",
+    "chapter": "25-plans",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "How is hourly phone rental charged?",
+      "he": "איך מחושב חיוב שכירות טלפון לפי שעה?"
+    },
+    "relevant": {
+      "25-plans.md::3::0": 3
+    }
+  },
+  {
+    "id": "Q144",
+    "chapter": "25-plans",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What happens when I reach my plan limit?",
+      "he": "מה קורה כשמגיעים למגבלת המסלול?"
+    },
+    "relevant": {
+      "25-plans.md::4::0": 3,
+      "record::25-plans#when-you-hit-a-limit": 1
+    }
+  },
+  {
+    "id": "Q145",
+    "chapter": "25-plans",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I change my plan?",
+      "he": "איך משנים מסלול?"
+    },
+    "relevant": {
+      "25-plans.md::5::0": 3,
+      "record::25-plans#changing-plan": 1
+    }
+  },
+  {
+    "id": "Q146",
+    "chapter": "25-plans",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How do I pay my bill?",
+      "he": "איך משלמים את החשבון?"
+    },
+    "relevant": {
+      "25-plans.md::8::0": 3
+    }
+  },
+  {
+    "id": "Q147",
+    "chapter": "07-playback",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "Where do I open the playback feature?",
+      "he": "איפה פותחים את אפשרות Playback?"
+    },
+    "relevant": {
+      "07-playback.md::0::0": 3
+    }
+  },
+  {
+    "id": "Q148",
+    "chapter": "21-sms",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What limitations should I know about SMS on rented phones?",
+      "he": "אילו מגבלות חשוב להכיר לגבי SMS בטלפונים מושכרים?"
+    },
+    "relevant": {
+      "21-sms.md::5::0": 3,
+      "record::21-sms#worth-knowing": 1
+    }
+  },
+  {
+    "id": "Q149",
+    "chapter": "17-glossary",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "en": "What does an aborted call mean?",
+      "he": "מה המשמעות של שיחה במצב Aborted?"
+    },
+    "relevant": {
+      "17-glossary.md::0::0": 3
+    }
+  },
+  {
+    "id": "Q150",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "en": "How can I test a scenario before sending it out?",
+      "he": "איך בודקים תרחיש לפני שמפעילים אותו מול נמען?"
+    },
+    "relevant": {
+      "05-scenarios.md::13::0": 3,
+      "record::05-scenarios#testing-before-it-goes-out": 1
+    }
+  }
+]
