@@ -1,0 +1,438 @@
+[
+  {
+    "id": "H001",
+    "chapter": "03-phones",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "I have started deleting a phone, but Add Phone is still blocked. When will its slot become available?"
+    },
+    "relevant": {
+      "03-phones.md::15::0": 3
+    },
+    "expected_answer": "The phone counts against the limit until deletion actually completes.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H002",
+    "chapter": "03-phones",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "The phone deletion banner says it is stuck. Does the system retry, or do I need to start over?"
+    },
+    "relevant": {
+      "03-phones.md::16::0": 3
+    },
+    "expected_answer": "Failed deletion steps retry, then an operator is notified.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H003",
+    "chapter": "04-contacts",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "Where can I find the time an agent changed state, rather than guessing from its last message?"
+    },
+    "relevant": {
+      "04-contacts.md::12::0": 3
+    },
+    "expected_answer": "Each agent state change records its time.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H004",
+    "chapter": "05-scenarios",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "I accidentally moved a step in the designer. Which keyboard shortcuts undo and redo my changes?"
+    },
+    "relevant": {
+      "05-scenarios.md::2::0": 3,
+      "record::05-scenarios#while-you-work": 1
+    },
+    "expected_answer": "Ctrl/Cmd+Z undoes; Ctrl/Cmd+Y or Shift+Z redoes.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H005",
+    "chapter": "05-scenarios",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "If I move a scenario file to a different phone, will its original agent assignment and published state come with it?"
+    },
+    "relevant": {
+      "05-scenarios.md::10::0": 3
+    },
+    "expected_answer": "A foreign-phone agent is dropped and every import is a draft.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H006",
+    "chapter": "05-scenarios",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "Several scenarios could react to the same incoming message. Which setting determines which one wins?"
+    },
+    "relevant": {
+      "05-scenarios.md::11::0": 3,
+      "record::05-scenarios#scenario-settings": 1
+    },
+    "expected_answer": "Scenario priority determines the winner; default priority is 15.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H007",
+    "chapter": "06-components",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "Can I pause before the first message without adding a dummy step?"
+    },
+    "relevant": {
+      "06-components.md::9::0": 3,
+      "record::06-components#the-arrows-between-steps": 1
+    },
+    "expected_answer": "There is an arrow above the first step that can specify a pause.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H008",
+    "chapter": "06-components",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "A value was saved several steps ago. Should my code read lastMessage.Value or variables to retrieve it?"
+    },
+    "relevant": {
+      "06-components.md::14::0": 3
+    },
+    "expected_answer": "variables persists earlier values; lastMessage.Value holds only the immediately preceding output.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H009",
+    "chapter": "06-components",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "I approved example.com, but a code card calling api.example.com still fails validation. Why?"
+    },
+    "relevant": {
+      "06-components.md::16::1": 3
+    },
+    "expected_answer": "Every subdomain must be approved separately.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H010",
+    "chapter": "06-components",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "Is it safe to paste a service API key into a scenario code card that will be copied to several phones?"
+    },
+    "relevant": {
+      "06-components.md::17::0": 3
+    },
+    "expected_answer": "Keys travel with scenario copies; use an endpoint that holds credentials.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H011",
+    "chapter": "06-components",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "What input does the code checker use when testing an EXPECT code card?"
+    },
+    "relevant": {
+      "06-components.md::20::0": 3
+    },
+    "expected_answer": "The expected text field supplies the sample input.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H012",
+    "chapter": "08-templates",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "A new phone already has check_contact, but the sample templates have not appeared. Is that expected?"
+    },
+    "relevant": {
+      "08-templates.md::4::0": 3,
+      "record::08-templates#the-templates-you-start-with": 1
+    },
+    "expected_answer": "check_contact is seeded immediately; provider samples can take about 15 minutes.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H013",
+    "chapter": "08-templates",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "An approved message template went back to pending after I edited its text. Is that expected?"
+    },
+    "relevant": {
+      "08-templates.md::7::0": 3,
+      "19-api-reference.md::31::0": 2
+    },
+    "expected_answer": "Editing content revokes approval; it must be approved again.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H014",
+    "chapter": "19-api-reference",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "When loading older messages, why do I need a message ID as well as a timestamp in the paging cursor?"
+    },
+    "relevant": {
+      "19-api-reference.md::19::0": 3
+    },
+    "expected_answer": "before_id breaks timestamp ties and prevents duplicated or skipped rows.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H015",
+    "chapter": "19-api-reference",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "How can I get the latest message for every agent on a phone without making one request per agent?"
+    },
+    "relevant": {
+      "19-api-reference.md::20::0": 3
+    },
+    "expected_answer": "GET /api/messages/phone/{phone_id}/last returns all latest messages keyed by contact_id.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H016",
+    "chapter": "19-api-reference",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "Old conversation rows have no direction field. Which parameter helps the messages API identify which side sent them?"
+    },
+    "relevant": {
+      "19-api-reference.md::21::0": 3
+    },
+    "expected_answer": "phone_number on GET /api/messages/contact/{id} disambiguates message direction.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H017",
+    "chapter": "19-api-reference",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "Which route lets my browser download message media without exposing the agent address?"
+    },
+    "relevant": {
+      "19-api-reference.md::22::0": 3
+    },
+    "expected_answer": "GET /api/messages/media/{phone_id}/{message_id} streams media without exposing that address.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H018",
+    "chapter": "19-api-reference",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "In a scenario list spanning my phones, how can I show the phone label and colour for each scenario?"
+    },
+    "relevant": {
+      "19-api-reference.md::23::1": 3,
+      "record::19-api-reference#scenarios": 1
+    },
+    "expected_answer": "The cross-phone list includes phone: id, label, number, color.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H019",
+    "chapter": "19-api-reference",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "After renaming a registered template, the next provider import created another row. What identifies the template across the two copies?"
+    },
+    "relevant": {
+      "19-api-reference.md::31::0": 3,
+      "08-templates.md::7::0": 2
+    },
+    "expected_answer": "Name plus language matches local and provider copies; renaming breaks the match.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H020",
+    "chapter": "19-api-reference",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "For execution target search, how does an empty query behave compared with a numeric query?"
+    },
+    "relevant": {
+      "19-api-reference.md::36::0": 3
+    },
+    "expected_answer": "Empty query sorts by phones linked; digits search by number.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H021",
+    "chapter": "22-languages",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "If one interface label has no translation, does the entire screen switch to English?"
+    },
+    "relevant": {
+      "22-languages.md::4::0": 3,
+      "22-languages.md::8::0": 2
+    },
+    "expected_answer": "Fallback applies to each missing string individually.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H022",
+    "chapter": "22-languages",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "Before I sign in, how does the site choose which language to offer alongside English?"
+    },
+    "relevant": {
+      "22-languages.md::7::0": 3,
+      "record::22-languages#when-you-are-not-signed-in": 1
+    },
+    "expected_answer": "It infers the country from the connection and offers that country’s mother tongue.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H023",
+    "chapter": "24-mail",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "A verification email arrives a few minutes before the scenario reaches its Receive mail card. Can the card still use it?"
+    },
+    "relevant": {
+      "24-mail.md::6::0": 3
+    },
+    "expected_answer": "Mail arriving up to ten minutes early can still match.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H024",
+    "chapter": "24-mail",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "An email is visible in the Mail tab but nothing was captured. How can I find whether sender, subject or value matching failed?"
+    },
+    "relevant": {
+      "24-mail.md::8::0": 3,
+      "record::24-mail#when-something-doesn-t-arrive": 1
+    },
+    "expected_answer": "Test with the actual mail; the test identifies the failing part.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H025",
+    "chapter": "25-plans",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "If I downgrade below my current number of phones, are my existing phones deleted?"
+    },
+    "relevant": {
+      "25-plans.md::5::0": 3,
+      "25-plans.md::10::0": 2,
+      "record::25-plans#changing-plan": 1
+    },
+    "expected_answer": "Existing phones remain; adding phones is blocked until below the limit.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H026",
+    "chapter": "25-plans",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "I upgraded for only three days and then downgraded. Is the monthly plan charge prorated?"
+    },
+    "relevant": {
+      "25-plans.md::6::0": 3,
+      "25-plans.md::10::0": 2
+    },
+    "expected_answer": "The highest plan used that month is charged, without proration.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H027",
+    "chapter": "25-plans",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "When I make a payment that covers only part of my balance, which billing month is paid first?"
+    },
+    "relevant": {
+      "25-plans.md::7::0": 3,
+      "record::25-plans#the-bill": 1
+    },
+    "expected_answer": "Payments are applied oldest month first.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H028",
+    "chapter": "06-components",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "My scenario stops although more steps are visible below it. Can an arrow deliberately end the flow without deleting those steps?"
+    },
+    "relevant": {
+      "06-components.md::9::0": 3,
+      "record::06-components#the-arrows-between-steps": 1
+    },
+    "expected_answer": "A stop arrow ends execution; later steps remain but are excluded from the estimate.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H029",
+    "chapter": "24-mail",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "Does Match case affect the email sender and subject filters, or just the extracted value?"
+    },
+    "relevant": {
+      "24-mail.md::6::0": 3
+    },
+    "expected_answer": "Sender and subject are case-insensitive; Match case applies to Format/Regex captures.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  },
+  {
+    "id": "H030",
+    "chapter": "08-templates",
+    "category": "fresh_source_authored",
+    "intent": "information",
+    "queries": {
+      "en": "The initial sample_purchase_feedback template arrived rejected with INCORRECT_CATEGORY. Did provisioning fail?"
+    },
+    "relevant": {
+      "08-templates.md::4::0": 3,
+      "record::08-templates#the-templates-you-start-with": 1
+    },
+    "expected_answer": "That sample is already rejected by the provider; it is not a provisioning failure.",
+    "annotation_note": "Source-authored before inference; unlisted chunks are unjudged and scored as 0."
+  }
+]
