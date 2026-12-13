@@ -1,0 +1,99 @@
+{
+  "status": "complete",
+  "configs": [
+    {
+      "name": "baseline",
+      "embed": "qwen3-0.6b",
+      "reranker": "rr-0.6b",
+      "mode_kind": "native",
+      "candidate_k": 20,
+      "stage": "rerank_then_expansion"
+    },
+    {
+      "name": "best",
+      "embed": "bge-m3",
+      "reranker": "rr-4b",
+      "mode_kind": "native+tr",
+      "candidate_k": 20,
+      "stage": "rerank_then_expansion",
+      "from_run": "/workspace/retrieval_lab/runs/07_matrix_v3_150/20261213T083309Z_ce1404"
+    }
+  ],
+  "runs": [
+    [
+      "fresh_he30",
+      "he"
+    ],
+    [
+      "fresh_en30",
+      "en"
+    ],
+    [
+      "fresh_en30",
+      "ar"
+    ],
+    [
+      "fresh_en30",
+      "ru"
+    ]
+  ],
+  "embed_models": {
+    "qwen3-0.6b": {
+      "repo": "Qwen/Qwen3-Embedding-0.6B",
+      "rev": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+      "dtype": "float32",
+      "family": "qwen",
+      "doc_batch": 32,
+      "key": "qwen3-0.6b"
+    },
+    "bge-m3": {
+      "repo": "BAAI/bge-m3",
+      "rev": "5617a9f61b028005a4858fdac845db406aefb181",
+      "dtype": "float16",
+      "family": "bge",
+      "doc_batch": 16,
+      "key": "bge-m3"
+    }
+  },
+  "rerankers": {
+    "rr-0.6b": {
+      "repo": "Qwen/Qwen3-Reranker-0.6B",
+      "rev": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+      "dtype": "float16",
+      "batch": 32,
+      "key": "rr-0.6b"
+    },
+    "rr-4b": {
+      "repo": "Qwen/Qwen3-Reranker-4B",
+      "rev": "22e683669bc0f0bd69640a1354a6d0aebcfeede5",
+      "dtype": "bfloat16",
+      "batch": 16,
+      "key": "rr-4b"
+    }
+  },
+  "translator": {
+    "key": "qwen3-8b-tr",
+    "repo": "Qwen/Qwen3-8B",
+    "rev": "b968826d9c46dd6066d109eabc6255188de91218",
+    "dtype": "bfloat16"
+  },
+  "catalog_sha256": "d424b799bebb6f0a3df04ddfe9eaed0d59829b1f80a17b9a99ff342b807f2981",
+  "gpu": "NVIDIA A40",
+  "versions": {
+    "torch": "2.8.0+cu129",
+    "transformers": "4.57.6",
+    "sentence-transformers": "5.7.0",
+    "numpy": "2.5.4",
+    "pandas": "2.3.3"
+  },
+  "exports": [
+    "/workspace/retrieval_lab/runs/08_holdout_30/20261213T093325Z_4889d4/export/fresh_he30_he__baseline",
+    "/workspace/retrieval_lab/runs/08_holdout_30/20261213T093325Z_4889d4/export/fresh_he30_he__best",
+    "/workspace/retrieval_lab/runs/08_holdout_30/20261213T093325Z_4889d4/export/fresh_en30_en__baseline",
+    "/workspace/retrieval_lab/runs/08_holdout_30/20261213T093325Z_4889d4/export/fresh_en30_en__best",
+    "/workspace/retrieval_lab/runs/08_holdout_30/20261213T093325Z_4889d4/export/fresh_en30_ar__baseline",
+    "/workspace/retrieval_lab/runs/08_holdout_30/20261213T093325Z_4889d4/export/fresh_en30_ar__best",
+    "/workspace/retrieval_lab/runs/08_holdout_30/20261213T093325Z_4889d4/export/fresh_en30_ru__baseline",
+    "/workspace/retrieval_lab/runs/08_holdout_30/20261213T093325Z_4889d4/export/fresh_en30_ru__best"
+  ]
+}

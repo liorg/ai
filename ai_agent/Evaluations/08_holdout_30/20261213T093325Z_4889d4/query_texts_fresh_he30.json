@@ -1,0 +1,128 @@
+{
+  "source": {
+    "he": "native",
+    "en": "native"
+  },
+  "texts": {
+    "HE001": {
+      "he": "האם פתיחת Playback שולחת הודעות אמיתיות או מפעילה את הקוד המותאם שבתסריט?",
+      "he:tr": "Does starting Playback send real messages or trigger the code matching in the scenario?"
+    },
+    "HE002": {
+      "he": "תזמון נראה פעיל, אבל ביומן מופיע TWO_FACTOR_REQUIRED. מה צריך לעשות?",
+      "he:tr": "A schedule appears active, but in the log it shows TWO_FACTOR_REQUIRED. What should be done?"
+    },
+    "HE003": {
+      "he": "החלפתי את התסריט בתזמון. מאיפה נקבע כעת הסוכן שאליו הוא יפנה?",
+      "he:tr": "Where is the agent determined now that I have replaced the scenario in the schedule?"
+    },
+    "HE004": {
+      "he": "לחצתי Play בתזמון והוא לא התחיל באותה אלפית שנייה. האם זה בהכרח כשל?",
+      "he:tr": "Did pressing Play on the schedule not start it exactly at the same second? Is this necessarily a failure?"
+    },
+    "HE005": {
+      "he": "אפשר ללחוץ שוב Play כשהתזמון כבר במצב firing?",
+      "he:tr": "Can you press Play again when the schedule is already in firing mode?"
+    },
+    "HE006": {
+      "he": "איפה אראה שתזמון לא רץ כי הטלפון מנותק או שלסוכן כבר יש שיחה פעילה?",
+      "he:tr": "Where can I see that a schedule is not running because the rented phone is disconnected or the agent already has an active conversation?"
+    },
+    "HE007": {
+      "he": "למה הפאנל של השיחה החיה מפסיק להתעדכן כשאני עובר ללשונית אחרת בדפדפן?",
+      "he:tr": "Why does the live conversation panel stop updating when I switch to another tab in the browser?"
+    },
+    "HE008": {
+      "he": "אם אני עוצר שיחה באמצעות End call, היא תסומן ככישלון?",
+      "he:tr": "Will stopping a conversation via End call mark it as a failure?"
+    },
+    "HE009": {
+      "he": "הפאנל מציג כמה שיחות פעילות לאותו סוכן. מה אומר המדריך לעשות?",
+      "he:tr": "How many active conversations does the panel show for the same agent. What does the guide say to do?"
+    },
+    "HE010": {
+      "he": "ערכתי תסריט אחרי הרצה. האם התרשים בדוח הישן יציג את הגרסה החדשה?",
+      "he:tr": "Did the old report display the updated scenario?"
+    },
+    "HE011": {
+      "he": "בדוח של שיחה שהסתיימה יש שלבים בצבע דהוי. מה המשמעות שלהם?",
+      "he:tr": "In a conversation report for a completed conversation, there are steps in a gray color. What does that mean?"
+    },
+    "HE012": {
+      "he": "המספרים במסנני היסטוריית השיחות מתייחסים רק לעמוד הנוכחי?",
+      "he:tr": "Do the numbers in the conversation history filters refer only to the current page?"
+    },
+    "HE013": {
+      "he": "שלחתי הודעה ללקוח. האם זה מאריך מחדש את חלון 24 השעות?",
+      "he:tr": "Did sending a message to the customer reset the 24-hour window?"
+    },
+    "HE014": {
+      "he": "חלון 24 השעות סגור. האם לחיצה על שליחת טקסט חופשי מתנהגת אותו דבר ב־Cloud API וב־Baileys?",
+      "he:tr": "Is the \"Send free text\" button behavior the same in Cloud API and Baileys?"
+    },
+    "HE015": {
+      "he": "מילאתי רק חלק מהפרמטרים של תבנית בצ׳אט. למה כפתור השליחה עדיין מושבת?",
+      "he:tr": "I filled in only part of the parameters for the chat template. Why is the send button still disabled?"
+    },
+    "HE016": {
+      "he": "מה מסמלת הטילדה ~ לפני שם ברשימת השיחות?",
+      "he:tr": "What does the tilde ~ symbol before a name in the list of conversations represent?"
+    },
+    "HE017": {
+      "he": "כמה הודעות ישנות נטענות בכל פעם שגוללים למעלה, ומה אומר סימן + במונה?",
+      "he:tr": "How many old messages are loaded each time you play back up, and what does the + sign in the counter mean?"
+    },
+    "HE018": {
+      "he": "בחרתי שפת ממשק בהגדרות ורק חלון ההגדרות השתנה. איך מחילים אותה על שאר היישום?",
+      "he:tr": "How do I apply the selected API language setting to the rest of the application?"
+    },
+    "HE019": {
+      "he": "מה תוקף קוד האימות וכמה ניסיונות יש לכל קוד?",
+      "he:tr": "What is the validity period of the authentication code and how many attempts are allowed per code?"
+    },
+    "HE020": {
+      "he": "שמרתי את אותו מספר נייד בפורמט אחר, עם קידומת בינלאומית. האם האימות מתאפס?",
+      "he:tr": "Did saving the same mobile number in a different format with an international prefix reset the verification?"
+    },
+    "HE021": {
+      "he": "הפעלתי התראות בדוא״ל, אבל איני מקבל הודעות על הרצות מוצלחות. איזו הגדרה כדאי לבדוק?",
+      "he:tr": "Did I configure email notifications correctly, but I'm not receiving messages about successful runs? Which setting should I check?"
+    },
+    "HE022": {
+      "he": "העברתי למצב כהה במחשב. האם גם הטלפון יעבור למצב כהה דרך החשבון?",
+      "he:tr": "Have I turned off the phone's screen via the account?"
+    },
+    "HE023": {
+      "he": "קונסולת ה־API מציגה status 0. זה קוד HTTP שהשרת החזיר?",
+      "he:tr": "Is the API Console showing status 0, which is an HTTP code returned by the server?"
+    },
+    "HE024": {
+      "he": "אם אלחץ Send על DELETE בקונסולת ה־API, זו רק הדמיה עם אישור נוסף?",
+      "he:tr": "If I click Send on DELETE in the API console, is it just a simulation with additional confirmation?"
+    },
+    "HE025": {
+      "he": "מה אחוז הזמינות החודשי שמובטח בחוזה ה־SLA של ScenarioBot?",
+      "he:tr": "What is the monthly availability percentage guaranteed in the ScenarioBot SLA agreement?"
+    },
+    "HE026": {
+      "he": "כל כמה שעות מתבצע גיבוי אוטומטי של נתוני החשבון?",
+      "he:tr": "How often is the account data automatically backed up?"
+    },
+    "HE027": {
+      "he": "באיזה אלגוריתם מוצפנות הודעות שנשמרות במסד הנתונים, ובאיזה אורך מפתח?",
+      "he:tr": "How are messages stored in the database encrypted, and what key length is used?"
+    },
+    "HE028": {
+      "he": "באיזו מדינה ובאיזה מרכז נתונים נשמרים נתוני החשבון שלי?",
+      "he:tr": "In which country and data center are my account data stored?"
+    },
+    "HE029": {
+      "he": "אחרי כמה ימים נמחקת אוטומטית היסטוריית השיחות לפי מדיניות שמירת הנתונים?",
+      "he:tr": "After how many days will the conversation history be automatically deleted according to the data retention policy?"
+    },
+    "HE030": {
+      "he": "מה סכום הפיצוי הכספי המדויק שמגיע לי אם השירות מושבת לשעתיים?",
+      "he:tr": "What is the exact financial compensation I receive if the service is down for two hours?"
+    }
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "status": "complete",
+  "plan": {
+    "eval_set": "v3_150",
+    "embed": [
+      "bge-m3"
+    ],
+    "phase1": [
+      "rr-0.6b",
+      "bge-rr-m3"
+    ],
+    "phase2": "rr-4b",
+    "phase2_top_n": {
+      "he": 3,
+      "ar": 2,
+      "ru": 2,
+      "en": 1
+    },
+    "modes": [
+      "he",
+      "he:tr",
+      "he+tr",
+      "ar",
+      "ar:tr",
+      "ar+tr",
+      "ru",
+      "ru:tr",
+      "ru+tr",
+      "en"
+    ],
+    "ks": [
+      20,
+      50
+    ]
+  },
+  "embed_models": {
+    "bge-m3": {
+      "repo": "BAAI/bge-m3",
+      "rev": "5617a9f61b028005a4858fdac845db406aefb181",
+      "dtype": "float16",
+      "family": "bge",
+      "doc_batch": 16,
+      "key": "bge-m3"
+    }
+  },
+  "rerankers": {
+    "rr-0.6b": {
+      "repo": "Qwen/Qwen3-Reranker-0.6B",
+      "rev": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+      "dtype": "float16",
+      "batch": 32,
+      "key": "rr-0.6b"
+    },
+    "bge-rr-m3": {
+      "repo": "BAAI/bge-reranker-v2-m3",
+      "rev": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+      "dtype": "float16",
+      "batch": 32,
+      "family": "cross",
+      "max_length": 2048,
+      "key": "bge-rr-m3"
+    },
+    "rr-4b": {
+      "repo": "Qwen/Qwen3-Reranker-4B",
+      "rev": "22e683669bc0f0bd69640a1354a6d0aebcfeede5",
+      "dtype": "bfloat16",
+      "batch": 16,
+      "key": "rr-4b"
+    }
+  },
+  "translator": {
+    "key": "qwen3-8b-tr",
+    "repo": "Qwen/Qwen3-8B",
+    "rev": "b968826d9c46dd6066d109eabc6255188de91218",
+    "dtype": "bfloat16"
+  },
+  "translate_system": {
+    "to_en": {
+      "he": "You translate Hebrew user questions about the ScenarioBot product (a WhatsApp conversation testing platform) into natural English.\nKeep product names, UI labels, button names, API paths, status values, codes and any English words exactly as written (for example Playback, firing, Pending, TWO_FACTOR_REQUIRED, API Explorer, Cloud API).\nProduct vocabulary: תרחיש=scenario, תזמון=schedule, בוט/סוכן=agent, תבנית=template, רכיב=component (step), הרצה מקבילית=parallel execution, טלפון מושכר=rented phone, אימות דו-שלבי=two-step verification, מסלול=plan, שיחה=call or conversation, עורך התרחישים=scenario designer.\nOutput only the English question, on one line, with no quotes and no explanation.",
+      "ar": "You translate Arabic user questions about the ScenarioBot product (a WhatsApp conversation testing platform) into natural English.\nKeep product names, UI labels, button names, API paths, status values, codes and any English words exactly as written (for example Playback, firing, Pending, TWO_FACTOR_REQUIRED, API Explorer, Cloud API).\nProduct vocabulary: سيناريو=scenario, جدولة=schedule, وكيل/بوت=agent, قالب=template, مكوّن/خطوة=component (step), تنفيذ متوازٍ=parallel execution, هاتف مستأجر=rented phone, التحقق بخطوتين=two-step verification, خطة/باقة=plan, مكالمة/محادثة=call or conversation, مصمم السيناريو=scenario designer.\nOutput only the English question, on one line, with no quotes and no explanation.",
+      "ru": "You translate Russian user questions about the ScenarioBot product (a WhatsApp conversation testing platform) into natural English.\nKeep product names, UI labels, button names, API paths, status values, codes and any English words exactly as written (for example Playback, firing, Pending, TWO_FACTOR_REQUIRED, API Explorer, Cloud API).\nProduct vocabulary: сценарий=scenario, расписание=schedule, агент/бот=agent, шаблон=template, компонент/шаг=component (step), параллельное выполнение=parallel execution, арендованный телефон=rented phone, двухэтапная проверка=two-step verification, тариф/план=plan, звонок/разговор=call or conversation, конструктор сценариев=scenario designer.\nOutput only the English question, on one line, with no quotes and no explanation."
+    },
+    "from_en": {
+      "he": "Translate the English question about the ScenarioBot product into natural Hebrew, the way a real user would type it.\nKeep product names, UI labels, button names, API paths, status values and codes in English exactly as written.\nProduct vocabulary (target term = English): תרחיש=scenario, תזמון=schedule, בוט/סוכן=agent, תבנית=template, רכיב=component (step), הרצה מקבילית=parallel execution, טלפון מושכר=rented phone, אימות דו-שלבי=two-step verification, מסלול=plan, שיחה=call or conversation, עורך התרחישים=scenario designer.\nOutput only the Hebrew question, on one line, with no quotes and no explanation.",
+      "ar": "Translate the English question about the ScenarioBot product into natural Arabic, the way a real user would type it.\nKeep product names, UI labels, button names, API paths, status values and codes in English exactly as written.\nProduct vocabulary (target term = English): سيناريو=scenario, جدولة=schedule, وكيل/بوت=agent, قالب=template, مكوّن/خطوة=component (step), تنفيذ متوازٍ=parallel execution, هاتف مستأجر=rented phone, التحقق بخطوتين=two-step verification, خطة/باقة=plan, مكالمة/محادثة=call or conversation, مصمم السيناريو=scenario designer.\nOutput only the Arabic question, on one line, with no quotes and no explanation.",
+      "ru": "Translate the English question about the ScenarioBot product into natural Russian, the way a real user would type it.\nKeep product names, UI labels, button names, API paths, status values and codes in English exactly as written.\nProduct vocabulary (target term = English): сценарий=scenario, расписание=schedule, агент/бот=agent, шаблон=template, компонент/шаг=component (step), параллельное выполнение=parallel execution, арендованный телефон=rented phone, двухэтапная проверка=two-step verification, тариф/план=plan, звонок/разговор=call or conversation, конструктор сценариев=scenario designer.\nOutput only the Russian question, on one line, with no quotes and no explanation."
+    }
+  },
+  "catalog_sha256": "d424b799bebb6f0a3df04ddfe9eaed0d59829b1f80a17b9a99ff342b807f2981",
+  "inputs_sha256": {
+    "catalog.json": "d424b799bebb6f0a3df04ddfe9eaed0d59829b1f80a17b9a99ff342b807f2981",
+    "ground_truth_fresh_en_30.json": "550233d13bad1b914148773bd4f6d65ee4a9c604dc9b6042091ef8800b9fabb7",
+    "ground_truth_fresh_he_30_v1.json": "2ab260f34dd844c5edd56ceb6bc3ee06cfe36925bce0c8e9f927424f05ea4f7b",
+    "ground_truth_v3.json": "f9f9bb720792e54c4ebb5ad2e27c72f20d99f2d7a7458a6a397a7ef365042b66",
+    "historical_v3_top20.csv": "b64c146dd01d41a093d1f1c37c835dee7049f383cb49b5ee79cff094b6756607"
+  },
+  "gpu": "NVIDIA A40",
+  "versions": {
+    "torch": "2.8.0+cu129",
+    "transformers": "4.57.6",
+    "sentence-transformers": "5.7.0",
+    "accelerate": "1.16.0",
+    "numpy": "2.5.4",
+    "pandas": "2.3.3"
+  },
+  "phase2_configs": [
+    [
+      "bge-m3",
+      "ar",
+      20
+    ],
+    [
+      "bge-m3",
+      "ar+tr",
+      20
+    ],
+    [
+      "bge-m3",
+      "en",
+      20
+    ],
+    [
+      "bge-m3",
+      "he",
+      20
+    ],
+    [
+      "bge-m3",
+      "he+tr",
+      20
+    ],
+    [
+      "bge-m3",
+      "he:tr",
+      20
+    ],
+    [
+      "bge-m3",
+      "ru+tr",
+      20
+    ],
+    [
+      "bge-m3",
+      "ru+tr",
+      50
+    ]
+  ],
+  "query_source": {
+    "ar": "synthetic",
+    "he": "native",
+    "ru": "synthetic",
+    "en": "native"
+  },
+  "embed_query_ms_median": {
+    "bge-m3": 12.056562001816928
+  },
+  "translate_ms_median": {
+    "ar": 79.77038956232718,
+    "he": 77.08440981150488,
+    "ru": 82.32523137485259
+  },
+  "reranker_stats": {
+    "rr-0.6b": {
+      "pairs_total": 61116,
+      "pairs_computed": 0,
+      "seconds": 0.0,
+      "ms_per_pair": 7.243049060825634
+    },
+    "bge-rr-m3": {
+      "pairs_total": 61116,
+      "pairs_computed": 61116,
+      "seconds": 182.79373114201007,
+      "ms_per_pair": 2.9909308714904457
+    },
+    "rr-4b": {
+      "pairs_total": 35845,
+      "pairs_computed": 16009,
+      "seconds": 522.4709469750524,
+      "ms_per_pair": 28.047048621173925
+    }
+  },
+  "threshold": 2,
+  "k_values": [
+    1,
+    3,
+    5,
+    10,
+    20
+  ],
+  "ap_denominator": "min(k,total_relevant)"
+}

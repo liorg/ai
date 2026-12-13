@@ -1,0 +1,482 @@
+{
+  "ar:H001": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ar:H002": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ar:H003": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "ar:H004": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ar:H005": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ar:H006": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ar:H007": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ar:H008": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ar:H009": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "ar:H010": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ar:H011": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ar:H012": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ar:H013": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ar:H014": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ar:H015": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ar:H016": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ar:H017": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "ar:H018": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ar:H019": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "ar:H020": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "ar:H021": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ar:H022": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ar:H023": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "ar:H024": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "ar:H025": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "ar:H026": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ar:H027": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ar:H028": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "ar:H029": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ar:H030": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "en:H001": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "en:H002": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "en:H003": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "en:H004": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "en:H005": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "en:H006": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "en:H007": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "en:H008": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "en:H009": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "en:H010": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "en:H011": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "en:H012": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "en:H013": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "en:H014": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "en:H015": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "en:H016": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "en:H017": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "en:H018": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "en:H019": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "en:H020": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "en:H021": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "en:H022": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "en:H023": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "en:H024": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "en:H025": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "en:H026": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "en:H027": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "en:H028": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "en:H029": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "en:H030": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "he:HE001": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "he:HE002": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "he:HE003": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "he:HE004": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "he:HE005": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "he:HE006": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "he:HE007": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "he:HE008": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "he:HE009": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "he:HE010": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "he:HE011": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "he:HE012": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "he:HE013": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "he:HE014": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "he:HE015": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "he:HE016": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "he:HE017": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "he:HE018": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "he:HE019": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "he:HE020": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "he:HE021": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "he:HE022": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "he:HE023": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "he:HE024": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "he:HE025": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "he:HE026": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "he:HE027": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "he:HE028": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "he:HE029": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "he:HE030": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ru:H001": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ru:H002": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "ru:H003": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ru:H004": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ru:H005": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ru:H006": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ru:H007": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ru:H008": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "ru:H009": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ru:H010": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "ru:H011": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "ru:H012": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "ru:H013": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "ru:H014": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ru:H015": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ru:H016": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "ru:H017": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "ru:H018": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ru:H019": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "ru:H020": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "ru:H021": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ru:H022": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "ru:H023": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ru:H024": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "ru:H025": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ru:H026": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ru:H027": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ],
+  "ru:H028": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ru:H029": [
+    "gemma3-12b",
+    "dictalm-12b"
+  ],
+  "ru:H030": [
+    "dictalm-12b",
+    "gemma3-12b"
+  ]
+}

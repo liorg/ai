@@ -1,0 +1,1360 @@
+{
+  "source": {
+    "ar": "synthetic",
+    "he": "native",
+    "ru": "synthetic",
+    "en": "native"
+  },
+  "texts": {
+    "Q001": {
+      "en": "How do I run a schedule immediately?",
+      "he": "איך מריצים תזמון עכשיו?",
+      "ar": "كيف يمكنني تشغيل الجدولة فورًا؟",
+      "ru": "Как я могу запустить расписание немедленно?",
+      "ar:tr": "How can I run the schedule immediately?",
+      "he:tr": "How do you run a schedule now?",
+      "ru:tr": "How can I run the schedule immediately?"
+    },
+    "Q002": {
+      "en": "Can I sign in without entering a password?",
+      "he": "אפשר להתחבר בלי להזין סיסמה?",
+      "ar": "هل يمكنني الدخول دون إدخال كلمة مرور؟",
+      "ru": "Могу ли я войти без ввода пароля?",
+      "ar:tr": "Can I log in without entering a password?",
+      "he:tr": "Can you connect without entering a password?",
+      "ru:tr": "Can I log in without entering a password?"
+    },
+    "Q003": {
+      "en": "How do I reset a forgotten password?",
+      "he": "איך מאפסים סיסמה ששכחתי?",
+      "ar": "كيف أقوم بإعادة تعيين كلمة المرور المنسية؟",
+      "ru": "Как сбросить забытый пароль?",
+      "ar:tr": "How do I reset a forgotten password?",
+      "he:tr": "How do you reset a forgotten password?",
+      "ru:tr": "How do I reset a forgotten password?"
+    },
+    "Q004": {
+      "en": "What is the difference between a linked phone and Cloud API?",
+      "he": "מה ההבדל בין טלפון מקושר ל-Cloud API?",
+      "ar": "ما الفرق بين الهاتف المرتبط والإنترنت السحابي؟",
+      "ru": "Какая разница между связанным телефоном и Cloud API?",
+      "ar:tr": "What is the difference between the rented phone and the cloud internet?",
+      "he:tr": "What is the difference between a rented phone and Cloud API?",
+      "ru:tr": "What is the difference between a linked phone and Cloud API?"
+    },
+    "Q005": {
+      "en": "Why is the Add Phone button greyed out?",
+      "he": "למה כפתור הוספת טלפון מושבת?",
+      "ar": "لماذا زر إضافة الهاتف مظلل؟",
+      "ru": "Почему кнопка Добавить телефон серая?",
+      "ar:tr": "Why is the Add Phone button dimmed?",
+      "he:tr": "Why is the add rented phone button disabled?",
+      "ru:tr": "Why is the Add Phone button gray?"
+    },
+    "Q006": {
+      "en": "How can I export a scenario to a file?",
+      "he": "איך מייצאים תרחיש לקובץ?",
+      "ar": "كيف يمكنني تصدير سيناريو إلى ملف؟",
+      "ru": "Как я могу экспортировать сценарий в файл?",
+      "ar:tr": "How can I export a scenario to a file?",
+      "he:tr": "How do you export a scenario to a file?",
+      "ru:tr": "How can I export a scenario to a file?"
+    },
+    "Q007": {
+      "en": "What happens if I override a published scenario during import?",
+      "he": "מה קורה אם אני דורס תרחיש מפורסם בזמן ייבוא?",
+      "ar": "ماذا يحدث إذا قمت بتجاوز سيناريو نُشر أثناء الاستيراد؟",
+      "ru": "Что происходит, если я перезапишу опубликованный сценарий во время импорта?",
+      "ar:tr": "What happens if you exceed a published scenario during import?",
+      "he:tr": "What happens if I overwrite a published scenario during import?",
+      "ru:tr": "What happens if I overwrite a published scenario during import?"
+    },
+    "Q008": {
+      "en": "What is the difference between saving and publishing a scenario?",
+      "he": "מה ההבדל בין שמירה לפרסום של תרחיש?",
+      "ar": "ما الفرق بين حفظ ونشر السيناريو؟",
+      "ru": "Какая разница между сохранением и публикацией сценария?",
+      "ar:tr": "What is the difference between saving and publishing a scenario?",
+      "he:tr": "What is the difference between saving and publishing a scenario?",
+      "ru:tr": "What is the difference between saving and publishing a scenario?"
+    },
+    "Q009": {
+      "en": "Where can I check whether a scheduled call ran last night?",
+      "he": "איפה בודקים אם שיחה מתוזמנת התבצעה אתמול בלילה?",
+      "ar": "أين يمكنني التحقق من أن المكالمة المجدولة تعملت بالأمس؟",
+      "ru": "Где я могу проверить, был ли запущен запланированный звонок вчера вечером?",
+      "ar:tr": "Where can I check if the scheduled call worked yesterday?",
+      "he:tr": "Where can you check if a scheduled conversation was executed last night?",
+      "ru:tr": "Where can I check if the scheduled call was run last evening?"
+    },
+    "Q010": {
+      "en": "Which API endpoint runs an existing schedule immediately?",
+      "he": "איזה endpoint ב-API מריץ תזמון קיים מיד?",
+      "ar": "ما هو نقطة النهاية API التي تقوم بتشغيل جدولة موجودة فورًا؟",
+      "ru": "Какой API endpoint запускает существующее расписание немедленно?",
+      "ar:tr": "What is the API endpoint that runs an existing schedule immediately?",
+      "he:tr": "Which API endpoint runs an existing schedule immediately?",
+      "ru:tr": "Which API endpoint triggers an existing schedule immediately?"
+    },
+    "Q011": {
+      "en": "What does ScenarioBot do?",
+      "he": "מה עושה מערכת ScenarioBot?",
+      "ar": "ما هي وظيفة سيناريو بوت؟",
+      "ru": "Что делает ScenarioBot?",
+      "ar:tr": "What is the purpose of the ScenarioBot?",
+      "he:tr": "What does the ScenarioBot system do?",
+      "ru:tr": "What does ScenarioBot do?"
+    },
+    "Q012": {
+      "en": "What are the main uses of ScenarioBot?",
+      "he": "מהם השימושים המרכזיים במערכת?",
+      "ar": "ما هي الاستخدامات الرئيسية لسيناريو بوت؟",
+      "ru": "Какие основные用途 ScenarioBot?",
+      "ar:tr": "What are the main uses of ScenarioBot?",
+      "he:tr": "What are the main uses of the system?",
+      "ru:tr": "What are the main uses of ScenarioBot?"
+    },
+    "Q013": {
+      "en": "What entities do I work with in ScenarioBot?",
+      "he": "עם אילו ישויות עובדים במערכת?",
+      "ar": "ما هي العناصر التي أعمل بها في ScenarioBot؟",
+      "ru": "Какие сущности я работаю в ScenarioBot?",
+      "ar:tr": "What elements do I work with in ScenarioBot?",
+      "he:tr": "Which entities are involved in the system?",
+      "ru:tr": "What entities am I working with in ScenarioBot?"
+    },
+    "Q014": {
+      "en": "How do I sign in using GitHub?",
+      "he": "איך מתחברים באמצעות GitHub?",
+      "ar": "كيف أقوم بالتسجيل باستخدام GitHub؟",
+      "ru": "Как я могу войти с помощью GitHub?",
+      "ar:tr": "How do I register using GitHub?",
+      "he:tr": "How do you connect via GitHub?",
+      "ru:tr": "How can I log in with GitHub?"
+    },
+    "Q015": {
+      "en": "How do I register a new account?",
+      "he": "איך פותחים חשבון חדש?",
+      "ar": "كيف أقوم بتسجيل حساب جديد؟",
+      "ru": "Как зарегистрировать новый аккаунт?",
+      "ar:tr": "How do I create a new account?",
+      "he:tr": "How do you open a new account?",
+      "ru:tr": "How do I register a new account?"
+    },
+    "Q016": {
+      "en": "How do I sign out?",
+      "he": "איך מתנתקים מהחשבון?",
+      "ar": "كيف أ Sign Out؟",
+      "ru": "Как выйти из системы?",
+      "ar:tr": "How do I Sign Out?",
+      "he:tr": "How do you log out of the account?",
+      "ru:tr": "How do I log out of the system?"
+    },
+    "Q017": {
+      "en": "How do I interpret a phone card?",
+      "he": "איך קוראים את הנתונים בכרטיס טלפון?",
+      "ar": "كيف أفسر بطاقة هاتف؟",
+      "ru": "Как интерпретировать телефонную карту?",
+      "ar:tr": "How do I interpret a phone card?",
+      "he:tr": "How do you view the data in the phone card?",
+      "ru:tr": "How to interpret the phone card?"
+    },
+    "Q018": {
+      "en": "Why is my phone card dimmed?",
+      "he": "למה כרטיס הטלפון שלי אפור?",
+      "ar": "لماذا تم تعتيم بطاقة الهاتف الخاصة بي؟",
+      "ru": "Почему карта телефона у меня затуманилась?",
+      "ar:tr": "Why was my phone card dimmed?",
+      "he:tr": "Why is my rented phone card gray?",
+      "ru:tr": "Why is my phone map getting blurry?"
+    },
+    "Q019": {
+      "en": "How do I add a phone?",
+      "he": "איך מוסיפים טלפון?",
+      "ar": "كيف أضيف هاتفًا؟",
+      "ru": "Как добавить телефон?",
+      "ar:tr": "How do I add a rented phone?",
+      "he:tr": "How do you add a phone?",
+      "ru:tr": "How to add a phone?"
+    },
+    "Q020": {
+      "en": "How do I connect a phone after entering its details?",
+      "he": "איך מחברים טלפון אחרי הזנת הפרטים?",
+      "ar": "كيف أقوم بربط الهاتف بعد إدخال تفاصيله؟",
+      "ru": "Как подключить телефон после ввода его деталей?",
+      "ar:tr": "How do I connect the phone after entering its details?",
+      "he:tr": "How do you connect a phone after entering the details?",
+      "ru:tr": "How to connect a phone after entering its details?"
+    },
+    "Q021": {
+      "en": "How do I reconnect a phone?",
+      "he": "איך מחברים מחדש טלפון?",
+      "ar": "كيف أعيد ربط هاتف مستأجر؟",
+      "ru": "Как восстановить связь с телефоном?",
+      "ar:tr": "How do I reconnect a rented phone?",
+      "he:tr": "How do you reconnect a rented phone?",
+      "ru:tr": "How do I restore connection with the phone?"
+    },
+    "Q022": {
+      "en": "What is removed when I delete a phone?",
+      "he": "מה נמחק כשמוחקים טלפון?",
+      "ar": "ماذا يتم حذفه عندما أقوم بحذف هاتف مستأجر؟",
+      "ru": "Что удаляется, когда я удаляю телефон?",
+      "ar:tr": "What gets deleted when I delete a rented phone?",
+      "he:tr": "What gets deleted when deleting a rented phone?",
+      "ru:tr": "What is deleted when I delete a phone?"
+    },
+    "Q023": {
+      "en": "Why is adding an agent more than filling in a form?",
+      "he": "למה הוספת בוט דורשת יותר ממילוי טופס?",
+      "ar": "لماذا إضافة وكيل أكثر من ملء نموذج؟",
+      "ru": "Почему добавление агента требует больше, чем заполнение формы?",
+      "ar:tr": "Why add an agent instead of just filling a form?",
+      "he:tr": "Why does adding an agent require more than filling out a form?",
+      "ru:tr": "Why does adding an agent require more than just filling out a form?"
+    },
+    "Q024": {
+      "en": "What details do I enter for a new agent?",
+      "he": "אילו פרטים מזינים לבוט חדש?",
+      "ar": "ما التفاصيل التي أدخلها لمستخدم جديد؟",
+      "ru": "Какие детали вводятся для нового агента?",
+      "ar:tr": "What details did I enter for a new user?",
+      "he:tr": "What details are required for a new agent?",
+      "ru:tr": "What details are entered for a new agent?"
+    },
+    "Q025": {
+      "en": "How does the PING stage work?",
+      "he": "איך עובד שלב PING?",
+      "ar": "كيف يعمل مرحلة PING؟",
+      "ru": "Как работает этап PING?",
+      "ar:tr": "How does the PING step work?",
+      "he:tr": "How does the PING step work?",
+      "ru:tr": "How does the PING step work?"
+    },
+    "Q026": {
+      "en": "How do I select the agent's reply during setup?",
+      "he": "איך בוחרים את תשובת הבוט בהגדרה?",
+      "ar": "كيف أختار رد الوكيل أثناء التكوين؟",
+      "ru": "Как выбрать ответ агента во время настройки?",
+      "ar:tr": "How do I choose the agent's response during configuration?",
+      "he:tr": "How do you select the agent's response in the settings?",
+      "ru:tr": "How to choose the agent's response during setup?"
+    },
+    "Q027": {
+      "en": "What happens in the PONG stage?",
+      "he": "מה קורה בשלב PONG?",
+      "ar": "ماذا يحدث في مرحلة PONG؟",
+      "ru": "Что происходит в этапе PONG?",
+      "ar:tr": "What happens in the PONG phase?",
+      "he:tr": "What happens in the PONG step?",
+      "ru:tr": "What happens in the PONG stage?"
+    },
+    "Q028": {
+      "en": "What does an inactive agent mean?",
+      "he": "מה המשמעות של בוט לא פעיל?",
+      "ar": "ما معنى وكيل غير نشط؟",
+      "ru": "Что означает неактивный агент?",
+      "ar:tr": "What does an inactive agent mean?",
+      "he:tr": "What does it mean for an agent to be inactive?",
+      "ru:tr": "What does an inactive agent mean?"
+    },
+    "Q029": {
+      "en": "What does ignoring an agent mean?",
+      "he": "מה המשמעות של התעלמות מבוט?",
+      "ar": "ما معنى تجاهل الوكيل؟",
+      "ru": "Что означает игнорирование агента?",
+      "ar:tr": "What does it mean for an agent to be ignored?",
+      "he:tr": "What does agent ignoring mean?",
+      "ru:tr": "What does agent ignoring mean?"
+    },
+    "Q030": {
+      "en": "What are the three columns on the scenarios screen?",
+      "he": "מהן שלוש העמודות במסך התרחישים?",
+      "ar": "ما هي الثلاثة أعمدة على شاشة السيناريو؟",
+      "ru": "Какие три колонки на экране сценариев?",
+      "ar:tr": "What are the three columns on the scenario screen?",
+      "he:tr": "What are the three columns on the Scenario screen?",
+      "ru:tr": "What are the three columns on the scenario screen?"
+    },
+    "Q031": {
+      "en": "How do I find an existing scenario?",
+      "he": "איך מוצאים תרחיש קיים?",
+      "ar": "كيف يمكنني العثور على سيناريو موجود؟",
+      "ru": "Как найти существующий сценарий?",
+      "ar:tr": "How can I find an existing scenario?",
+      "he:tr": "How do you find an existing scenario?",
+      "ru:tr": "How do I find an existing scenario?"
+    },
+    "Q032": {
+      "en": "How does the scenario designer work?",
+      "he": "איך עובד עורך התרחישים?",
+      "ar": "كيف يعمل مصمم السيناريو؟",
+      "ru": "Как работает конструктор сценариев?",
+      "ar:tr": "How does the scenario designer work?",
+      "he:tr": "How does the scenario designer work?",
+      "ru:tr": "How does the scenario designer work?"
+    },
+    "Q033": {
+      "en": "How do I navigate a long scenario?",
+      "he": "איך מנווטים בתרחיש ארוך?",
+      "ar": "كيف أتنقل في سيناريو طويل؟",
+      "ru": "Как мне навиговать по длинному сценарию?",
+      "ar:tr": "How do I navigate through a long scenario?",
+      "he:tr": "How do you navigate through a long scenario?",
+      "ru:tr": "How do I navigate through a long scenario?"
+    },
+    "Q034": {
+      "en": "How do I add a component without dragging?",
+      "he": "איך מוסיפים רכיב בלי לגרור אותו?",
+      "ar": "كيف أضيف مكونًا دون سحب؟",
+      "ru": "Как добавить компонент без перетаскивания?",
+      "ar:tr": "How do I add a component without dragging?",
+      "he:tr": "How do you add a component without dragging it?",
+      "ru:tr": "How to add a component without dragging?"
+    },
+    "Q035": {
+      "en": "How are templates matched during import?",
+      "he": "איך מתאימים תבניות בזמן ייבוא?",
+      "ar": "كيف يتم تطابق القوالب أثناء الاستيراد؟",
+      "ru": "Как шаблоны сопоставляются во время импорта?",
+      "ar:tr": "How are templates matched during import?",
+      "he:tr": "How do templates adapt during import?",
+      "ru:tr": "How are templates matched during import?"
+    },
+    "Q036": {
+      "en": "What is the difference between EXPECT and SEND?",
+      "he": "מה ההבדל בין EXPECT ל-SEND?",
+      "ar": "ما الفرق بين EXPECT و SEND؟",
+      "ru": "Какая разница между EXPECT и SEND?",
+      "ar:tr": "What is the difference between EXPECT and SEND?",
+      "he:tr": "What is the difference between EXPECT and SEND?",
+      "ru:tr": "What is the difference between EXPECT and SEND?"
+    },
+    "Q037": {
+      "en": "How can a scenario receive email?",
+      "he": "איך תרחיש יכול לקבל מייל?",
+      "ar": "كيف يمكن لسيناريو تلقي بريد إلكتروني؟",
+      "ru": "Как сценарий может получать email?",
+      "ar:tr": "How can a scenario receive an email?",
+      "he:tr": "How can a scenario receive an email?",
+      "ru:tr": "How can a scenario receive an email?"
+    },
+    "Q038": {
+      "en": "What matching modes are available?",
+      "he": "אילו מצבי התאמה קיימים?",
+      "ar": "ما هي الوضعيات المتاحة للتطابق؟",
+      "ru": "Какие режимы совпадения доступны?",
+      "ar:tr": "What are the available statuses for matching?",
+      "he:tr": "What are the available matching states?",
+      "ru:tr": "What matching modes are available?"
+    },
+    "Q039": {
+      "en": "How can I generate a matching pattern?",
+      "he": "איך מייצרים תבנית התאמה?",
+      "ar": "كيف يمكنني إنشاء نمط تطابق؟",
+      "ru": "Как я могу сгенерировать соответствующий шаблон?",
+      "ar:tr": "How can I create a matching template?",
+      "he:tr": "How do you create a matching template?",
+      "ru:tr": "How can I generate the appropriate template?"
+    },
+    "Q040": {
+      "en": "Can I set a timeout for an individual step?",
+      "he": "אפשר להגדיר זמן המתנה לרכיב בודד?",
+      "ar": "هل يمكنني تحديد وقت انتهاء الصلاحية لخطوة فردية؟",
+      "ru": "Могу ли я установить таймаут для отдельного шага?",
+      "ar:tr": "Can I set an expiration time for an individual step?",
+      "he:tr": "Can you define a timeout for a single component?",
+      "ru:tr": "Can I set a timeout for a single step?"
+    },
+    "Q041": {
+      "en": "What are the two input modes?",
+      "he": "מהם שני מצבי הקלט?",
+      "ar": "ما هي الوضعان المدخلان؟",
+      "ru": "Какие есть два режима ввода?",
+      "ar:tr": "What are the two input states?",
+      "he:tr": "What are the two input states?",
+      "ru:tr": "What are the two input modes available?"
+    },
+    "Q042": {
+      "en": "What happens when a reply does not match?",
+      "he": "מה קורה כשהתשובה לא מתאימה?",
+      "ar": "ماذا يحدث عندما لا تتطابق الردود؟",
+      "ru": "Что происходит, когда ответ не совпадает?",
+      "ar:tr": "What happens when responses do not match?",
+      "he:tr": "What happens when the response is not appropriate?",
+      "ru:tr": "What happens when the response does not match?"
+    },
+    "Q043": {
+      "en": "How does a SEND code card generate a reply?",
+      "he": "איך רכיב קוד SEND מייצר תשובה?",
+      "ar": "كيف تُنتج بطاقة إرسال كود رد؟",
+      "ru": "Как SEND кодовая карта генерирует ответ?",
+      "ar:tr": "How do you generate a response code card?",
+      "he:tr": "How does the SEND code component generate a response?",
+      "ru:tr": "How does the SEND code card generate a response?"
+    },
+    "Q044": {
+      "en": "How does an EXPECT code card judge a reply?",
+      "he": "איך רכיב קוד EXPECT בודק תשובה?",
+      "ar": "كيف يقيم كرت الكود EXPECT الرد؟",
+      "ru": "Как EXPECT-карта сценария оценивает ответ?",
+      "ar:tr": "How does the EXPECT code card evaluate the response?",
+      "he:tr": "How does the EXPECT code component check the response?",
+      "ru:tr": "How does the scenario's EXPECT map evaluate the response?"
+    },
+    "Q045": {
+      "en": "What is playback in the scenario designer?",
+      "he": "מהו Playback בעורך התרחישים?",
+      "ar": "ما هو التشغيل التلقائي في مصمم السيناريو؟",
+      "ru": "Что такое воспроизведение в конструкторе сценариев?",
+      "ar:tr": "What is automatic execution in the scenario designer?",
+      "he:tr": "What is Playback in the Scenario Designer?",
+      "ru:tr": "What is playback in the scenario designer?"
+    },
+    "Q046": {
+      "en": "Why should I use playback?",
+      "he": "למה כדאי להשתמש ב-Playback?",
+      "ar": "لماذا يجب أن أستخدم التكرار؟",
+      "ru": "Почему мне стоит использовать воспроизведение?",
+      "ar:tr": "Why should I use the repeat feature?",
+      "he:tr": "Why is Playback useful?",
+      "ru:tr": "Why should I use playback?"
+    },
+    "Q047": {
+      "en": "Does playback actually send messages?",
+      "he": "האם Playback באמת שולח הודעות?",
+      "ar": "هل يرسل التشغيل التلقائي الرسائل فعلاً؟",
+      "ru": "Отправляет ли воспроизведение сообщения?",
+      "ar:tr": "Does the automatic execution actually send messages?",
+      "he:tr": "Does Playback actually send messages?",
+      "ru:tr": "Does playback send the message?"
+    },
+    "Q048": {
+      "en": "How do I return to editing after playback?",
+      "he": "איך חוזרים לעריכה אחרי Playback?",
+      "ar": "كيف أعود إلى التحرير بعد التشغيل؟",
+      "ru": "Как вернуться к редактированию после воспроизведения?",
+      "ar:tr": "How do I return to editing after deployment?",
+      "he:tr": "How do you return to editing after Playback?",
+      "ru:tr": "How to return to editing after playback?"
+    },
+    "Q049": {
+      "en": "What is a message template?",
+      "he": "מהי תבנית הודעה?",
+      "ar": "ما هو قالب الرسالة؟",
+      "ru": "Что такое шаблон сообщения?",
+      "ar:tr": "What is the message template?",
+      "he:tr": "What is a message template?",
+      "ru:tr": "What is a message template?"
+    },
+    "Q050": {
+      "en": "Why are message templates needed?",
+      "he": "למה צריך תבניות הודעה?",
+      "ar": "لماذا تحتاج إلى قوالب الرسائل؟",
+      "ru": "Зачем нужны шаблоны сообщений?",
+      "ar:tr": "Why are message templates needed?",
+      "he:tr": "Why are message templates needed?",
+      "ru:tr": "Why are message templates needed?"
+    },
+    "Q051": {
+      "en": "How does template approval work?",
+      "he": "איך עובד אישור תבניות?",
+      "ar": "كيف يعمل الموافقة على القالب؟",
+      "ru": "Как работает одобрение шаблона?",
+      "ar:tr": "How does template approval work?",
+      "he:tr": "How does template verification work?",
+      "ru:tr": "How does template approval work?"
+    },
+    "Q052": {
+      "en": "Are templates shared between Cloud API phones?",
+      "he": "האם תבניות משותפות בין טלפוני Cloud API?",
+      "ar": "هل يتم مشاركة القوالب بين الهواتف API السحابية؟",
+      "ru": "Делятся ли шаблоны между Cloud API телефонами?",
+      "ar:tr": "Are templates shared between Cloud API rented phones?",
+      "he:tr": "Are templates shared between Cloud API rented phones?",
+      "ru:tr": "Are templates shared between Cloud API phones?"
+    },
+    "Q053": {
+      "en": "How do I test-send a template?",
+      "he": "איך שולחים תבנית לבדיקה?",
+      "ar": "كيف أقوم بإرسال نموذج اختبار؟",
+      "ru": "Как я могу отправить тестовое сообщение по шаблону?",
+      "ar:tr": "How do I send a test template?",
+      "he:tr": "How do you send a template for testing?",
+      "ru:tr": "How can I send a test message using a template?"
+    },
+    "Q054": {
+      "en": "How do I use a template inside a scenario?",
+      "he": "איך משתמשים בתבנית בתוך תרחיש?",
+      "ar": "كيف أستخدم قالب داخل سيناريو؟",
+      "ru": "Как использовать шаблон внутри сценария?",
+      "ar:tr": "How do I use a template inside a scenario?",
+      "he:tr": "How do you use a template within a scenario?",
+      "ru:tr": "How to use a template inside a scenario?"
+    },
+    "Q055": {
+      "en": "What is a schedule?",
+      "he": "מהו תזמון?",
+      "ar": "ما هو الجدولة؟",
+      "ru": "Что такое расписание?",
+      "ar:tr": "What is scheduling?",
+      "he:tr": "What is a schedule?",
+      "ru:tr": "What is a schedule?"
+    },
+    "Q056": {
+      "en": "How do I create a scheduled call?",
+      "he": "איך יוצרים שיחה מתוזמנת?",
+      "ar": "كيف أنشئ مكالمة مجدولة؟",
+      "ru": "Как создать запланированный звонок?",
+      "ar:tr": "How do I create a scheduled call?",
+      "he:tr": "How do you create a scheduled conversation?",
+      "ru:tr": "How do I create a scheduled call?"
+    },
+    "Q057": {
+      "en": "What can prevent a scheduled call from starting?",
+      "he": "מה יכול למנוע התחלת שיחה מתוזמנת?",
+      "ar": "ما الذي يمكن أن يمنع البدء من مكالمة مجدولة؟",
+      "ru": "Что может препятствовать запуску запланированного звонка?",
+      "ar:tr": "What can prevent a scheduled call from starting?",
+      "he:tr": "What can prevent a scheduled conversation from starting?",
+      "ru:tr": "What can prevent a scheduled call from starting?"
+    },
+    "Q058": {
+      "en": "Is running a schedule now truly instantaneous?",
+      "he": "האם הרצת תזמון עכשיו מתבצעת ממש מיידית?",
+      "ar": "هل تشغيل الجدولة الآن حقيقيًا فوريًا؟",
+      "ru": "Можно ли запускать расписание сейчас мгновенно?",
+      "ar:tr": "Is the schedule execution now real-time?",
+      "he:tr": "Does running a schedule now start immediately?",
+      "ru:tr": "Can a schedule be started immediately now?"
+    },
+    "Q059": {
+      "en": "Can I run a schedule that is already firing?",
+      "he": "אפשר להריץ תזמון שכבר נמצא במצב firing?",
+      "ar": "هل يمكنني تشغيل جدولة تAlready تُنفذ؟",
+      "ru": "Могу ли я запустить расписание, которое уже запущено?",
+      "ar:tr": "Can I run a schedule that is already running?",
+      "he:tr": "Can a schedule that is already in firing status be run?",
+      "ru:tr": "Can I run a schedule that is already running?"
+    },
+    "Q060": {
+      "en": "What information appears in the live call panel?",
+      "he": "איזה מידע מופיע בחלונית השיחה החיה?",
+      "ar": "ما المعلومات التي تظهر في لوحة المكالمة الحية؟",
+      "ru": "Какая информация отображается в панели живого звонка?",
+      "ar:tr": "What information is displayed in the live conversation dashboard?",
+      "he:tr": "What information is displayed in the live conversation tab?",
+      "ru:tr": "What information is displayed in the live call panel?"
+    },
+    "Q061": {
+      "en": "What do the two live call buttons do?",
+      "he": "מה עושים שני הכפתורים בחלונית השיחה?",
+      "ar": "ما هي وظيفة زر المكالمة الحيةين؟",
+      "ru": "Какие действия выполняются при нажатии на две кнопки живого звонка?",
+      "ar:tr": "What is the function of the Live Call button?",
+      "he:tr": "What do the two buttons in the conversation panel do?",
+      "ru:tr": "What actions are performed when two buttons on a live call are pressed?"
+    },
+    "Q062": {
+      "en": "Why do I see a warning about multiple active calls?",
+      "he": "למה מופיעה אזהרה על כמה שיחות פעילות?",
+      "ar": "لماذا أرى تحذيرًا حول مكالمات نشطة متعددة؟",
+      "ru": "Почему я вижу предупреждение о нескольких активных звонках?",
+      "ar:tr": "Why am I seeing a warning about multiple active calls?",
+      "he:tr": "Why is there a warning about the number of active conversations?",
+      "ru:tr": "Why am I seeing a warning about multiple active calls?"
+    },
+    "Q063": {
+      "en": "Why is there no live call panel?",
+      "he": "למה אין חלונית שיחה חיה?",
+      "ar": "لماذا لا يوجد لوحة مكالمة مباشرة؟",
+      "ru": "Почему нет панели живого звонка?",
+      "ar:tr": "Why is there no direct call panel?",
+      "he:tr": "Why is there no active conversation window?",
+      "ru:tr": "Why is there no live call panel?"
+    },
+    "Q064": {
+      "en": "Where do I find completed calls?",
+      "he": "איפה מוצאים שיחות שהסתיימו?",
+      "ar": "أين أجد المكالمات المكتملة؟",
+      "ru": "Где я могу найти завершенные звонки?",
+      "ar:tr": "Where can I find the completed calls?",
+      "he:tr": "Where can completed conversations be found?",
+      "ru:tr": "Where can I find completed calls?"
+    },
+    "Q065": {
+      "en": "How do I read the call flow diagram?",
+      "he": "איך קוראים את תרשים זרימת השיחה?",
+      "ar": "كيف أقرأ مخطط تدفق المكالمة؟",
+      "ru": "Как я могу прочитать схему потока вызова?",
+      "ar:tr": "How do I read the call flow diagram?",
+      "he:tr": "What is the name of the conversation flow diagram?",
+      "ru:tr": "How can I view the call flow diagram?"
+    },
+    "Q066": {
+      "en": "What is shown in the Events tab?",
+      "he": "מה מוצג בלשונית Events?",
+      "ar": "ما الذي يظهر في تاب الأحداث؟",
+      "ru": "Что отображается в вкладке События?",
+      "ar:tr": "What appears in the Events tab?",
+      "he:tr": "What is displayed on the Events tab?",
+      "ru:tr": "What is displayed in the Events tab?"
+    },
+    "Q067": {
+      "en": "How do I use events and the flow diagram together?",
+      "he": "איך משתמשים יחד באירועים ובתרשים הזרימה?",
+      "ar": "كيف أستخدم الأحداث والرسم التخطيطي معًا؟",
+      "ru": "Как использовать события и схему потока вместе?",
+      "ar:tr": "How do I use events and the flowchart together?",
+      "he:tr": "How do you use events and flowcharts together?",
+      "ru:tr": "How to use events and flow schema together?"
+    },
+    "Q068": {
+      "en": "How does the conversation list work?",
+      "he": "איך עובדת רשימת השיחות?",
+      "ar": "كيف يعمل القائمة الخاصة بالمحادثات؟",
+      "ru": "Как работает список разговоров?",
+      "ar:tr": "How does the conversation list work?",
+      "he:tr": "How does the conversation list work?",
+      "ru:tr": "How does the list of conversations work?"
+    },
+    "Q069": {
+      "en": "What does the Connect button in chat do?",
+      "he": "מה עושה כפתור Connect בצ׳אט?",
+      "ar": "ما هو دور زر Connect في المحادثة؟",
+      "ru": "Какой функцию выполняет кнопка Connect в чате?",
+      "ar:tr": "What is the purpose of the Connect button in the conversation?",
+      "he:tr": "What does the Connect button do in the chat?",
+      "ru:tr": "What function does the Connect button in the chat perform?"
+    },
+    "Q070": {
+      "en": "What is the 24-hour messaging window?",
+      "he": "מהו חלון ההודעות של 24 שעות?",
+      "ar": "ما هو نافذة الرسائل لمدة 24 ساعة؟",
+      "ru": "Что такое 24-часовой окно сообщений?",
+      "ar:tr": "What is the 24-hour message window?",
+      "he:tr": "What is the 24-hour message window?",
+      "ru:tr": "What is the 24-hour message window?"
+    },
+    "Q071": {
+      "en": "How do I send a template from chat?",
+      "he": "איך שולחים תבנית מתוך הצ׳אט?",
+      "ar": "كيف أرسل قالب من المحادثة؟",
+      "ru": "Как отправить шаблон из чата?",
+      "ar:tr": "How do I send a template from the conversation?",
+      "he:tr": "How do you send a template from the chat?",
+      "ru:tr": "How to send a template from a chat?"
+    },
+    "Q072": {
+      "en": "How do I simulate a button press in chat?",
+      "he": "איך מדמים לחיצה על כפתור בצ׳אט?",
+      "ar": "كيف أحاكي نقرة على زر في المحادثة؟",
+      "ru": "Как я могу имитировать нажатие кнопки в чате?",
+      "ar:tr": "How do I simulate a click on a button in the conversation?",
+      "he:tr": "How do you simulate a button click in a chat?",
+      "ru:tr": "How can I simulate clicking a button in a chat?"
+    },
+    "Q073": {
+      "en": "What are parallel executions?",
+      "he": "מהן הרצות מקביליות?",
+      "ar": "ما هي التنفيذات المتوازية؟",
+      "ru": "Что такое параллельное выполнение?",
+      "ar:tr": "What are parallel executions?",
+      "he:tr": "What are parallel executions?",
+      "ru:tr": "What is parallel execution?"
+    },
+    "Q074": {
+      "en": "What objects are created by an execution?",
+      "he": "אילו ישויות נוצרות בהרצה מקבילית?",
+      "ar": "ما الأشياء التي تُنشَأ من خلال تنفيذ؟",
+      "ru": "Какие объекты создаются при выполнении?",
+      "ar:tr": "What are the things that are created through execution?",
+      "he:tr": "Which entities are created in parallel execution?",
+      "ru:tr": "What objects are created during execution?"
+    },
+    "Q075": {
+      "en": "How do I create a parallel execution?",
+      "he": "איך יוצרים הרצה מקבילית?",
+      "ar": "كيف أنشئ تنفيذًا متوازيًا؟",
+      "ru": "Как создать параллельное выполнение?",
+      "ar:tr": "How do I create a parallel execution?",
+      "he:tr": "How do you create parallel execution?",
+      "ru:tr": "How do I create a parallel execution?"
+    },
+    "Q076": {
+      "en": "How do I select target phones for an execution?",
+      "he": "איך בוחרים טלפוני יעד להרצה?",
+      "ar": "كيف أختار الهواتف المستأجرة المستهدفة للتنفيذ؟",
+      "ru": "Как выбрать целевые телефоны для выполнения?",
+      "ar:tr": "How do I choose the rented phones targeted for execution?",
+      "he:tr": "How do you select target phones for execution?",
+      "ru:tr": "How do I select target phones for execution?"
+    },
+    "Q077": {
+      "en": "How do I select the source for an execution?",
+      "he": "איך בוחרים מקור להרצה?",
+      "ar": "كيف أختار مصدر التنفيذ؟",
+      "ru": "Как я могу выбрать источник для выполнения?",
+      "ar:tr": "How do I choose the execution source?",
+      "he:tr": "How do you select a source for execution?",
+      "ru:tr": "How can I choose a source for execution?"
+    },
+    "Q078": {
+      "en": "What does pending mean for an execution?",
+      "he": "מה המשמעות של Pending בהרצה?",
+      "ar": "ما معنى الانتظار بالنسبة للتنفيذ؟",
+      "ru": "Что означает \"pending\" для выполнения?",
+      "ar:tr": "What does Waiting mean in terms of execution?",
+      "he:tr": "What does Pending mean during execution?",
+      "ru:tr": "What does \"pending\" mean for execution?"
+    },
+    "Q079": {
+      "en": "How do I run an execution?",
+      "he": "איך מפעילים הרצה?",
+      "ar": "كيف أقوم بتشغيل تنفيذ؟",
+      "ru": "Как я могу запустить выполнение?",
+      "ar:tr": "How do I start an execution?",
+      "he:tr": "How do you start a playback?",
+      "ru:tr": "How can I start a run?"
+    },
+    "Q080": {
+      "en": "How do I verify my phone number?",
+      "he": "איך מאמתים את מספר הטלפון שלי?",
+      "ar": "كيف أقوم بتأكيد رقم هاتفي؟",
+      "ru": "Как я могу проверить свой номер телефона?",
+      "ar:tr": "How do I verify my phone number?",
+      "he:tr": "How do I verify my phone number?",
+      "ru:tr": "How can I check my phone number?"
+    },
+    "Q081": {
+      "en": "What happens to verification when I change my number?",
+      "he": "מה קורה לאימות כשמשנים מספר?",
+      "ar": "ماذا يحدث للتحقق عند تغيير رقمي؟",
+      "ru": "Что происходит с проверкой при изменении номера?",
+      "ar:tr": "What happens to two-step verification when changing your number?",
+      "he:tr": "What happens to two-step verification when changing a number?",
+      "ru:tr": "What happens to the verification when the number is changed?"
+    },
+    "Q082": {
+      "en": "How do I manage trusted domains?",
+      "he": "איך מנהלים דומיינים מורשים?",
+      "ar": "كيف أقوم بإدارة النطاقات الموثوقة؟",
+      "ru": "Как управлять доверенными доменами?",
+      "ar:tr": "How do I manage trusted ranges?",
+      "he:tr": "How do you manage authorized domains?",
+      "ru:tr": "How to manage trusted domains?"
+    },
+    "Q083": {
+      "en": "How do I configure email notifications?",
+      "he": "איך מגדירים התראות במייל?",
+      "ar": "كيف أقوم بتكوين إشعارات البريد الإلكتروني؟",
+      "ru": "Как настроить уведомления по электронной почте?",
+      "ar:tr": "How do I set up email notifications?",
+      "he:tr": "How do you define email notifications?",
+      "ru:tr": "How do I set up email notifications?"
+    },
+    "Q084": {
+      "en": "How do I switch to dark mode?",
+      "he": "איך עוברים למצב כהה?",
+      "ar": "كيف أقوم بالتبديل إلى الوضع الداكن؟",
+      "ru": "Как переключиться в темный режим?",
+      "ar:tr": "How do I switch to dark mode?",
+      "he:tr": "How do you enter dark mode?",
+      "ru:tr": "How do I switch to dark mode?"
+    },
+    "Q085": {
+      "en": "Why should I use a clean phone number?",
+      "he": "למה כדאי להשתמש במספר טלפון נקי?",
+      "ar": "لماذا يجب أن أستخدم رقم هاتف نظيف؟",
+      "ru": "Почему мне стоит использовать чистый номер телефона?",
+      "ar:tr": "Why should I use a clean phone number?",
+      "he:tr": "Why is it beneficial to use a clean phone number?",
+      "ru:tr": "Why should I use a clean phone number?"
+    },
+    "Q086": {
+      "en": "Should I keep the linked phone online?",
+      "he": "האם צריך להשאיר את הטלפון המקושר מחובר לאינטרנט?",
+      "ar": "هل يجب أن أترك الهاتف المرتبط متصلًا؟",
+      "ru": "Нужно ли оставлять связанный телефон онлайн?",
+      "ar:tr": "Should I keep the rented phone connected?",
+      "he:tr": "Do I need to keep the rented phone connected to the internet?",
+      "ru:tr": "Is it necessary to keep the linked phone online?"
+    },
+    "Q087": {
+      "en": "How do I get help with my setup?",
+      "he": "איך מקבלים עזרה בהגדרת המערכת?",
+      "ar": "كيف يمكنني الحصول على مساعدة في إعدادي؟",
+      "ru": "Как мне получить помощь с настройкой?",
+      "ar:tr": "How can I get help with my setup?",
+      "he:tr": "How do you get help with setting up the system?",
+      "ru:tr": "How do I get help with setup?"
+    },
+    "Q088": {
+      "en": "I added an agent but nothing works. What should I check?",
+      "he": "הוספתי בוט ושום דבר לא עובד, מה לבדוק?",
+      "ar": "أضفت وكيلًا لكن شيئًا ما لا يعمل. ما الذي يجب أن أتحقق منه؟",
+      "ru": "Я добавил агента, но ничего не работает. Что мне проверить?",
+      "ar:tr": "I added an agent but something isn't working. What should I check?",
+      "he:tr": "I added an agent and nothing is working, what should I check?",
+      "ru:tr": "I added an agent but nothing is working. What should I check?"
+    },
+    "Q089": {
+      "en": "Why won't a call start for my agent?",
+      "he": "למה שיחה לא מתחילה עבור הבוט שלי?",
+      "ar": "لماذا لا تبدأ مكالمة لوكيل الخاص بي؟",
+      "ru": "Почему звонок не начинается для моего агента?",
+      "ar:tr": "Why isn't my agent making a call?",
+      "he:tr": "Why isn't a conversation starting for my bot?",
+      "ru:tr": "Why isn't the call starting for my agent?"
+    },
+    "Q090": {
+      "en": "Why does my phone show disconnected?",
+      "he": "למה הטלפון מופיע כמנותק?",
+      "ar": "لماذا يظهر هاتفى أنه منفصل؟",
+      "ru": "Почему мой телефон показывает отключено?",
+      "ar:tr": "Why is my rented phone showing as disconnected?",
+      "he:tr": "Why is the phone showing as disconnected?",
+      "ru:tr": "Why is my phone showing disabled?"
+    },
+    "Q091": {
+      "en": "Why did my call expire even though the recipient replied?",
+      "he": "למה השיחה פגה למרות שהנמען ענה?",
+      "ar": "لماذا انتهت مكالمةي حتى Though الرد؟",
+      "ru": "Почему мой звонок завершился, хотя получатель ответил?",
+      "ar:tr": "Why did my call end even though there was a response?",
+      "he:tr": "Why did the conversation fail even though the recipient answered?",
+      "ru:tr": "Why did my call end even though the recipient answered?"
+    },
+    "Q092": {
+      "en": "Why won't the pattern assistant generate a pattern?",
+      "he": "למה עוזר יצירת התבניות לא מייצר ביטוי?",
+      "ar": "لماذا لا يُنتج مساعد القالب قوالب؟",
+      "ru": "Почему ассистент шаблона не генерирует шаблон?",
+      "ar:tr": "Why isn't the template assistant generating templates?",
+      "he:tr": "Why does creating templates not help in generating expressions?",
+      "ru:tr": "Why is the template assistant not generating a template?"
+    },
+    "Q093": {
+      "en": "Why is a name missing from my sent message?",
+      "he": "למה חסר שם בהודעה שנשלחה?",
+      "ar": "لماذا لا يظهر اسم المستلم في الرسالة المرسلة مني؟",
+      "ru": "Почему имя отсутствует в отправленном месседже?",
+      "ar:tr": "Why is the recipient's name not appearing in the message sent from me?",
+      "he:tr": "Why is the name missing in the sent message?",
+      "ru:tr": "Why is the name missing in the sent message?"
+    },
+    "Q094": {
+      "en": "Why did my code step store nothing?",
+      "he": "למה רכיב הקוד לא שמר שום ערך?",
+      "ar": "لماذا لم يحفظ خطوة الكود شيئًا؟",
+      "ru": "Почему мой шаг кода не сохранил ничего?",
+      "ar:tr": "Why didn't the code step save anything?",
+      "he:tr": "Why is the code component not retaining any value?",
+      "ru:tr": "Why isn't my code step saving anything?"
+    },
+    "Q095": {
+      "en": "Why did editing a scenario change my old reports?",
+      "he": "למה עריכת תרחיש שינתה דוחות ישנים?",
+      "ar": "لماذا تغيير سيناريو الخاص بي تأثر تقاريري القديمة؟",
+      "ru": "Почему редактирование сценария изменило мои старые отчёты?",
+      "ar:tr": "Why did changing my scenario affect my old reports?",
+      "he:tr": "Why did the scenario editor change old reports?",
+      "ru:tr": "Why did editing the scenario change my old reports?"
+    },
+    "Q096": {
+      "en": "Why is publishing blocked?",
+      "he": "למה אי אפשר לפרסם תרחיש?",
+      "ar": "لماذا تم حظر النشر؟",
+      "ru": "Почему публикация заблокирована?",
+      "ar:tr": "Why was publishing blocked?",
+      "he:tr": "Why can't I publish a scenario?",
+      "ru:tr": "Why is the publication blocked?"
+    },
+    "Q097": {
+      "en": "Why is the Save button disabled?",
+      "he": "למה כפתור השמירה מושבת?",
+      "ar": "لماذا يتم تعطيل زر الحفظ؟",
+      "ru": "Почему кнопка Сохранить отключена?",
+      "ar:tr": "Why is the Save button disabled?",
+      "he:tr": "Why is the save button disabled?",
+      "ru:tr": "Why is the Save button disabled?"
+    },
+    "Q098": {
+      "en": "Why has my template been pending for so long?",
+      "he": "למה התבנית שלי ממתינה לאישור כל כך הרבה זמן?",
+      "ar": "لماذا تم تعيين قلبي للتأجيل لفترة طويلة؟",
+      "ru": "Почему мой шаблон находится в ожидании так долго?",
+      "ar:tr": "Why was my heart scheduled for a long delay?",
+      "he:tr": "Why is my template waiting for approval for so long?",
+      "ru:tr": "Why is my template pending for so long?"
+    },
+    "Q099": {
+      "en": "Why is my template missing from the designer?",
+      "he": "למה התבנית שלי לא מופיעה בעורך?",
+      "ar": "لماذا لا يظهر قلبي في المصمم؟",
+      "ru": "Почему мой шаблон отсутствует в конструкторе сценариев?",
+      "ar:tr": "Why isn't my heart showing up in the designer?",
+      "he:tr": "Why is my template not appearing in the scenario designer?",
+      "ru:tr": "Why is my template missing from the scenario designer?"
+    },
+    "Q100": {
+      "en": "Why does saving fail with not in trusted domains?",
+      "he": "למה השמירה נכשלת בגלל דומיין לא מורשה?",
+      "ar": "لماذا يفشل الحفظ بسبب عدم وجوده في المجالات الموثوقة؟",
+      "ru": "Почему сохранение не удается из-за не доверенных доменов?",
+      "ar:tr": "Why is saving failing due to missing in trusted fields?",
+      "he:tr": "Why is the backup failing due to an unauthorized domain?",
+      "ru:tr": "Why is saving failing due to untrusted domains?"
+    },
+    "Q101": {
+      "en": "Why is my execution stuck on pending?",
+      "he": "למה ההרצה שלי תקועה במצב Pending?",
+      "ar": "لماذا توقف تنفيذي على الانتظار؟",
+      "ru": "Почему моя выполнение застряло на ожидании?",
+      "ar:tr": "Why did the execution stop on waiting?",
+      "he:tr": "Why is my run stuck in the Pending state?",
+      "ru:tr": "Why is my execution stuck on pending?"
+    },
+    "Q102": {
+      "en": "Why does an active schedule never fire?",
+      "he": "למה תזמון פעיל אף פעם לא מופעל?",
+      "ar": "لماذا لا تُنفذ الجدولة النشطة أبداً؟",
+      "ru": "Почему активный расписание никогда не запускается?",
+      "ar:tr": "Why are active schedules never executed?",
+      "he:tr": "Why is an active schedule never executed?",
+      "ru:tr": "Why does an active schedule never start?"
+    },
+    "Q103": {
+      "en": "What is the difference between a draft and a runnable scenario?",
+      "he": "מה ההבדל בין טיוטה לתרחיש שניתן להריץ?",
+      "ar": "ما الفرق بين السيناريو المسودة والسيناريو القابل للتشغيل؟",
+      "ru": "Какая разница между черновиком и запускаемым сценарием?",
+      "ar:tr": "What is the difference between a draft scenario and a runnable scenario?",
+      "he:tr": "What's the difference between a draft and a scenario that can be run?",
+      "ru:tr": "What is the difference between a draft and a runnable scenario?"
+    },
+    "Q104": {
+      "en": "What is the API Explorer?",
+      "he": "מהו API Explorer?",
+      "ar": "ما هو مُستكشف الأنظمة؟",
+      "ru": "Что такое API Explorer?",
+      "ar:tr": "What is the System Explorer?",
+      "he:tr": "What is API Explorer?",
+      "ru:tr": "What is API Explorer?"
+    },
+    "Q105": {
+      "en": "How do I send a request from API Explorer?",
+      "he": "איך שולחים בקשה מתוך API Explorer?",
+      "ar": "كيف أرسل طلب من مُستكشف الأنظمة؟",
+      "ru": "Как отправить запрос из API Explorer?",
+      "ar:tr": "How do I submit a request from the System Explorer?",
+      "he:tr": "How do you send a request from API Explorer?",
+      "ru:tr": "How to send a request from API Explorer?"
+    },
+    "Q106": {
+      "en": "How do I inspect an API response?",
+      "he": "איך בודקים תשובה של API?",
+      "ar": "كيف يمكنني مراجعة استجابة API؟",
+      "ru": "Как я могу проверить ответ API?",
+      "ar:tr": "How can I review the API response?",
+      "he:tr": "How do you check an API response?",
+      "ru:tr": "How can I check the API response?"
+    },
+    "Q107": {
+      "en": "How do I copy an API request as curl?",
+      "he": "איך מעתיקים בקשת API כפקודת curl?",
+      "ar": "كيف أقوم بنسخ طلب API كcurl؟",
+      "ru": "Как скопировать API запрос как curl?",
+      "ar:tr": "How do I copy an API request as curl?",
+      "he:tr": "How do you copy an API request as a curl command?",
+      "ru:tr": "How to copy an API request as curl?"
+    },
+    "Q108": {
+      "en": "Can API Explorer requests change real data?",
+      "he": "האם בקשות ב-API Explorer יכולות לשנות מידע אמיתי?",
+      "ar": "هل يمكن أن تؤثر طلبات مُستكشفة واجهة برمجة التطبيقات على البيانات الحقيقية؟",
+      "ru": "Может ли API Explorer изменять реальные данные?",
+      "ar:tr": "Can API Explorer requests affect real data?",
+      "he:tr": "Can requests in the API Explorer change real information?",
+      "ru:tr": "Can the API Explorer modify real data?"
+    },
+    "Q109": {
+      "en": "How does API authentication work?",
+      "he": "איך עובד אימות מול ה-API?",
+      "ar": "كيف يعمل التحقق من الهوية عبر API؟",
+      "ru": "Как работает аутентификация API?",
+      "ar:tr": "How does two-step verification via API work?",
+      "he:tr": "How does authentication work with the API?",
+      "ru:tr": "How does API authentication work?"
+    },
+    "Q110": {
+      "en": "Which API checks whether I can add a phone?",
+      "he": "איזה API בודק אם אפשר להוסיף טלפון?",
+      "ar": "ما هو الـAPI الذي يتحقق من إمكانية إضافة هاتف؟",
+      "ru": "Какой API проверяет, могу ли я добавить телефон?",
+      "ar:tr": "What is the API that checks the possibility of adding a phone?",
+      "he:tr": "Which API checks if a phone can be added?",
+      "ru:tr": "Which API checks if I can add a phone?"
+    },
+    "Q111": {
+      "en": "Which API returns the current user?",
+      "he": "איזה API מחזיר את המשתמש הנוכחי?",
+      "ar": "ما هو الـ API الذي يرجع المستخدم الحالي؟",
+      "ru": "Какой API возвращает текущего пользователя?",
+      "ar:tr": "Which API returns the current user?",
+      "he:tr": "Which API returns the current user?",
+      "ru:tr": "Which API returns the current user?"
+    },
+    "Q112": {
+      "en": "How do I send a text message through the API?",
+      "he": "איך שולחים הודעת טקסט דרך ה-API?",
+      "ar": "كيف يمكنني إرسال رسالة نصية عبر الـ API؟",
+      "ru": "Как отправить текстовое сообщение через API?",
+      "ar:tr": "How can I send a text message via the API?",
+      "he:tr": "How do you send a text message through the API?",
+      "ru:tr": "How to send a text message through the API?"
+    },
+    "Q113": {
+      "en": "Which endpoint lists active contacts for a phone?",
+      "he": "איזה endpoint מחזיר אנשי קשר פעילים בטלפון?",
+      "ar": "ما هو الـendpoint الذي يعرض القوائم النشطة للفون؟",
+      "ru": "Какой эндпоинт отображает активные контакты для телефона?",
+      "ar:tr": "What is the endpoint that displays the active lists of the phone?",
+      "he:tr": "Which endpoint returns active contacts in the phone?",
+      "ru:tr": "Which endpoint displays active contacts for a phone?"
+    },
+    "Q114": {
+      "en": "How do I retrieve a page of conversation messages via API?",
+      "he": "איך שולפים עמוד הודעות משיחה דרך ה-API?",
+      "ar": "كيف يمكنني استرجاع صفحة من رسائل المحادثة عبر API؟",
+      "ru": "Как я могу получить страницу сообщений разговора через API?",
+      "ar:tr": "How can I retrieve a page of conversation messages via API?",
+      "he:tr": "How do you retrieve a message thread from a conversation via the API?",
+      "ru:tr": "How can I get the conversation message page through the API?"
+    },
+    "Q115": {
+      "en": "How do I publish a scenario through the API?",
+      "he": "איך מפרסמים תרחיש דרך ה-API?",
+      "ar": "كيف يمكنني نشر سيناريو عبر الـ API؟",
+      "ru": "Как опубликовать сценарий через API?",
+      "ar:tr": "How can I deploy a scenario via the API?",
+      "he:tr": "How do you publish a scenario via the API?",
+      "ru:tr": "How to publish a scenario through API?"
+    },
+    "Q116": {
+      "en": "How do I create a schedule via API?",
+      "he": "איך יוצרים תזמון דרך ה-API?",
+      "ar": "كيف أنشئ جدولة عبر API؟",
+      "ru": "Как я могу создать расписание через API?",
+      "ar:tr": "How do I create a schedule via API?",
+      "he:tr": "How do you create a schedule through the API?",
+      "ru:tr": "How can I create a schedule through the API?"
+    },
+    "Q117": {
+      "en": "What is a rented phone?",
+      "he": "מהו טלפון מושכר?",
+      "ar": "ما هو الهاتف المستأجر؟",
+      "ru": "Что такое арендованный телефон?",
+      "ar:tr": "What is a rented phone?",
+      "he:tr": "What is a rented phone?",
+      "ru:tr": "What is a rented phone?"
+    },
+    "Q118": {
+      "en": "How do I rent a phone?",
+      "he": "איך שוכרים טלפון?",
+      "ar": "كيف أؤجر هاتفًا؟",
+      "ru": "Как я могу арендовать телефон?",
+      "ar:tr": "How do I rent a phone?",
+      "he:tr": "How do you rent a phone?",
+      "ru:tr": "How can I rent a phone?"
+    },
+    "Q119": {
+      "en": "How can I identify a rented phone in the phone list?",
+      "he": "איך מזהים טלפון מושכר ברשימת הטלפונים?",
+      "ar": "كيف يمكنني تحديد هاتف مستأجر في قائمة الهواتف؟",
+      "ru": "Как я могу определить арендованный телефон в списке телефонов?",
+      "ar:tr": "How can I set a rented phone in the phone list?",
+      "he:tr": "How do you identify a rented phone in the list of phones?",
+      "ru:tr": "How can I identify a rented phone in the list of phones?"
+    },
+    "Q120": {
+      "en": "What warnings do I get before rental expiry?",
+      "he": "אילו התראות מקבלים לפני סיום השכירות?",
+      "ar": "ما هي التحذيرات التي أحصل عليها قبل انتهاء فترة الإيجار؟",
+      "ru": "Какие предупреждения мне показываются перед истечением аренды?",
+      "ar:tr": "What warnings do I receive before the rental period ends?",
+      "he:tr": "What alerts are received before the end of the rental?",
+      "ru:tr": "What warnings are shown before the rental period expires?"
+    },
+    "Q121": {
+      "en": "Will I receive a text message about my rental?",
+      "he": "האם אקבל הודעת SMS לגבי השכירות?",
+      "ar": "هل سأحصل على رسالة نصية حول إيجاري؟",
+      "ru": "Получу ли я текстовое сообщение о моем аренде?",
+      "ar:tr": "Will I receive a text message about the rented phone?",
+      "he:tr": "Will I receive an SMS about the rented phone?",
+      "ru:tr": "Will I receive a text message about my rented phone?"
+    },
+    "Q122": {
+      "en": "How do I end a rental?",
+      "he": "איך מסיימים שכירות טלפון?",
+      "ar": "كيف أقوم بإنهاء الإيجار؟",
+      "ru": "Как я завершу аренду?",
+      "ar:tr": "How do I end the rental?",
+      "he:tr": "How do you end a rented phone?",
+      "ru:tr": "How do I end the rental?"
+    },
+    "Q123": {
+      "en": "What is the SMS feature on rented phones?",
+      "he": "מהי תכונת SMS בטלפונים מושכרים?",
+      "ar": "ما هي ميزة الرسائل القصيرة على الهواتف المستأجرة؟",
+      "ru": "Что такое функция SMS на арендованных телефонах?",
+      "ar:tr": "What is the advantage of using short messages on rented phones?",
+      "he:tr": "What is the SMS feature in rented phones?",
+      "ru:tr": "What is the SMS function on rented phones?"
+    },
+    "Q124": {
+      "en": "Where can I see SMS conversations?",
+      "he": "איפה רואים שיחות SMS?",
+      "ar": "أين يمكنني رؤية محادثات الرسائل النصية؟",
+      "ru": "Где я могу увидеть SMS-разговоры?",
+      "ar:tr": "Where can I see the text message conversations?",
+      "he:tr": "Where can I see SMS conversations?",
+      "ru:tr": "Where can I see SMS conversations?"
+    },
+    "Q125": {
+      "en": "How do I read an SMS conversation?",
+      "he": "איך קוראים שיחת SMS?",
+      "ar": "كيف أقرأ محادثة رسالة قصيرة؟",
+      "ru": "Как я могу прочитать SMS-разговор?",
+      "ar:tr": "How do I read a short message conversation?",
+      "he:tr": "What is the name of an SMS conversation?",
+      "ru:tr": "How can I read an SMS conversation?"
+    },
+    "Q126": {
+      "en": "What should I check when an SMS doesn't arrive?",
+      "he": "מה לבדוק כאשר SMS לא מגיע?",
+      "ar": "ماذا يجب أن أتحقق منه عندما لا يصل الرسالة النصية؟",
+      "ru": "Что мне проверить, если SMS не приходит?",
+      "ar:tr": "What should I check when the text message does not arrive?",
+      "he:tr": "What to check when SMS is not received?",
+      "ru:tr": "What should I check if the SMS is not received?"
+    },
+    "Q127": {
+      "en": "What is the difference between language and country settings?",
+      "he": "מה ההבדל בין הגדרות שפה ומדינה?",
+      "ar": "ما الفرق بين إعدادات اللغة وإعدادات الدولة؟",
+      "ru": "Какая разница между настройками языка и страны?",
+      "ar:tr": "What is the difference between language settings and country settings?",
+      "he:tr": "What is the difference between language and country settings?",
+      "ru:tr": "What is the difference between language settings and country settings?"
+    },
+    "Q128": {
+      "en": "How do I change the interface language?",
+      "he": "איך משנים את שפת הממשק?",
+      "ar": "كيف أغير لغة واجهة المستخدم؟",
+      "ru": "Как изменить язык интерфейса?",
+      "ar:tr": "How do I change the user interface language?",
+      "he:tr": "How do you change the interface language?",
+      "ru:tr": "How to change the interface language?"
+    },
+    "Q129": {
+      "en": "How are countries handled in the phone number field?",
+      "he": "איך מוגדרות מדינות בשדה מספר הטלפון?",
+      "ar": "كيف يتم التعامل مع الدول في مجال رقم الهاتف؟",
+      "ru": "Как обрабатываются страны в поле номера телефона?",
+      "ar:tr": "How are countries handled in the phone number field?",
+      "he:tr": "How are countries defined in the phone number field?",
+      "ru:tr": "How are countries handled in the phone number field?"
+    },
+    "Q130": {
+      "en": "What does the recipient's mother tongue setting affect?",
+      "he": "על מה משפיעה הגדרת שפת האם של הנמען?",
+      "ar": "ما الذي يؤثر عليه إعداد لغة الأم لمستقبل الرسالة؟",
+      "ru": "Какой эффект оказывает настройка языка, который родной для получателя?",
+      "ar:tr": "What does the language setting of the parent message affect?",
+      "he:tr": "What does defining the language of the recipient affect?",
+      "ru:tr": "What effect does setting the language that is native to the recipient have?"
+    },
+    "Q131": {
+      "en": "What does unwanted mean for an agent?",
+      "he": "מה המשמעות של סימון בוט כ-Unwanted?",
+      "ar": "ما معنى غير المرغوب فيه بالنسبة للكيان؟",
+      "ru": "Что означает \"нежелательный\" для агента?",
+      "ar:tr": "What does \"unwanted\" mean for the entity?",
+      "he:tr": "What does it mean to mark an agent as Unwanted?",
+      "ru:tr": "What does \"undesirable\" mean for an agent?"
+    },
+    "Q132": {
+      "en": "What is included in the first message regarding unsubscribe?",
+      "he": "מה כוללת ההודעה הראשונה לגבי הסרה?",
+      "ar": "ما الذي يشمله الرسالة الأولى المتعلقة بإلغاء الاشتراك؟",
+      "ru": "Что включено в первый сообщение по отписке?",
+      "ar:tr": "What does the first unsubscribe message include?",
+      "he:tr": "What does the first message include regarding deletion?",
+      "ru:tr": "What is included in the first message of the unsubscribe scenario?"
+    },
+    "Q133": {
+      "en": "What is the difference between STOP and the unsubscribe link?",
+      "he": "מה ההבדל בין STOP לקישור ההסרה?",
+      "ar": "ما الفرق بين الوقف ورابط الغاء الاشتراك؟",
+      "ru": "Какая разница между STOP и ссылкой на отписку?",
+      "ar:tr": "What is the difference between the pause and unsubscribe link?",
+      "he:tr": "What's the difference between STOP and the unlinking link?",
+      "ru:tr": "What is the difference between STOP and unsubscribe link?"
+    },
+    "Q134": {
+      "en": "Does an unsubscribe apply across the system?",
+      "he": "האם בקשת הסרה חלה בכל המערכת?",
+      "ar": "هل ينطبق إلغاء الاشتراك على النظام بأكمله؟",
+      "ru": "Применяется ли отписка по всему системе?",
+      "ar:tr": "Does unsubscribing apply to the entire system?",
+      "he:tr": "Does the deletion request apply to the entire system?",
+      "ru:tr": "Is the unsubscribe applied across the entire system?"
+    },
+    "Q135": {
+      "en": "How can unwanted status be reversed?",
+      "he": "איך מבטלים סטטוס Unwanted?",
+      "ar": "كيف يمكن عكس الحالة غير المرغوب فيها؟",
+      "ru": "Как можно отменить нежелательный статус?",
+      "ar:tr": "How can an unwanted status be reversed?",
+      "he:tr": "How do you cancel the Unwanted status?",
+      "ru:tr": "How can I cancel an unwanted status?"
+    },
+    "Q136": {
+      "en": "Where do I find a phone's email address?",
+      "he": "איפה מוצאים את כתובת המייל של הטלפון?",
+      "ar": "أين أجد عنوان بريد إلكتروني لجهاز الهاتف؟",
+      "ru": "Где найти email адрес телефона?",
+      "ar:tr": "Where can I find the email address for the rented phone?",
+      "he:tr": "Where can you find the email address of the rented phone?",
+      "ru:tr": "Where can I find the phone's email address?"
+    },
+    "Q137": {
+      "en": "What is the phone email feature used for?",
+      "he": "למה משמשת כתובת המייל של הטלפון?",
+      "ar": "ما هو استخدام ميزة البريد الإلكتروني للهاتف؟",
+      "ru": "Как используется функция телефонная почта?",
+      "ar:tr": "What is the use of the rented phone email feature?",
+      "he:tr": "Why is the email address of the phone used?",
+      "ru:tr": "How is the phone mail feature used?"
+    },
+    "Q138": {
+      "en": "Where can I read incoming mail?",
+      "he": "איפה קוראים מיילים נכנסים?",
+      "ar": "أين يمكنني قراءة البريد الوارد؟",
+      "ru": "Где я могу прочитать входящие письма?",
+      "ar:tr": "Where can I view the inbox?",
+      "he:tr": "Where are incoming emails displayed?",
+      "ru:tr": "Where can I read incoming messages?"
+    },
+    "Q139": {
+      "en": "What do the mail statuses mean?",
+      "he": "מה המשמעות של הסטטוסים של המיילים?",
+      "ar": "ما معاني حالة البريد؟",
+      "ru": "Какие значения статусов почты?",
+      "ar:tr": "What do the message status mean?",
+      "he:tr": "What do the statuses of the emails mean?",
+      "ru:tr": "What are the email status values?"
+    },
+    "Q140": {
+      "en": "How do I use incoming mail in a scenario?",
+      "he": "איך משתמשים במייל נכנס בתרחיש?",
+      "ar": "كيف أستخدم البريد الوارد في سيناريو؟",
+      "ru": "Как использовать входящие письма в сценарии?",
+      "ar:tr": "How do I use the inbox in a scenario?",
+      "he:tr": "How do you use incoming email in a scenario?",
+      "ru:tr": "How to use incoming messages in a scenario?"
+    },
+    "Q141": {
+      "en": "What happens to mail when a rental ends?",
+      "he": "מה קורה למיילים כשהשכירות מסתיימת?",
+      "ar": "ماذا يحدث للرسائل عندما ينتهي الإيجار؟",
+      "ru": "Что происходит с почтой, когда арендный телефон заканчивается?",
+      "ar:tr": "What happens to the messages when the rental period ends?",
+      "he:tr": "What happens to the emails when the rental period ends?",
+      "ru:tr": "What happens to the phone number when the rented phone expires?"
+    },
+    "Q142": {
+      "en": "What resources does my plan limit?",
+      "he": "אילו משאבים מוגבלים לפי המסלול שלי?",
+      "ar": "ما الموارد التي تحدّها خطةي؟",
+      "ru": "Какие ресурсы ограничены моим планом?",
+      "ar:tr": "What resources are limited by my plan?",
+      "he:tr": "What resources are limited based on my plan?",
+      "ru:tr": "What resources are limited by my plan?"
+    },
+    "Q143": {
+      "en": "How is hourly phone rental charged?",
+      "he": "איך מחושב חיוב שכירות טלפון לפי שעה?",
+      "ar": "كيف يتم تحميل تكاليف إيجار الهاتف بالساعة؟",
+      "ru": "Как происходит оплата аренды телефона по часам?",
+      "ar:tr": "How are rented phone costs billed per hour?",
+      "he:tr": "How is the rented phone usage fee calculated per hour?",
+      "ru:tr": "How is the rented phone hourly billing processed?"
+    },
+    "Q144": {
+      "en": "What happens when I reach my plan limit?",
+      "he": "מה קורה כשמגיעים למגבלת המסלול?",
+      "ar": "ماذا يحدث عندما أصل إلى حدّي في الخطة؟",
+      "ru": "Что происходит, когда я достигаю лимита плана?",
+      "ar:tr": "What happens when I reach my plan limit?",
+      "he:tr": "What happens when reaching the plan limit?",
+      "ru:tr": "What happens when I reach the plan limit?"
+    },
+    "Q145": {
+      "en": "How do I change my plan?",
+      "he": "איך משנים מסלול?",
+      "ar": "كيف أغير خطة меня؟",
+      "ru": "Как изменить свой тариф?",
+      "ar:tr": "How do I change my plan?",
+      "he:tr": "How do you change a plan?",
+      "ru:tr": "How to change your plan?"
+    },
+    "Q146": {
+      "en": "How do I pay my bill?",
+      "he": "איך משלמים את החשבון?",
+      "ar": "كيف أدفع فاتوريتي؟",
+      "ru": "Как я могу оплатить свой счет?",
+      "ar:tr": "How do I pay my invoice?",
+      "he:tr": "How do you pay the bill?",
+      "ru:tr": "How can I pay my bill?"
+    },
+    "Q147": {
+      "en": "Where do I open the playback feature?",
+      "he": "איפה פותחים את אפשרות Playback?",
+      "ar": "أين أفتح ميزة العرض؟",
+      "ru": "Где я могу открыть функцию воспроизведения?",
+      "ar:tr": "Where do I enable the playback feature?",
+      "he:tr": "Where do you open the Playback option?",
+      "ru:tr": "Where can I open the playback function?"
+    },
+    "Q148": {
+      "en": "What limitations should I know about SMS on rented phones?",
+      "he": "אילו מגבלות חשוב להכיר לגבי SMS בטלפונים מושכרים?",
+      "ar": "ما هي الحدود التي يجب أن أعرفها عن الرسائل النصية القصيرة على الهواتف المستأجرة؟",
+      "ru": "Какие ограничения стоит знать по SMS на арендованных телефонах?",
+      "ar:tr": "What are the limits I should know about SMS on rented phones?",
+      "he:tr": "What are the important limitations to know regarding SMS on rented phones?",
+      "ru:tr": "What are the limitations for SMS on rented phones?"
+    },
+    "Q149": {
+      "en": "What does an aborted call mean?",
+      "he": "מה המשמעות של שיחה במצב Aborted?",
+      "ar": "ما معنى مكالمة ملغاة؟",
+      "ru": "Что означает прерванный звонок?",
+      "ar:tr": "What does a canceled call mean?",
+      "he:tr": "What does it mean when a conversation is in the Aborted state?",
+      "ru:tr": "What does a broken call mean?"
+    },
+    "Q150": {
+      "en": "How can I test a scenario before sending it out?",
+      "he": "איך בודקים תרחיש לפני שמפעילים אותו מול נמען?",
+      "ar": "كيف يمكنني اختبار السيناريو قبل إرساله؟",
+      "ru": "Как я могу протестировать сценарий перед отправкой?",
+      "ar:tr": "How can I test the scenario before sending it?",
+      "he:tr": "How do you test a scenario before running it against a target?",
+      "ru:tr": "How can I test a scenario before sending it?"
+    }
+  }
+}
