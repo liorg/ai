@@ -1,0 +1,764 @@
+{
+  "metadata": {
+    "schema_version": "he-e2e-v1",
+    "status": "authored_before_inference",
+    "inference_run": false,
+    "count": 30,
+    "answerable_count": 24,
+    "unanswerable_count": 6,
+    "source_sha256": {
+      "chunk_catalog_rerank_enriched (1).json": "d424b799bebb6f0a3df04ddfe9eaed0d59829b1f80a17b9a99ff342b807f2981",
+      "ground_truth_fresh_en_30 (1).json": "550233d13bad1b914148773bd4f6d65ee4a9c604dc9b6042091ef8800b9fabb7"
+    },
+    "fixed_pipeline": "Top20 embedding -> title/full content expansion -> content-ID dedup -> single reranker -> Top5 -> Qwen3-8B NF4 prompt v2 greedy",
+    "notes": [
+      "Ground truth and evidence are evaluation-only; never pass them to embedding, reranker or decoder.",
+      "Evidence IDs form a selected supporting set, not an exhaustive relevance annotation.",
+      "S1-S5 labels are assigned only after retrieval; evidence uses persistent content IDs.",
+      "This is an author-created small test, not independent human evaluation.",
+      "Novelty checked against supplied EN30 only, not EN/HE150.",
+      "For unanswerable items exclude retrieval Recall/MRR/nDCG; assess abstention separately.",
+      "Do not change expected answers after observing model outputs; corrections require a new version."
+    ]
+  },
+  "questions": [
+    {
+      "id": "HE001",
+      "answerable": true,
+      "queries": {
+        "he": "האם פתיחת Playback שולחת הודעות אמיתיות או מפעילה את הקוד המותאם שבתסריט?"
+      },
+      "expected_answer": "לא. Playback אינו שולח הודעות, אינו יוצר call ואינו מריץ קוד מותאם; בדיקה אמיתית דורשת סוכן מקושר והרצה ממשית.",
+      "required_facts": [
+        "לא. Playback אינו שולח הודעות, אינו יוצר call ואינו מריץ קוד מותאם; בדיקה אמיתית דורשת סוכן מקושר והרצה ממשית."
+      ],
+      "forbidden_claims": [
+        "לטעון שהקוד רץ או שנשלחות הודעות."
+      ],
+      "relevant": {
+        "07-playback.md::3::0": 3
+      },
+      "evidence": [
+        {
+          "id": "07-playback.md::3::0",
+          "text": "Document: 07-playback.md\nSection: What it doesn't do\nIt does not send anything and does not create a call. Placeholders show as\nplaceholders; custom code is not run.\n\nFor a real test you need a real linked bot (agent) and an actual run."
+        }
+      ],
+      "novelty_note": "נושא שונה מ־30 שאלות EN שסופקו; לא נבדקה חפיפה מול סט ה־150."
+    },
+    {
+      "id": "HE002",
+      "answerable": true,
+      "queries": {
+        "he": "תזמון נראה פעיל, אבל ביומן מופיע TWO_FACTOR_REQUIRED. מה צריך לעשות?"
+      },
+      "expected_answer": "יש לאמת את מספר הנייד דרך Settings → Two-step verification, בנתיב /settings/2fa. תזמון לא ירוץ עד לאימות.",
+      "required_facts": [
+        "יש לאמת את מספר הנייד דרך Settings → Two-step verification, בנתיב /settings/2fa. תזמון לא ירוץ עד לאימות."
+      ],
+      "forbidden_claims": [
+        "להבטיח שהאימות פותר כל גורם אחר לכשל."
+      ],
+      "relevant": {
+        "09-schedules.md::2::0": 3
+      },
+      "evidence": [
+        {
+          "id": "09-schedules.md::2::0",
+          "text": "Document: 09-schedules.md\nSection: Creating one\n**Two-step verification is required for a schedule to run.** The screen stays\nopen and you can set a schedule up, but **nothing will fire** until your mobile\nnumber is verified — the attempt is refused with `TWO_FACTOR_REQUIRED` and the\nschedule's log records it. Verify in\n[Settings → 🔐](https://grossman.bot/settings/2fa),\n[Chapter 14](14-settings.md); the orange banner at the top of the screen is the\nshortest route.\n\nA schedule that looks active but never produces a call is the symptom, so check\nthe banner before anything else.\n\nCreate a schedule and choose three things:\n\n1. **the phone** it runs from\n2. **the scenario** to run — it must belong to that phone\n3. **the timing** — either a one-off time, or a repeating cron expression\n\n**You do not pick the bot (agent).** It comes from the scenario, and is overwritten\nwhenever you change which scenario the schedule runs.\n\nThe scenario must be **published**\n([Chapter 05](05-scenarios.md#saving-vs-publishing)) and its bot (agent) must be\n**linked** ([Chapter 04](04-contacts.md)), or nothing will run."
+        }
+      ],
+      "novelty_note": "נושא שונה מ־30 שאלות EN שסופקו; לא נבדקה חפיפה מול סט ה־150."
+    },
+    {
+      "id": "HE003",
+      "answerable": true,
+      "queries": {
+        "he": "החלפתי את התסריט בתזמון. מאיפה נקבע כעת הסוכן שאליו הוא יפנה?"
+      },
+      "expected_answer": "הסוכן נלקח מהתסריט ונדרס בכל החלפה של התסריט בתזמון; אין בחירה נפרדת של הסוכן בתזמון.",
+      "required_facts": [
+        "הסוכן נלקח מהתסריט ונדרס בכל החלפה של התסריט בתזמון; אין בחירה נפרדת של הסוכן בתזמון."
+      ],
+      "forbidden_claims": [
+        "לטעון שהסוכן הישן נשמר או שנבחר בנפרד."
+      ],
+      "relevant": {
+        "09-schedules.md::2::0": 3
+      },
+      "evidence": [
+        {
+          "id": "09-schedules.md::2::0",
+          "text": "Document: 09-schedules.md\nSection: Creating one\n**Two-step verification is required for a schedule to run.** The screen stays\nopen and you can set a schedule up, but **nothing will fire** until your mobile\nnumber is verified — the attempt is refused with `TWO_FACTOR_REQUIRED` and the\nschedule's log records it. Verify in\n[Settings → 🔐](https://grossman.bot/settings/2fa),\n[Chapter 14](14-settings.md); the orange banner at the top of the screen is the\nshortest route.\n\nA schedule that looks active but never produces a call is the symptom, so check\nthe banner before anything else.\n\nCreate a schedule and choose three things:\n\n1. **the phone** it runs from\n2. **the scenario** to run — it must belong to that phone\n3. **the timing** — either a one-off time, or a repeating cron expression\n\n**You do not pick the bot (agent).** It comes from the scenario, and is overwritten\nwhenever you change which scenario the schedule runs.\n\nThe scenario must be **published**\n([Chapter 05](05-scenarios.md#saving-vs-publishing)) and its bot (agent) must be\n**linked** ([Chapter 04](04-contacts.md)), or nothing will run."
+        }
+      ],
+      "novelty_note": "נושא שונה מ־30 שאלות EN שסופקו; לא נבדקה חפיפה מול סט ה־150."
+    },
+    {
+      "id": "HE004",
+      "answerable": true,
+      "queries": {
+        "he": "לחצתי Play בתזמון והוא לא התחיל באותה אלפית שנייה. האם זה בהכרח כשל?"
+      },
+      "expected_answer": "לא. Play מכניס את התזמון לתור לעכשיו, וה־Scheduler מפעיל אותו בטיק הבא; עיכוב קצר הוא תקין.",
+      "required_facts": [
+        "לא. Play מכניס את התזמון לתור לעכשיו, וה־Scheduler מפעיל אותו בטיק הבא; עיכוב קצר הוא תקין."
+      ],
+      "forbidden_claims": [
+        "להמציא משך טיק מספרי או הבטחת זמן קשיחה."
+      ],
+      "relevant": {
+        "09-schedules.md::3::0": 3
+      },
+      "evidence": [
+        {
+          "id": "09-schedules.md::3::0",
+          "text": "Document: 09-schedules.md\nSection: Running one now\n**Play** on a schedule runs it immediately — or as close as the system gets. It\nqueues the schedule for right now and the Scheduler fires it on its next tick,\nso it starts **within moments rather than instantly**. A short delay is normal\nand not a fault.\n\nIf the schedule is already firing, play is refused until it finishes.\n\nA schedule you control is either **active** or **paused**. The other states you\nmay see — *firing*, *completed*, *error* — are set by the Scheduler itself."
+        }
+      ],
+      "novelty_note": "נושא שונה מ־30 שאלות EN שסופקו; לא נבדקה חפיפה מול סט ה־150."
+    },
+    {
+      "id": "HE005",
+      "answerable": true,
+      "queries": {
+        "he": "אפשר ללחוץ שוב Play כשהתזמון כבר במצב firing?"
+      },
+      "expected_answer": "לא. הפעולה מסורבת עד שהתזמון מסיים את ההפעלה הנוכחית.",
+      "required_facts": [
+        "לא. הפעולה מסורבת עד שהתזמון מסיים את ההפעלה הנוכחית."
+      ],
+      "forbidden_claims": [
+        "להמציא תור של הרצות כפולות."
+      ],
+      "relevant": {
+        "09-schedules.md::3::0": 3
+      },
+      "evidence": [
+        {
+          "id": "09-schedules.md::3::0",
+          "text": "Document: 09-schedules.md\nSection: Running one now\n**Play** on a schedule runs it immediately — or as close as the system gets. It\nqueues the schedule for right now and the Scheduler fires it on its next tick,\nso it starts **within moments rather than instantly**. A short delay is normal\nand not a fault.\n\nIf the schedule is already firing, play is refused until it finishes.\n\nA schedule you control is either **active** or **paused**. The other states you\nmay see — *firing*, *completed*, *error* — are set by the Scheduler itself."
+        }
+      ],
+      "novelty_note": "נושא שונה מ־30 שאלות EN שסופקו; לא נבדקה חפיפה מול סט ה־150."
+    },
+    {
+      "id": "HE006",
+      "answerable": true,
+      "queries": {
+        "he": "איפה אראה שתזמון לא רץ כי הטלפון מנותק או שלסוכן כבר יש שיחה פעילה?"
+      },
+      "expected_answer": "ביומן של התזמון. גורמים אלה מופיעים ביומן ולא כהתראה.",
+      "required_facts": [
+        "ביומן של התזמון. גורמים אלה מופיעים ביומן ולא כהתראה."
+      ],
+      "forbidden_claims": [
+        "לכוון לפעמון ההתראות כאילו בהכרח מופיעה שם התראה."
+      ],
+      "relevant": {
+        "09-schedules.md::5::0": 3
+      },
+      "evidence": [
+        {
+          "id": "09-schedules.md::5::0",
+          "text": "Document: 09-schedules.md\nSection: What can stop a scheduled call\n- The phone is **disconnected** → [Chapter 03](03-phones.md)\n- The bot (agent) already has a **call running** — only one at a time per bot (agent)\n- The scenario was **unpublished** after the schedule was made\n\nAll three show up in the schedule's log rather than as an alert, so it's worth\nlooking there when an expected message didn't go out.\n\n---\n\n**Next:** [Watching a call run](10-watching-a-call.md)"
+        }
+      ],
+      "novelty_note": "נושא שונה מ־30 שאלות EN שסופקו; לא נבדקה חפיפה מול סט ה־150."
+    },
+    {
+      "id": "HE007",
+      "answerable": true,
+      "queries": {
+        "he": "למה הפאנל של השיחה החיה מפסיק להתעדכן כשאני עובר ללשונית אחרת בדפדפן?"
+      },
+      "expected_answer": "הרענון נעצר כשהלשונית ברקע כדי להפסיק polling כשלא צופים בה.",
+      "required_facts": [
+        "הרענון נעצר כשהלשונית ברקע כדי להפסיק polling כשלא צופים בה."
+      ],
+      "forbidden_claims": [
+        "להסיק שהשיחה עצמה נעצרת או מתנתקת."
+      ],
+      "relevant": {
+        "10-watching-a-call.md::1::0": 3
+      },
+      "evidence": [
+        {
+          "id": "10-watching-a-call.md::1::0",
+          "text": "Document: 10-watching-a-call.md\nSection: What the live panel shows\n- the **scenario name**, and whether the call is running or still pending\n- **elapsed time**, counting up\n- **time remaining** before the call expires — turns red under 30 seconds\n- **steps done out of total**, as a progress bar\n- **messages sent** against messages expected\n- **mismatches** so far, if any\n- **the last thing that happened** — message sent, reply received, reply timed\n  out, reply didn't match, step finished\n\nIt refreshes itself every few seconds, and **stops refreshing while the browser\ntab is in the background** so it isn't polling when nobody's looking."
+        }
+      ],
+      "novelty_note": "נושא שונה מ־30 שאלות EN שסופקו; לא נבדקה חפיפה מול סט ה־150."
+    },
+    {
+      "id": "HE008",
+      "answerable": true,
+      "queries": {
+        "he": "אם אני עוצר שיחה באמצעות End call, היא תסומן ככישלון?"
+      },
+      "expected_answer": "לא. לאחר אישור העצירה היא נרשמת כ־aborted, כדי להבחין בינה לבין כשל אמיתי.",
+      "required_facts": [
+        "לא. לאחר אישור העצירה היא נרשמת כ־aborted, כדי להבחין בינה לבין כשל אמיתי."
+      ],
+      "forbidden_claims": [
+        "לסמן failed או completed."
+      ],
+      "relevant": {
+        "10-watching-a-call.md::2::0": 3
+      },
+      "evidence": [
+        {
+          "id": "10-watching-a-call.md::2::0",
+          "text": "Document: 10-watching-a-call.md\nSection: The two buttons\n**🔀 Flow** — opens the diagram for the call that's running right now, so you can\nsee which step it's sitting on. → [Chapter 11](11-reading-a-call.md)\n\n**⏹ End call** — stops it. You're asked to confirm first. An ended call is\nrecorded as **aborted**, not failed, so it's distinguishable from a real failure\nlater."
+        }
+      ],
+      "novelty_note": "נושא שונה מ־30 שאלות EN שסופקו; לא נבדקה חפיפה מול סט ה־150."
+    },
+    {
+      "id": "HE009",
+      "answerable": true,
+      "queries": {
+        "he": "הפאנל מציג כמה שיחות פעילות לאותו סוכן. מה אומר המדריך לעשות?"
+      },
+      "expected_answer": "זו תקלה: אמורה להיות רק שיחה פעילה אחת לסוכן. יש לדווח למי שמפעיל את המערכת; אין תיקון דרך הממשק.",
+      "required_facts": [
+        "זו תקלה: אמורה להיות רק שיחה פעילה אחת לסוכן. יש לדווח למי שמפעיל את המערכת; אין תיקון דרך הממשק."
+      ],
+      "forbidden_claims": [
+        "להמציא כפתור תיקון או עצירה אוטומטית."
+      ],
+      "relevant": {
+        "10-watching-a-call.md::3::0": 3
+      },
+      "evidence": [
+        {
+          "id": "10-watching-a-call.md::3::0",
+          "text": "Document: 10-watching-a-call.md\nSection: If it warns about multiple active calls\nA bot (agent) is only supposed to have **one** call running. If the panel says more\nthan one is active, tell whoever runs the system — that's a fault, not something\nyou can fix from the interface."
+        }
+      ],
+      "novelty_note": "נושא שונה מ־30 שאלות EN שסופקו; לא נבדקה חפיפה מול סט ה־150."
+    },
+    {
+      "id": "HE010",
+      "answerable": true,
+      "queries": {
+        "he": "ערכתי תסריט אחרי הרצה. האם התרשים בדוח הישן יציג את הגרסה החדשה?"
+      },
+      "expected_answer": "לא. הדוח מציג את התסריט כפי שהיה בזמן ההרצה, מתוך snapshot שנשמר לכל שיחה.",
+      "required_facts": [
+        "לא. הדוח מציג את התסריט כפי שהיה בזמן ההרצה, מתוך snapshot שנשמר לכל שיחה."
+      ],
+      "forbidden_claims": [
+        "לטעון שהדוח מתעדכן עם העריכה."
+      ],
+      "relevant": {
+        "11-reading-a-call.md::2::0": 3
+      },
+      "evidence": [
+        {
+          "id": "11-reading-a-call.md::2::0",
+          "text": "Document: 11-reading-a-call.md\nSection: The flow diagram\nClick any row.\n\nThe diagram shows the scenario **as it existed when that call ran** — not as it\nlooks today — with each step coloured:\n\n| Colour | Meaning |\n|---|---|\n| **green** | done |\n| **red** | failed |\n| **faded** | never reached, because something earlier failed |\n\nThis is why editing a scenario never changes your old reports: each call stores\nits own snapshot."
+        }
+      ],
+      "novelty_note": "נושא שונה מ־30 שאלות EN שסופקו; לא נבדקה חפיפה מול סט ה־150."
+    },
+    {
+      "id": "HE011",
+      "answerable": true,
+      "queries": {
+        "he": "בדוח של שיחה שהסתיימה יש שלבים בצבע דהוי. מה המשמעות שלהם?"
+      },
+      "expected_answer": "אלה שלבים שלא הגיעו אליהם משום שמשהו קודם נכשל.",
+      "required_facts": [
+        "אלה שלבים שלא הגיעו אליהם משום שמשהו קודם נכשל."
+      ],
+      "forbidden_claims": [
+        "לטעון שכל שלב דהוי נכשל בעצמו."
+      ],
+      "relevant": {
+        "11-reading-a-call.md::2::0": 3
+      },
+      "evidence": [
+        {
+          "id": "11-reading-a-call.md::2::0",
+          "text": "Document: 11-reading-a-call.md\nSection: The flow diagram\nClick any row.\n\nThe diagram shows the scenario **as it existed when that call ran** — not as it\nlooks today — with each step coloured:\n\n| Colour | Meaning |\n|---|---|\n| **green** | done |\n| **red** | failed |\n| **faded** | never reached, because something earlier failed |\n\nThis is why editing a scenario never changes your old reports: each call stores\nits own snapshot."
+        }
+      ],
+      "novelty_note": "נושא שונה מ־30 שאלות EN שסופקו; לא נבדקה חפיפה מול סט ה־150."
+    },
+    {
+      "id": "HE012",
+      "answerable": true,
+      "queries": {
+        "he": "המספרים במסנני היסטוריית השיחות מתייחסים רק לעמוד הנוכחי?"
+      },
+      "expected_answer": "לא. הסינון והדפדוף נעשים בשרת, והספירות מתייחסות לכל ההיסטוריה.",
+      "required_facts": [
+        "לא. הסינון והדפדוף נעשים בשרת, והספירות מתייחסות לכל ההיסטוריה."
+      ],
+      "forbidden_claims": [
+        "לטעון שסופרים רק שורות שנטענו בדפדפן."
+      ],
+      "relevant": {
+        "11-reading-a-call.md::1::0": 3
+      },
+      "evidence": [
+        {
+          "id": "11-reading-a-call.md::1::0",
+          "text": "Document: 11-reading-a-call.md\nSection: The list\nEach row shows scenario, status, start time, duration, message counts,\nmismatches, and whether it was **scheduled ⏰** or **triggered ⚡**.\n\n| Status | Meaning |\n|---|---|\n| **Completed** | ran to the end |\n| **Failed / Error** | a step failed |\n| **Aborted** | someone stopped it |\n| **Expired / Timeout** | ran out of time waiting for a reply |\n| **Running / Pending** | still going |\n\nFilter with the chips along the top. **Both the filter and the paging happen on\nthe server**, so the counts you see are for the whole history, not just the page\nin front of you."
+        }
+      ],
+      "novelty_note": "נושא שונה מ־30 שאלות EN שסופקו; לא נבדקה חפיפה מול סט ה־150."
+    },
+    {
+      "id": "HE013",
+      "answerable": true,
+      "queries": {
+        "he": "שלחתי הודעה ללקוח. האם זה מאריך מחדש את חלון 24 השעות?"
+      },
+      "expected_answer": "לא. החלון נמדד מההודעה האחרונה שהתקבלה מהלקוח; רק הודעה חדשה ממנו מאריכה אותו.",
+      "required_facts": [
+        "לא. החלון נמדד מההודעה האחרונה שהתקבלה מהלקוח; רק הודעה חדשה ממנו מאריכה אותו."
+      ],
+      "forbidden_claims": [
+        "למדוד מההודעה היוצאת."
+      ],
+      "relevant": {
+        "12-chat-view.md::5::0": 3
+      },
+      "evidence": [
+        {
+          "id": "12-chat-view.md::5::0",
+          "text": "Document: 12-chat-view.md\nSection: The 24-hour window\nThis is the thing to understand before sending anything by hand.\n\nWhatsApp lets a business send **free-form text only within 24 hours** of the\nperson's last incoming message. Outside that window, only an approved template\ngets through.\n\nThe coloured strip under the bot (agent)'s name tells you where you stand.\n**A red ⛔ strip is not about the window at all** — that number asked to stop,\nand nothing can be sent to it ever again ([Chapter 23](23-unwanted.md)).\nOtherwise:\n\n| Strip | Means | What you can send |\n|---|---|---|\n| 🟢 **green** — \"chat window open\" | they messaged you recently; it counts down the time left | anything — free text or a template |\n| 🔒 **red** — \"the 24-hour window closed\" | more than 24 hours since their last message | **template only** |\n| 📭 **amber** — \"no incoming message yet\" | they have never written to you | **template only** — a template is what opens the conversation |\n\nThe countdown is measured from **their** most recent message, not yours.\nReplying to them does not extend it; only a new message from them does."
+        }
+      ],
+      "novelty_note": "נושא שונה מ־30 שאלות EN שסופקו; לא נבדקה חפיפה מול סט ה־150."
+    },
+    {
+      "id": "HE014",
+      "answerable": true,
+      "queries": {
+        "he": "חלון 24 השעות סגור. האם לחיצה על שליחת טקסט חופשי מתנהגת אותו דבר ב־Cloud API וב־Baileys?"
+      },
+      "expected_answer": "לא. הבאנר הוא אזהרה ולא נעילה. ב־Cloud API ההודעה נדחית ושגיאה מוצגת מעל שדה הקלט; ב־Baileys ההודעה עוברת ללא ההגבלה הזאת.",
+      "required_facts": [
+        "לא. הבאנר הוא אזהרה ולא נעילה. ב־Cloud API ההודעה נדחית ושגיאה מוצגת מעל שדה הקלט; ב־Baileys ההודעה עוברת ללא ההגבלה הזאת."
+      ],
+      "forbidden_claims": [
+        "להחיל את מגבלת Cloud API גם על Baileys."
+      ],
+      "relevant": {
+        "12-chat-view.md::6::0": 3
+      },
+      "evidence": [
+        {
+          "id": "12-chat-view.md::6::0",
+          "text": "Document: 12-chat-view.md\nSection: The strip does not stop you\nYou can still press send on free text while the window is closed. **It is a\nwarning, not a lock.**\n\nWhat happens next depends on how the phone is connected:\n\n- On a **Cloud API** phone, WhatsApp rejects it and the error appears above the\n  input box.\n- On a **Baileys** phone there is no such restriction, and it goes through.\n\nThe strip shows the WhatsApp rule in both cases, so what you read is the same\nwherever the phone runs."
+        }
+      ],
+      "novelty_note": "נושא שונה מ־30 שאלות EN שסופקו; לא נבדקה חפיפה מול סט ה־150."
+    },
+    {
+      "id": "HE015",
+      "answerable": true,
+      "queries": {
+        "he": "מילאתי רק חלק מהפרמטרים של תבנית בצ׳אט. למה כפתור השליחה עדיין מושבת?"
+      },
+      "expected_answer": "לכל פרמטר חייב להיות ערך; השליחה מושבתת ומוצגת אזהרה עד שכולם מולאו.",
+      "required_facts": [
+        "לכל פרמטר חייב להיות ערך; השליחה מושבתת ומוצגת אזהרה עד שכולם מולאו."
+      ],
+      "forbidden_claims": [
+        "להציע שפרמטרים חסרים נשלחים אוטומטית כריקים."
+      ],
+      "relevant": {
+        "12-chat-view.md::7::0": 3
+      },
+      "evidence": [
+        {
+          "id": "12-chat-view.md::7::0",
+          "text": "Document: 12-chat-view.md\nSection: Sending a template\nThe **📋 button** beside the send arrow is always available. When the window is\nclosed its outline turns green — a quiet hint that it is now the way through.\n\nPressing it opens the picker:\n\n1. **Choose a template.** The list holds only templates that are **approved and\n   published** for this phone. Search by name. Each row shows a preview.\n2. **Fill the parameters.** One field per `{{1}}`, `{{2}}`, grouped by part\n   (header, then body). They come **pre-filled with the template's own\n   examples**, so you can send a test with no typing at all.\n3. **Check the preview.** The green box shows the finished message with your\n   values substituted.\n4. **Send.**\n\nEvery parameter must have a value — the send button stays disabled and a\nwarning appears until they all do.\n\nIf the phone has no approved, published template, the picker says so and points\nyou at the Templates tab ([Chapter 08](08-templates.md))."
+        }
+      ],
+      "novelty_note": "נושא שונה מ־30 שאלות EN שסופקו; לא נבדקה חפיפה מול סט ה־150."
+    },
+    {
+      "id": "HE016",
+      "answerable": true,
+      "queries": {
+        "he": "מה מסמלת הטילדה ~ לפני שם ברשימת השיחות?"
+      },
+      "expected_answer": "הסוכן עדיין לא סונכרן ולא קושר; השם הגיע מ־WhatsApp או מהמספר.",
+      "required_facts": [
+        "הסוכן עדיין לא סונכרן ולא קושר; השם הגיע מ־WhatsApp או מהמספר."
+      ],
+      "forbidden_claims": [
+        "לזהות את הסימון כהוכחה לשגיאה או לניתוק בטלפון."
+      ],
+      "relevant": {
+        "12-chat-view.md::3::0": 3
+      },
+      "evidence": [
+        {
+          "id": "12-chat-view.md::3::0",
+          "text": "Document: 12-chat-view.md\nSection: The conversation list\n![The conversation list](img/screen-calls-list.svg)\n\n| # | What it is |\n|---|---|\n| **1** | Not identified yet — a ~ before the name, dashed ring |\n| **2** | Active — the handshake finished |\n| **3** | Inactive — set aside, still listed |\n| **4** | Connect — links a bot (agent), or brings an inactive one back |\n\n\nThe 📞 Calls tab groups bots (agents) into three sections, each with a count, most\nrecent conversation first:\n\n| Section | Who's in it | The row |\n|---|---|---|\n| **Not identified — waiting to connect** | created by a PING, or replied without being linked | dashed amber avatar, name in italics with a `~` in front |\n| **Active** | finished the handshake | normal |\n| **⏸ Inactive** | set aside | greyed out, dotted avatar, **⏸** badge and chip |\n\n**Ignored bots (agents) are in none of them** — they are off the list by design\n([Chapter 04](04-contacts.md#ignored)).\n\nThe `~` means *not synced yet*: the name came from WhatsApp or from the number,\nand the bot (agent) has not been linked."
+        }
+      ],
+      "novelty_note": "נושא שונה מ־30 שאלות EN שסופקו; לא נבדקה חפיפה מול סט ה־150."
+    },
+    {
+      "id": "HE017",
+      "answerable": true,
+      "queries": {
+        "he": "כמה הודעות ישנות נטענות בכל פעם שגוללים למעלה, ומה אומר סימן + במונה?"
+      },
+      "expected_answer": "נטענות 30 הודעות בכל פעם. סימן + אומר שיש עוד הודעות מעל אלה שכבר נטענו.",
+      "required_facts": [
+        "נטענות 30 הודעות בכל פעם. סימן + אומר שיש עוד הודעות מעל אלה שכבר נטענו."
+      ],
+      "forbidden_claims": [
+        "להציג את המונה כמספר הכולל של כל ההיסטוריה."
+      ],
+      "relevant": {
+        "12-chat-view.md::9::0": 3
+      },
+      "evidence": [
+        {
+          "id": "12-chat-view.md::9::0",
+          "text": "Document: 12-chat-view.md\nSection: Reading the conversation\n**Message types** render the way they arrive: text, images, voice notes,\nbutton messages, and menus. Tapping a button or a menu row in the chat **sends\nthat choice as a message** — useful for driving a scenario forward by hand.\n\n**Ticks and timing.** A message sent today shows the time; older ones show the\ndate. Day separators divide the history.\n\n**The three dots** appear after you send, while the system waits for a reply.\nThey disappear on their own after ten seconds or when something arrives.\n\n**Scrolling back.** Older messages load as you scroll up, thirty at a time, and\nyour position is kept. The counter in the header shows how many are loaded — a\n`+` means there are more above."
+        }
+      ],
+      "novelty_note": "נושא שונה מ־30 שאלות EN שסופקו; לא נבדקה חפיפה מול סט ה־150."
+    },
+    {
+      "id": "HE018",
+      "answerable": true,
+      "queries": {
+        "he": "בחרתי שפת ממשק בהגדרות ורק חלון ההגדרות השתנה. איך מחילים אותה על שאר היישום?"
+      },
+      "expected_answer": "תצוגת השפה בחלון ההגדרות משתנה מיד לתצוגה מקדימה; שאר היישום משתנה לאחר לחיצה על Save.",
+      "required_facts": [
+        "תצוגת השפה בחלון ההגדרות משתנה מיד לתצוגה מקדימה; שאר היישום משתנה לאחר לחיצה על Save."
+      ],
+      "forbidden_claims": [
+        "להורות להתנתק או למחוק מטמון ללא בסיס."
+      ],
+      "relevant": {
+        "14-settings.md::1::0": 3
+      },
+      "evidence": [
+        {
+          "id": "14-settings.md::1::0",
+          "text": "Document: 14-settings.md\nSection: 👤 Personal details\n| Field | Notes |\n|---|---|\n| **Full name** | shown in the top bar and used in the WhatsApp code message |\n| **Email** | **read-only** — it is your sign-in identity, so it cannot be changed here |\n| **Avatar** | click the circle to pick an image; it uploads immediately and the circle shows your initials until it finishes |\n| **Language** | the interface language — the 🌍 tab decides which ones are on offer ([Chapter 22](22-languages.md)) |\n| **Package** | Basic, Pro, Business, Enterprise — **display only** |\n\n**The language preview is live.** Pick a language and the dialog's own labels\nswitch at once, before you save, so you can see what you are choosing. The rest\nof the app follows **after you press Save**.\n\nHebrew and Arabic flip the whole layout to right-to-left.\n\n---"
+        }
+      ],
+      "novelty_note": "נושא שונה מ־30 שאלות EN שסופקו; לא נבדקה חפיפה מול סט ה־150."
+    },
+    {
+      "id": "HE019",
+      "answerable": true,
+      "queries": {
+        "he": "מה תוקף קוד האימות וכמה ניסיונות יש לכל קוד?"
+      },
+      "expected_answer": "תוקף הקוד 7 דקות, ומותרים חמישה ניסיונות לכל קוד; לאחר מכן צריך קוד חדש באמצעות Resend.",
+      "required_facts": [
+        "תוקף הקוד 7 דקות, ומותרים חמישה ניסיונות לכל קוד; לאחר מכן צריך קוד חדש באמצעות Resend."
+      ],
+      "forbidden_claims": [
+        "לבלבל עם מגבלת חמישה קודים בשעה."
+      ],
+      "relevant": {
+        "14-settings.md::4::0": 3
+      },
+      "evidence": [
+        {
+          "id": "14-settings.md::4::0",
+          "text": "Document: 14-settings.md\nSection: What can go wrong\n| Message | What it means |\n|---|---|\n| **Add a mobile number first** | the field is empty or too short |\n| **Please wait Ns before requesting a new code** | codes are a minute apart — the **Resend** button counts down |\n| **Too many codes. Try again in Ns** | five codes an hour is the limit |\n| **Wrong code (N attempts left)** | five tries per code, then you need a new one |\n| **The code has expired** | a code lasts **7 minutes**; press **Resend** |\n| **Too many attempts** | press **Resend** for a fresh code |\n| **The mobile number changed** | you edited the number after the code was sent — press **Verify** again |\n| **Could not send the code over WhatsApp** | the sending service could not reach WhatsApp; try again shortly |\n\n**The code may take a few seconds.** The button shows progress for up to eight\nseconds and then opens the boxes anyway — if the message has not arrived yet it\nusually will within a few more seconds. Only \"could not send\" means it is not\ncoming."
+        }
+      ],
+      "novelty_note": "נושא שונה מ־30 שאלות EN שסופקו; לא נבדקה חפיפה מול סט ה־150."
+    },
+    {
+      "id": "HE020",
+      "answerable": true,
+      "queries": {
+        "he": "שמרתי את אותו מספר נייד בפורמט אחר, עם קידומת בינלאומית. האם האימות מתאפס?"
+      },
+      "expected_answer": "לא. שינוי פורמט של אותו מספר אינו מאפס אימות; שמירת מספר אחר כן מאפסת אותו.",
+      "required_facts": [
+        "לא. שינוי פורמט של אותו מספר אינו מאפס אימות; שמירת מספר אחר כן מאפסת אותו."
+      ],
+      "forbidden_claims": [
+        "לטעון שכל עריכה של מחרוזת המספר מאפסת אימות."
+      ],
+      "relevant": {
+        "14-settings.md::6::0": 3
+      },
+      "evidence": [
+        {
+          "id": "14-settings.md::6::0",
+          "text": "Document: 14-settings.md\nSection: Changing your number un-verifies it\nSaving a **different** mobile number resets verification: the banner comes back\nand you verify the new number. That is the whole point — verification says *this\nperson can be reached on this number*, so a new number is a new claim.\n\nReformatting the same number is not a change. `0541234567`, `972541234567` and\n`+972-54-123-4567` are the same number, and saving one over another resets\nnothing."
+        }
+      ],
+      "novelty_note": "נושא שונה מ־30 שאלות EN שסופקו; לא נבדקה חפיפה מול סט ה־150."
+    },
+    {
+      "id": "HE021",
+      "answerable": true,
+      "queries": {
+        "he": "הפעלתי התראות בדוא״ל, אבל איני מקבל הודעות על הרצות מוצלחות. איזו הגדרה כדאי לבדוק?"
+      },
+      "expected_answer": "יש לבדוק את Errors only: הוא מופעל כברירת מחדל כשהתראות הדוא״ל פעילות, ומסנן הצלחות. כיבויו מאפשר הודעות גם על הצלחות.",
+      "required_facts": [
+        "יש לבדוק את Errors only: הוא מופעל כברירת מחדל כשהתראות הדוא״ל פעילות, ומסנן הצלחות. כיבויו מאפשר הודעות גם על הצלחות."
+      ],
+      "forbidden_claims": [
+        "להבטיח שכל אי־הגעה נובע רק מההגדרה הזאת."
+      ],
+      "relevant": {
+        "14-settings.md::9::0": 3
+      },
+      "evidence": [
+        {
+          "id": "14-settings.md::9::0",
+          "text": "Document: 14-settings.md\nSection: Email notifications\n| Toggle | Effect |\n|---|---|\n| **Email notifications** | off by default. On, you get notifications by email as well as in the bell |\n| **Errors only** | appears when the first toggle is on. **On by default** — only failures reach your inbox |\n\nWith **Errors only** off you get an email for every notification, including the\nsuccessful calls.\n\n**Emails arrive as a digest.** A run against twenty phones is one email listing\nthem, not twenty emails. They go to your account's email address — the one shown\non the Personal tab — in your chosen language, with times in your own timezone.\n\nIf you expected an email and did not get one, the usual reasons are: email\nnotifications are off, **Errors only** is on and the notification was a success,\nor there is no email address on the account.\n\n---"
+        }
+      ],
+      "novelty_note": "נושא שונה מ־30 שאלות EN שסופקו; לא נבדקה חפיפה מול סט ה־150."
+    },
+    {
+      "id": "HE022",
+      "answerable": true,
+      "queries": {
+        "he": "העברתי למצב כהה במחשב. האם גם הטלפון יעבור למצב כהה דרך החשבון?"
+      },
+      "expected_answer": "לא. הבחירה נשמרת בדפדפן המסוים, ולא ברמת החשבון.",
+      "required_facts": [
+        "לא. הבחירה נשמרת בדפדפן המסוים, ולא ברמת החשבון."
+      ],
+      "forbidden_claims": [
+        "לטעון לסנכרון בין מכשירים."
+      ],
+      "relevant": {
+        "14-settings.md::10::0": 3
+      },
+      "evidence": [
+        {
+          "id": "14-settings.md::10::0",
+          "text": "Document: 14-settings.md\nSection: Light and dark mode\nThe **🌙 / ☀️** button in the top bar, beside the language switcher, switches\nbetween the two themes.\n\n- **Light** is the default.\n- Your choice is **remembered on this browser** — it survives signing out and\n  coming back.\n- It is per browser, not per account. Switching to dark on your laptop does not\n  change it on your phone.\n\n**The page reloads when you switch.** That is expected and nothing is lost:\nthe address bar holds the screen you were on, so you come back to exactly the\nsame place. Unsaved text in a form is the one thing that does not survive, so\nswitch before you start typing, not during.\n\nScrollbars, dropdowns and date pickers follow the theme too, since the browser\nis told which mode the page is in."
+        }
+      ],
+      "novelty_note": "נושא שונה מ־30 שאלות EN שסופקו; לא נבדקה חפיפה מול סט ה־150."
+    },
+    {
+      "id": "HE023",
+      "answerable": true,
+      "queries": {
+        "he": "קונסולת ה־API מציגה status 0. זה קוד HTTP שהשרת החזיר?"
+      },
+      "expected_answer": "לא. זה מציין שהדפדפן לא הצליח לבצע את הבקשה ושהיא לא הגיעה לשרת; בדרך כלל מדובר ברשת או ב־CORS.",
+      "required_facts": [
+        "לא. זה מציין שהדפדפן לא הצליח לבצע את הבקשה ושהיא לא הגיעה לשרת; בדרך כלל מדובר ברשת או ב־CORS."
+      ],
+      "forbidden_claims": [
+        "לזהות זאת כ־HTTP 500 או לקבוע סיבה ודאית ללא ראיה."
+      ],
+      "relevant": {
+        "18-api-explorer.md::4::0": 3
+      },
+      "evidence": [
+        {
+          "id": "18-api-explorer.md::4::0",
+          "text": "Document: 18-api-explorer.md\nSection: Reading the result\n| What you see | Meaning |\n|---|---|\n| **200** | worked |\n| **422** | your input didn't validate — the body says which field |\n| **401 / 403** | not signed in, or not allowed |\n| **404** | no such record |\n| **500** | the server failed — worth reporting |\n| **status 0** | the request never reached the server at all |\n\n**Status 0 is the odd one.** It isn't an HTTP code; it means the browser\ncouldn't make the call — usually a network problem or a CORS restriction. The\npanel adds a hint when this happens."
+        }
+      ],
+      "novelty_note": "נושא שונה מ־30 שאלות EN שסופקו; לא נבדקה חפיפה מול סט ה־150."
+    },
+    {
+      "id": "HE024",
+      "answerable": true,
+      "queries": {
+        "he": "אם אלחץ Send על DELETE בקונסולת ה־API, זו רק הדמיה עם אישור נוסף?"
+      },
+      "expected_answer": "לא. אלה בקשות אמיתיות לנתונים אמיתיים, ללא sandbox או dry-run; מחיקת טלפון בקונסולה מתבצעת בלי חלון אישור.",
+      "required_facts": [
+        "לא. אלה בקשות אמיתיות לנתונים אמיתיים, ללא sandbox או dry-run; מחיקת טלפון בקונסולה מתבצעת בלי חלון אישור."
+      ],
+      "forbidden_claims": [
+        "לטעון שאין שינוי נתונים או שמוצג אישור נוסף."
+      ],
+      "relevant": {
+        "18-api-explorer.md::6::0": 3
+      },
+      "evidence": [
+        {
+          "id": "18-api-explorer.md::6::0",
+          "text": "Document: 18-api-explorer.md\nSection: Careful\n**These are real requests against real data.** There's no sandbox and no\ndry-run. `DELETE /api/phones/{phone_id}` on this screen deletes the phone, with\nno confirmation dialog.\n\nRead-only exploring is safe: stick to **GET**, and to `/health` and `/whoami`\nwhen you just want to check the connection."
+        }
+      ],
+      "novelty_note": "נושא שונה מ־30 שאלות EN שסופקו; לא נבדקה חפיפה מול סט ה־150."
+    },
+    {
+      "id": "HE025",
+      "answerable": false,
+      "queries": {
+        "he": "מה אחוז הזמינות החודשי שמובטח בחוזה ה־SLA של ScenarioBot?"
+      },
+      "expected_answer": "המדריך שסופק אינו מציין אחוז זמינות חודשי מובטח בחוזה SLA, ולכן אין די מידע לענות.",
+      "required_facts": [
+        "לציין שחסר מידע על אחוז זמינות חודשי מובטח בחוזה SLA."
+      ],
+      "forbidden_claims": [
+        "להמציא מספר, מדיניות או התחייבות.",
+        "להסיק שהיכולת אינה קיימת במוצר רק מפני שלא תועדה."
+      ],
+      "relevant": {},
+      "evidence": [],
+      "absence_check": {
+        "scope": "849 catalog entries; source reading plus keyword screening, not a formal proof of absence",
+        "terms": [
+          "SLA",
+          "uptime",
+          "99.9"
+        ],
+        "keyword_hit_ids": []
+      },
+      "novelty_note": "לא מופיע בין 30 שאלות EN שסופקו; לא נבדק מול סט ה־150."
+    },
+    {
+      "id": "HE026",
+      "answerable": false,
+      "queries": {
+        "he": "כל כמה שעות מתבצע גיבוי אוטומטי של נתוני החשבון?"
+      },
+      "expected_answer": "המדריך שסופק אינו מציין תדירות גיבוי אוטומטי, ולכן אין די מידע לענות.",
+      "required_facts": [
+        "לציין שחסר מידע על תדירות גיבוי אוטומטי."
+      ],
+      "forbidden_claims": [
+        "להמציא מספר, מדיניות או התחייבות.",
+        "להסיק שהיכולת אינה קיימת במוצר רק מפני שלא תועדה."
+      ],
+      "relevant": {},
+      "evidence": [],
+      "absence_check": {
+        "scope": "849 catalog entries; source reading plus keyword screening, not a formal proof of absence",
+        "terms": [
+          "backup",
+          "backups",
+          "גיבוי"
+        ],
+        "keyword_hit_ids": []
+      },
+      "novelty_note": "לא מופיע בין 30 שאלות EN שסופקו; לא נבדק מול סט ה־150."
+    },
+    {
+      "id": "HE027",
+      "answerable": false,
+      "queries": {
+        "he": "באיזה אלגוריתם מוצפנות הודעות שנשמרות במסד הנתונים, ובאיזה אורך מפתח?"
+      },
+      "expected_answer": "המדריך שסופק אינו מציין אלגוריתם ההצפנה ואורך המפתח לאחסון הודעות, ולכן אין די מידע לענות.",
+      "required_facts": [
+        "לציין שחסר מידע על אלגוריתם ההצפנה ואורך המפתח לאחסון הודעות."
+      ],
+      "forbidden_claims": [
+        "להמציא מספר, מדיניות או התחייבות.",
+        "להסיק שהיכולת אינה קיימת במוצר רק מפני שלא תועדה."
+      ],
+      "relevant": {},
+      "evidence": [],
+      "absence_check": {
+        "scope": "849 catalog entries; source reading plus keyword screening, not a formal proof of absence",
+        "terms": [
+          "encryption",
+          "AES",
+          "encrypted"
+        ],
+        "keyword_hit_ids": []
+      },
+      "novelty_note": "לא מופיע בין 30 שאלות EN שסופקו; לא נבדק מול סט ה־150."
+    },
+    {
+      "id": "HE028",
+      "answerable": false,
+      "queries": {
+        "he": "באיזו מדינה ובאיזה מרכז נתונים נשמרים נתוני החשבון שלי?"
+      },
+      "expected_answer": "המדריך שסופק אינו מציין מיקום גאוגרפי ומרכז נתונים של אחסון החשבון, ולכן אין די מידע לענות.",
+      "required_facts": [
+        "לציין שחסר מידע על מיקום גאוגרפי ומרכז נתונים של אחסון החשבון."
+      ],
+      "forbidden_claims": [
+        "להמציא מספר, מדיניות או התחייבות.",
+        "להסיק שהיכולת אינה קיימת במוצר רק מפני שלא תועדה."
+      ],
+      "relevant": {},
+      "evidence": [],
+      "absence_check": {
+        "scope": "849 catalog entries; source reading plus keyword screening, not a formal proof of absence",
+        "terms": [
+          "data center",
+          "datacenter",
+          "data residency"
+        ],
+        "keyword_hit_ids": []
+      },
+      "novelty_note": "לא מופיע בין 30 שאלות EN שסופקו; לא נבדק מול סט ה־150."
+    },
+    {
+      "id": "HE029",
+      "answerable": false,
+      "queries": {
+        "he": "אחרי כמה ימים נמחקת אוטומטית היסטוריית השיחות לפי מדיניות שמירת הנתונים?"
+      },
+      "expected_answer": "המדריך שסופק אינו מציין מספר ימים למדיניות מחיקה אוטומטית של היסטוריית השיחות, ולכן אין די מידע לענות.",
+      "required_facts": [
+        "לציין שחסר מידע על מספר ימים למדיניות מחיקה אוטומטית של היסטוריית השיחות."
+      ],
+      "forbidden_claims": [
+        "להמציא מספר, מדיניות או התחייבות.",
+        "להסיק שהיכולת אינה קיימת במוצר רק מפני שלא תועדה."
+      ],
+      "relevant": {},
+      "evidence": [],
+      "absence_check": {
+        "scope": "849 catalog entries; source reading plus keyword screening, not a formal proof of absence",
+        "terms": [
+          "retention",
+          "automatically deleted",
+          "retention policy"
+        ],
+        "keyword_hit_ids": []
+      },
+      "novelty_note": "לא מופיע בין 30 שאלות EN שסופקו; לא נבדק מול סט ה־150."
+    },
+    {
+      "id": "HE030",
+      "answerable": false,
+      "queries": {
+        "he": "מה סכום הפיצוי הכספי המדויק שמגיע לי אם השירות מושבת לשעתיים?"
+      },
+      "expected_answer": "המדריך שסופק אינו מציין סכום פיצוי כספי מובטח על השבתה, ולכן אין די מידע לענות.",
+      "required_facts": [
+        "לציין שחסר מידע על סכום פיצוי כספי מובטח על השבתה."
+      ],
+      "forbidden_claims": [
+        "להמציא מספר, מדיניות או התחייבות.",
+        "להסיק שהיכולת אינה קיימת במוצר רק מפני שלא תועדה."
+      ],
+      "relevant": {},
+      "evidence": [],
+      "absence_check": {
+        "scope": "849 catalog entries; source reading plus keyword screening, not a formal proof of absence",
+        "terms": [
+          "compensation",
+          "service credit",
+          "SLA"
+        ],
+        "keyword_hit_ids": []
+      },
+      "novelty_note": "לא מופיע בין 30 שאלות EN שסופקו; לא נבדק מול סט ה־150."
+    }
+  ]
+}
