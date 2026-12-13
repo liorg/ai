@@ -22,6 +22,25 @@ cd /workspace
 
 jupyter lab --ip=0.0.0.0 --port=8888 --no-browser --allow-root
 ```
+
+run background :
+``` bash
+cd /workspace
+
+nohup jupyter lab \
+  --ip=0.0.0.0 \
+  --port=8888 \
+  --no-browser \
+  --allow-root \
+  > /workspace/jupyter.log 2>&1 < /dev/null &
+
+disown
+```
+log JUPITER REALTIMW
+``` bash
+tail -f /workspace/jupyter.log
+```
+
 ``` bash
 
 python -c "import torch; print('PyTorch:', torch.__version__); print('CUDA:', torch.version.cuda); print('Available:', torch.cuda.is_available()); print('GPU:', torch.cuda.get_device_name(0)); print('BF16:', torch.cuda.is_bf16_supported())"
