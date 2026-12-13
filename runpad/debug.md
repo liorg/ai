@@ -75,3 +75,34 @@ if torch.cuda.is_available():
     print("Compute Capability:", torch.cuda.get_device_capability())
     print("BF16 Support:", torch.cuda.is_bf16_supported())
 ```
+
+
+``` bash
+watch -n 10 du -sh /workspace/.cache/huggingface/hub/models--Qwen--Qwen3-Embedding-8B
+```
+
+
+פקודות ניטור שימושיות נוספות
+ניטור כל המודלים שהורדת:
+
+``` bash
+watch -n 10 'du -sh /workspace/.cache/huggingface/hub/models--*'
+``` 
+ניטור המקום הפנוי ב־Global Volume:
+
+
+``` bash
+watch -n 10 df -h /workspace
+``` 
+ניטור VRAM
+ של ה־A40:
+
+``` bash
+watch -n 1 nvidia-smi
+``` 
+ניטור קבצים שעדיין נמצאים בתהליך הורדה:
+``` bash
+watch -n 10 'find /workspace/.cache/huggingface/hub -name "*.incomplete" -exec du -h {} \;'
+``` 
+חשוב להבין את ההבדל
+- du — כמה מקום המודל תופס בדיסק.
