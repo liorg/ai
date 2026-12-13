@@ -1,0 +1,602 @@
+{
+  "ar:H001": [
+    "gemma3-q4km",
+    "gemma3-q8",
+    "gemma3-qat-q4"
+  ],
+  "ar:H002": [
+    "gemma3-qat-q4",
+    "gemma3-q4km",
+    "gemma3-q8"
+  ],
+  "ar:H003": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "ar:H004": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "ar:H005": [
+    "gemma3-q4km",
+    "gemma3-q8",
+    "gemma3-qat-q4"
+  ],
+  "ar:H006": [
+    "gemma3-q8",
+    "gemma3-q4km",
+    "gemma3-qat-q4"
+  ],
+  "ar:H007": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "ar:H008": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "ar:H009": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "ar:H010": [
+    "gemma3-q4km",
+    "gemma3-q8",
+    "gemma3-qat-q4"
+  ],
+  "ar:H011": [
+    "gemma3-q8",
+    "gemma3-q4km",
+    "gemma3-qat-q4"
+  ],
+  "ar:H012": [
+    "gemma3-qat-q4",
+    "gemma3-q4km",
+    "gemma3-q8"
+  ],
+  "ar:H013": [
+    "gemma3-q8",
+    "gemma3-q4km",
+    "gemma3-qat-q4"
+  ],
+  "ar:H014": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "ar:H015": [
+    "gemma3-q8",
+    "gemma3-q4km",
+    "gemma3-qat-q4"
+  ],
+  "ar:H016": [
+    "gemma3-q8",
+    "gemma3-qat-q4",
+    "gemma3-q4km"
+  ],
+  "ar:H017": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "ar:H018": [
+    "gemma3-qat-q4",
+    "gemma3-q8",
+    "gemma3-q4km"
+  ],
+  "ar:H019": [
+    "gemma3-qat-q4",
+    "gemma3-q4km",
+    "gemma3-q8"
+  ],
+  "ar:H020": [
+    "gemma3-qat-q4",
+    "gemma3-q4km",
+    "gemma3-q8"
+  ],
+  "ar:H021": [
+    "gemma3-q8",
+    "gemma3-qat-q4",
+    "gemma3-q4km"
+  ],
+  "ar:H022": [
+    "gemma3-qat-q4",
+    "gemma3-q4km",
+    "gemma3-q8"
+  ],
+  "ar:H023": [
+    "gemma3-q4km",
+    "gemma3-q8",
+    "gemma3-qat-q4"
+  ],
+  "ar:H024": [
+    "gemma3-qat-q4",
+    "gemma3-q8",
+    "gemma3-q4km"
+  ],
+  "ar:H025": [
+    "gemma3-q8",
+    "gemma3-q4km",
+    "gemma3-qat-q4"
+  ],
+  "ar:H026": [
+    "gemma3-q8",
+    "gemma3-q4km",
+    "gemma3-qat-q4"
+  ],
+  "ar:H027": [
+    "gemma3-q4km",
+    "gemma3-q8",
+    "gemma3-qat-q4"
+  ],
+  "ar:H028": [
+    "gemma3-q4km",
+    "gemma3-q8",
+    "gemma3-qat-q4"
+  ],
+  "ar:H029": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "ar:H030": [
+    "gemma3-qat-q4",
+    "gemma3-q8",
+    "gemma3-q4km"
+  ],
+  "en:H001": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "en:H002": [
+    "gemma3-q8",
+    "gemma3-qat-q4",
+    "gemma3-q4km"
+  ],
+  "en:H003": [
+    "gemma3-q8",
+    "gemma3-qat-q4",
+    "gemma3-q4km"
+  ],
+  "en:H004": [
+    "gemma3-qat-q4",
+    "gemma3-q4km",
+    "gemma3-q8"
+  ],
+  "en:H005": [
+    "gemma3-qat-q4",
+    "gemma3-q8",
+    "gemma3-q4km"
+  ],
+  "en:H006": [
+    "gemma3-q8",
+    "gemma3-q4km",
+    "gemma3-qat-q4"
+  ],
+  "en:H007": [
+    "gemma3-q4km",
+    "gemma3-q8",
+    "gemma3-qat-q4"
+  ],
+  "en:H008": [
+    "gemma3-q4km",
+    "gemma3-q8",
+    "gemma3-qat-q4"
+  ],
+  "en:H009": [
+    "gemma3-q4km",
+    "gemma3-q8",
+    "gemma3-qat-q4"
+  ],
+  "en:H010": [
+    "gemma3-qat-q4",
+    "gemma3-q4km",
+    "gemma3-q8"
+  ],
+  "en:H011": [
+    "gemma3-q8",
+    "gemma3-qat-q4",
+    "gemma3-q4km"
+  ],
+  "en:H012": [
+    "gemma3-q4km",
+    "gemma3-q8",
+    "gemma3-qat-q4"
+  ],
+  "en:H013": [
+    "gemma3-q8",
+    "gemma3-q4km",
+    "gemma3-qat-q4"
+  ],
+  "en:H014": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "en:H015": [
+    "gemma3-qat-q4",
+    "gemma3-q4km",
+    "gemma3-q8"
+  ],
+  "en:H016": [
+    "gemma3-q8",
+    "gemma3-qat-q4",
+    "gemma3-q4km"
+  ],
+  "en:H017": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "en:H018": [
+    "gemma3-q8",
+    "gemma3-q4km",
+    "gemma3-qat-q4"
+  ],
+  "en:H019": [
+    "gemma3-qat-q4",
+    "gemma3-q4km",
+    "gemma3-q8"
+  ],
+  "en:H020": [
+    "gemma3-q8",
+    "gemma3-qat-q4",
+    "gemma3-q4km"
+  ],
+  "en:H021": [
+    "gemma3-qat-q4",
+    "gemma3-q4km",
+    "gemma3-q8"
+  ],
+  "en:H022": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "en:H023": [
+    "gemma3-q8",
+    "gemma3-q4km",
+    "gemma3-qat-q4"
+  ],
+  "en:H024": [
+    "gemma3-q8",
+    "gemma3-q4km",
+    "gemma3-qat-q4"
+  ],
+  "en:H025": [
+    "gemma3-q8",
+    "gemma3-q4km",
+    "gemma3-qat-q4"
+  ],
+  "en:H026": [
+    "gemma3-qat-q4",
+    "gemma3-q8",
+    "gemma3-q4km"
+  ],
+  "en:H027": [
+    "gemma3-qat-q4",
+    "gemma3-q4km",
+    "gemma3-q8"
+  ],
+  "en:H028": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "en:H029": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "en:H030": [
+    "gemma3-q4km",
+    "gemma3-q8",
+    "gemma3-qat-q4"
+  ],
+  "he:HE001": [
+    "gemma3-q8",
+    "gemma3-q4km",
+    "gemma3-qat-q4"
+  ],
+  "he:HE002": [
+    "gemma3-q4km",
+    "gemma3-q8",
+    "gemma3-qat-q4"
+  ],
+  "he:HE003": [
+    "gemma3-q8",
+    "gemma3-qat-q4",
+    "gemma3-q4km"
+  ],
+  "he:HE004": [
+    "gemma3-q8",
+    "gemma3-q4km",
+    "gemma3-qat-q4"
+  ],
+  "he:HE005": [
+    "gemma3-q8",
+    "gemma3-q4km",
+    "gemma3-qat-q4"
+  ],
+  "he:HE006": [
+    "gemma3-q4km",
+    "gemma3-q8",
+    "gemma3-qat-q4"
+  ],
+  "he:HE007": [
+    "gemma3-q4km",
+    "gemma3-q8",
+    "gemma3-qat-q4"
+  ],
+  "he:HE008": [
+    "gemma3-q8",
+    "gemma3-q4km",
+    "gemma3-qat-q4"
+  ],
+  "he:HE009": [
+    "gemma3-q8",
+    "gemma3-q4km",
+    "gemma3-qat-q4"
+  ],
+  "he:HE010": [
+    "gemma3-qat-q4",
+    "gemma3-q4km",
+    "gemma3-q8"
+  ],
+  "he:HE011": [
+    "gemma3-qat-q4",
+    "gemma3-q8",
+    "gemma3-q4km"
+  ],
+  "he:HE012": [
+    "gemma3-qat-q4",
+    "gemma3-q8",
+    "gemma3-q4km"
+  ],
+  "he:HE013": [
+    "gemma3-q8",
+    "gemma3-q4km",
+    "gemma3-qat-q4"
+  ],
+  "he:HE014": [
+    "gemma3-q4km",
+    "gemma3-q8",
+    "gemma3-qat-q4"
+  ],
+  "he:HE015": [
+    "gemma3-q4km",
+    "gemma3-q8",
+    "gemma3-qat-q4"
+  ],
+  "he:HE016": [
+    "gemma3-q8",
+    "gemma3-q4km",
+    "gemma3-qat-q4"
+  ],
+  "he:HE017": [
+    "gemma3-q4km",
+    "gemma3-q8",
+    "gemma3-qat-q4"
+  ],
+  "he:HE018": [
+    "gemma3-qat-q4",
+    "gemma3-q4km",
+    "gemma3-q8"
+  ],
+  "he:HE019": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "he:HE020": [
+    "gemma3-q8",
+    "gemma3-q4km",
+    "gemma3-qat-q4"
+  ],
+  "he:HE021": [
+    "gemma3-qat-q4",
+    "gemma3-q8",
+    "gemma3-q4km"
+  ],
+  "he:HE022": [
+    "gemma3-qat-q4",
+    "gemma3-q4km",
+    "gemma3-q8"
+  ],
+  "he:HE023": [
+    "gemma3-qat-q4",
+    "gemma3-q8",
+    "gemma3-q4km"
+  ],
+  "he:HE024": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "he:HE025": [
+    "gemma3-q4km",
+    "gemma3-q8",
+    "gemma3-qat-q4"
+  ],
+  "he:HE026": [
+    "gemma3-qat-q4",
+    "gemma3-q4km",
+    "gemma3-q8"
+  ],
+  "he:HE027": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "he:HE028": [
+    "gemma3-qat-q4",
+    "gemma3-q4km",
+    "gemma3-q8"
+  ],
+  "he:HE029": [
+    "gemma3-q4km",
+    "gemma3-q8",
+    "gemma3-qat-q4"
+  ],
+  "he:HE030": [
+    "gemma3-q8",
+    "gemma3-qat-q4",
+    "gemma3-q4km"
+  ],
+  "ru:H001": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "ru:H002": [
+    "gemma3-q8",
+    "gemma3-q4km",
+    "gemma3-qat-q4"
+  ],
+  "ru:H003": [
+    "gemma3-q8",
+    "gemma3-qat-q4",
+    "gemma3-q4km"
+  ],
+  "ru:H004": [
+    "gemma3-q8",
+    "gemma3-qat-q4",
+    "gemma3-q4km"
+  ],
+  "ru:H005": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "ru:H006": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "ru:H007": [
+    "gemma3-qat-q4",
+    "gemma3-q8",
+    "gemma3-q4km"
+  ],
+  "ru:H008": [
+    "gemma3-q4km",
+    "gemma3-q8",
+    "gemma3-qat-q4"
+  ],
+  "ru:H009": [
+    "gemma3-q4km",
+    "gemma3-q8",
+    "gemma3-qat-q4"
+  ],
+  "ru:H010": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "ru:H011": [
+    "gemma3-q4km",
+    "gemma3-q8",
+    "gemma3-qat-q4"
+  ],
+  "ru:H012": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "ru:H013": [
+    "gemma3-qat-q4",
+    "gemma3-q4km",
+    "gemma3-q8"
+  ],
+  "ru:H014": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "ru:H015": [
+    "gemma3-q8",
+    "gemma3-qat-q4",
+    "gemma3-q4km"
+  ],
+  "ru:H016": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "ru:H017": [
+    "gemma3-q8",
+    "gemma3-q4km",
+    "gemma3-qat-q4"
+  ],
+  "ru:H018": [
+    "gemma3-qat-q4",
+    "gemma3-q4km",
+    "gemma3-q8"
+  ],
+  "ru:H019": [
+    "gemma3-qat-q4",
+    "gemma3-q8",
+    "gemma3-q4km"
+  ],
+  "ru:H020": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "ru:H021": [
+    "gemma3-q8",
+    "gemma3-q4km",
+    "gemma3-qat-q4"
+  ],
+  "ru:H022": [
+    "gemma3-q8",
+    "gemma3-qat-q4",
+    "gemma3-q4km"
+  ],
+  "ru:H023": [
+    "gemma3-q8",
+    "gemma3-qat-q4",
+    "gemma3-q4km"
+  ],
+  "ru:H024": [
+    "gemma3-q4km",
+    "gemma3-q8",
+    "gemma3-qat-q4"
+  ],
+  "ru:H025": [
+    "gemma3-q4km",
+    "gemma3-q8",
+    "gemma3-qat-q4"
+  ],
+  "ru:H026": [
+    "gemma3-qat-q4",
+    "gemma3-q4km",
+    "gemma3-q8"
+  ],
+  "ru:H027": [
+    "gemma3-q8",
+    "gemma3-q4km",
+    "gemma3-qat-q4"
+  ],
+  "ru:H028": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "ru:H029": [
+    "gemma3-q4km",
+    "gemma3-qat-q4",
+    "gemma3-q8"
+  ],
+  "ru:H030": [
+    "gemma3-q8",
+    "gemma3-q4km",
+    "gemma3-qat-q4"
+  ]
+}
