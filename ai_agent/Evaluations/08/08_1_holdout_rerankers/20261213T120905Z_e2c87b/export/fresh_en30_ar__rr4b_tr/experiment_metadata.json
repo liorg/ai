@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "eval_set": "fresh_en30",
+  "language": "ar",
+  "query_source": "synthetic",
+  "config": {
+    "name": "rr4b_tr",
+    "embed": "bge-m3",
+    "candidate_k": 20,
+    "stage": "rerank_then_expansion",
+    "reranker": "rr-4b",
+    "mode_kind": "native+tr"
+  },
+  "pipeline": "embedding bge-m3 (ar+tr) -> top20 -> rr-4b -> rerank_then_expansion -> Top5",
+  "questions": 30,
+  "catalog_sha256": "d424b799bebb6f0a3df04ddfe9eaed0d59829b1f80a17b9a99ff342b807f2981"
+}

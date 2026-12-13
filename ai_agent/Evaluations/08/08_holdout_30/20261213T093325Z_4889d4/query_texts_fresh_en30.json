@@ -1,0 +1,158 @@
+{
+  "source": {
+    "ru": "synthetic",
+    "en": "native"
+  },
+  "texts": {
+    "H001": {
+      "en": "I have started deleting a phone, but Add Phone is still blocked. When will its slot become available?",
+      "ru": "Я начал удалять телефон, но Add Phone всё ещё заблокирован. Когда его слот станет доступным?",
+      "ru:tr": "I started removing a phone but Add Phone is still blocked. When will the slot be available?"
+    },
+    "H002": {
+      "en": "The phone deletion banner says it is stuck. Does the system retry, or do I need to start over?",
+      "ru": "Баннер удаления телефона говорит, что он застрял. Система повторяет попытку или мне нужно начать заново?",
+      "ru:tr": "The phone removal banner says it's stuck. Does the system retry or do I need to start over?"
+    },
+    "H003": {
+      "en": "Where can I find the time an agent changed state, rather than guessing from its last message?",
+      "ru": "Где можно найти время, когда агент изменил состояние, а не догадываться по его последнему сообщению?",
+      "ru:tr": "Where can I find the time when the agent changed the state, instead of guessing based on its last message?"
+    },
+    "H004": {
+      "en": "I accidentally moved a step in the designer. Which keyboard shortcuts undo and redo my changes?",
+      "ru": "Я случайно переместил шаг в конструкторе. Какие клавиши управления позволяют отменить и повторить мои изменения?",
+      "ru:tr": "How do I undo and redo my changes in the scenario designer?"
+    },
+    "H005": {
+      "en": "If I move a scenario file to a different phone, will its original agent assignment and published state come with it?",
+      "ru": "Если я переместю файл сценария на другой телефон, сохранятся ли его исходное назначение агента и состояние опубликованности?",
+      "ru:tr": "If I move a scenario file to another phone, will its original agent assignment and published status be preserved?"
+    },
+    "H006": {
+      "en": "Several scenarios could react to the same incoming message. Which setting determines which one wins?",
+      "ru": "Какой настройка определяет, какой сценарий будет иметь приоритет при получении одного и того же входящего сообщения?",
+      "ru:tr": "What setting determines which scenario has priority when receiving the same incoming message?"
+    },
+    "H007": {
+      "en": "Can I pause before the first message without adding a dummy step?",
+      "ru": "Могу ли я сделать паузу перед первым сообщением без добавления фиктивного шага?",
+      "ru:tr": "Can I add a pause before the first message without adding a dummy step?"
+    },
+    "H008": {
+      "en": "A value was saved several steps ago. Should my code read lastMessage.Value or variables to retrieve it?",
+      "ru": "Значение было сохранено несколько шагов назад. Должен ли мой код читать lastMessage.Value или переменные, чтобы получить его?",
+      "ru:tr": "Was the value saved several steps back, and should my code read lastMessage.Value or variables to get it?"
+    },
+    "H009": {
+      "en": "I approved example.com, but a code card calling api.example.com still fails validation. Why?",
+      "ru": "Я одобрел example.com, но карта кода, вызывающая api.example.com, всё ещё не проходит валидацию. Почему?",
+      "ru:tr": "Why is the code map calling api.example.com still not passing validation even though I approved example.com?"
+    },
+    "H010": {
+      "en": "Is it safe to paste a service API key into a scenario code card that will be copied to several phones?",
+      "ru": "Можно ли безопасно вставлять API-ключ сервиса в карточку сценария, которая будет копироваться на несколько телефонов?",
+      "ru:tr": "Can the API key of the service be safely inserted into the scenario card, which will be copied to multiple phones?"
+    },
+    "H011": {
+      "en": "What input does the code checker use when testing an EXPECT code card?",
+      "ru": "Какие входные данные использует проверщик кода при тестировании код-карты EXPECT?",
+      "ru:tr": "What input data does the code checker use when testing the code-card EXPECT?"
+    },
+    "H012": {
+      "en": "A new phone already has check_contact, but the sample templates have not appeared. Is that expected?",
+      "ru": "Новый телефон уже имеет check_contact, но образцы шаблонов не появились. Это ожидаемо?",
+      "ru:tr": "Is it expected that the new phone already has check_contact but the template samples have not appeared?"
+    },
+    "H013": {
+      "en": "An approved message template went back to pending after I edited its text. Is that expected?",
+      "ru": "Подтверждённый шаблон сообщения вернулся в состояние ожидания после редактирования его текста. Это ожидаемо?",
+      "ru:tr": "Is a confirmed message template returning to the pending state after editing its text expected?"
+    },
+    "H014": {
+      "en": "When loading older messages, why do I need a message ID as well as a timestamp in the paging cursor?",
+      "ru": "Почему при загрузке старых сообщений мне нужно указывать идентификатор сообщения, а также временная метка в указателе пагинации?",
+      "ru:tr": "Why do I need to specify the message ID and the timestamp in the pagination pointer when loading old messages?"
+    },
+    "H015": {
+      "en": "How can I get the latest message for every agent on a phone without making one request per agent?",
+      "ru": "Как я могу получить последнее сообщение для каждого агента на телефоне без отправки одного запроса на каждого агента?",
+      "ru:tr": "How can I get the last message for each agent on the phone without sending a request for each agent?"
+    },
+    "H016": {
+      "en": "Old conversation rows have no direction field. Which parameter helps the messages API identify which side sent them?",
+      "ru": "Старые строки разговоров не имеют поля направления. Какой параметр помогает API сообщений определить, с какой стороны были отправлены сообщения?",
+      "ru:tr": "What parameter helps the Messages API determine which side the messages were sent from?"
+    },
+    "H017": {
+      "en": "Which route lets my browser download message media without exposing the agent address?",
+      "ru": "Какой маршрут позволяет моему браузеру загружать медиа сообщений без раскрытия адреса агента?",
+      "ru:tr": "What route allows my browser to download media messages without exposing the agent's address?"
+    },
+    "H018": {
+      "en": "In a scenario list spanning my phones, how can I show the phone label and colour for each scenario?",
+      "ru": "Как в списке сценариев по моим телефонам отобразить метку и цвет телефона для каждого сценария?",
+      "ru:tr": "How to display the phone label and color for each scenario in the list of scenarios on my phones?"
+    },
+    "H019": {
+      "en": "After renaming a registered template, the next provider import created another row. What identifies the template across the two copies?",
+      "ru": "После переименования зарегистрированного шаблона, следующий импорт провайдера создал другую строку. Что идентифицирует шаблон между двумя копиями?",
+      "ru:tr": "After renaming a registered template, the next provider import created a different row. What identifies the template between the two copies?"
+    },
+    "H020": {
+      "en": "For execution target search, how does an empty query behave compared with a numeric query?",
+      "ru": "Как ведет себя пустой запрос по сравнению с числовым при выполнении поиска по целевому объекту?",
+      "ru:tr": "How does an empty request behave compared to a numeric one when performing a search on the target object?"
+    },
+    "H021": {
+      "en": "If one interface label has no translation, does the entire screen switch to English?",
+      "ru": "Если один элемент интерфейса не переведен, переключается ли вся страница на английский?",
+      "ru:tr": "If one UI element is not translated, does the entire page switch to English?"
+    },
+    "H022": {
+      "en": "Before I sign in, how does the site choose which language to offer alongside English?",
+      "ru": "Перед тем как я войду, как сайт выбирает, какой язык предложить вместе с английским?",
+      "ru:tr": "Before I log in, how does the site choose which language to offer along with English?"
+    },
+    "H023": {
+      "en": "A verification email arrives a few minutes before the scenario reaches its Receive mail card. Can the card still use it?",
+      "ru": "Приходит проверочное письмо несколько минут до того, как сценарий достигает его этапа \"Получить письмо\". Может ли карта всё равно использовать его?",
+      "ru:tr": "Can the map still use it even if the verification email arrives a few minutes before the scenario reaches its \"Get Email\" step?"
+    },
+    "H024": {
+      "en": "An email is visible in the Mail tab but nothing was captured. How can I find whether sender, subject or value matching failed?",
+      "ru": "Почта видна в вкладке \"Почта\", но ничего не было зафиксировано. Как я могу определить, сработало ли совпадение отправителя, темы или значения?",
+      "ru:tr": "How can I determine if the sender, subject, or value match triggered when the email is visible in the \"Email\" tab but nothing was recorded?"
+    },
+    "H025": {
+      "en": "If I downgrade below my current number of phones, are my existing phones deleted?",
+      "ru": "Если я уменьшу количество арендованных телефонов ниже текущего, будут ли удалены мои существующие телефоны?",
+      "ru:tr": "If I reduce the number of rented phones below the current amount, will my existing phones be deleted?"
+    },
+    "H026": {
+      "en": "I upgraded for only three days and then downgraded. Is the monthly plan charge prorated?",
+      "ru": "Я обновил подписку на три дня, а потом отписался. Происходит ли пропорциональный возврат средств за ежемесячный план?",
+      "ru:tr": "Does the refund for the monthly plan occur proportionally after updating the subscription for three days and then unsubscribing?"
+    },
+    "H027": {
+      "en": "When I make a payment that covers only part of my balance, which billing month is paid first?",
+      "ru": "Когда я оплачиваю только часть баланса, в какой месяц начисления оплачивается первым?",
+      "ru:tr": "When I pay only part of the balance, in which month is the payment applied first?"
+    },
+    "H028": {
+      "en": "My scenario stops although more steps are visible below it. Can an arrow deliberately end the flow without deleting those steps?",
+      "ru": "Мой сценарий останавливается, хотя ниже видны дополнительные шаги. Можно ли намеренно завершить поток с помощью стрелки, не удаляя эти шаги?",
+      "ru:tr": "Can I intentionally complete the flow using an arrow without removing these steps?"
+    },
+    "H029": {
+      "en": "Does Match case affect the email sender and subject filters, or just the extracted value?",
+      "ru": "Влияет ли учет регистра при совпадении на фильтры отправителя и темы электронной почты или только на извлеченное значение?",
+      "ru:tr": "Does case sensitivity affect the match on the sender and subject email filters or only on the extracted value?"
+    },
+    "H030": {
+      "en": "The initial sample_purchase_feedback template arrived rejected with INCORRECT_CATEGORY. Did provisioning fail?",
+      "ru": "Исходный шаблон sample_purchase_feedback пришёл отклонённый с INCORRECT_CATEGORY. Сбой при provisioning?",
+      "ru:tr": "What is the reason for the rejected sample_purchase_feedback template with INCORRECT_CATEGORY? Is it a provisioning failure?"
+    }
+  }
+}

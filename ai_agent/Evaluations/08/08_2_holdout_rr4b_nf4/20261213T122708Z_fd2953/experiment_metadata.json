@@ -1,0 +1,112 @@
+{
+  "status": "complete",
+  "configs": [
+    {
+      "name": "bge-rr_native",
+      "embed": "bge-m3",
+      "candidate_k": 20,
+      "stage": "rerank_then_expansion",
+      "mode_kind": "native",
+      "reranker": "bge-rr-m3"
+    },
+    {
+      "name": "rr4b_native",
+      "embed": "bge-m3",
+      "candidate_k": 20,
+      "stage": "rerank_then_expansion",
+      "mode_kind": "native",
+      "reranker": "rr-4b"
+    },
+    {
+      "name": "rr4b-nf4_native",
+      "embed": "bge-m3",
+      "candidate_k": 20,
+      "stage": "rerank_then_expansion",
+      "mode_kind": "native",
+      "reranker": "rr-4b-nf4"
+    }
+  ],
+  "runs": [
+    [
+      "fresh_he30",
+      "he"
+    ],
+    [
+      "fresh_en30",
+      "en"
+    ],
+    [
+      "fresh_en30",
+      "ar"
+    ],
+    [
+      "fresh_en30",
+      "ru"
+    ]
+  ],
+  "embed_models": {
+    "bge-m3": {
+      "repo": "BAAI/bge-m3",
+      "rev": "5617a9f61b028005a4858fdac845db406aefb181",
+      "dtype": "float16",
+      "family": "bge",
+      "doc_batch": 16,
+      "key": "bge-m3"
+    }
+  },
+  "rerankers": {
+    "bge-rr-m3": {
+      "repo": "BAAI/bge-reranker-v2-m3",
+      "rev": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+      "dtype": "float16",
+      "batch": 32,
+      "family": "cross",
+      "max_length": 2048,
+      "key": "bge-rr-m3"
+    },
+    "rr-4b": {
+      "repo": "Qwen/Qwen3-Reranker-4B",
+      "rev": "22e683669bc0f0bd69640a1354a6d0aebcfeede5",
+      "dtype": "bfloat16",
+      "batch": 16,
+      "key": "rr-4b"
+    },
+    "rr-4b-nf4": {
+      "repo": "Qwen/Qwen3-Reranker-4B",
+      "rev": "22e683669bc0f0bd69640a1354a6d0aebcfeede5",
+      "dtype": "bfloat16",
+      "batch": 16,
+      "quant": "nf4",
+      "key": "rr-4b-nf4"
+    }
+  },
+  "translator": {
+    "key": "qwen3-8b-tr",
+    "repo": "Qwen/Qwen3-8B",
+    "rev": "b968826d9c46dd6066d109eabc6255188de91218",
+    "dtype": "bfloat16"
+  },
+  "catalog_sha256": "d424b799bebb6f0a3df04ddfe9eaed0d59829b1f80a17b9a99ff342b807f2981",
+  "gpu": "NVIDIA A40",
+  "versions": {
+    "torch": "2.8.0+cu129",
+    "transformers": "4.57.6",
+    "sentence-transformers": "5.7.0",
+    "numpy": "2.5.4",
+    "pandas": "2.3.3"
+  },
+  "exports": [
+    "/workspace/retrieval_lab/runs/08_2_holdout_rr4b_nf4/20261213T122708Z_fd2953/export/fresh_he30_he__bge-rr_native",
+    "/workspace/retrieval_lab/runs/08_2_holdout_rr4b_nf4/20261213T122708Z_fd2953/export/fresh_he30_he__rr4b_native",
+    "/workspace/retrieval_lab/runs/08_2_holdout_rr4b_nf4/20261213T122708Z_fd2953/export/fresh_he30_he__rr4b-nf4_native",
+    "/workspace/retrieval_lab/runs/08_2_holdout_rr4b_nf4/20261213T122708Z_fd2953/export/fresh_en30_en__bge-rr_native",
+    "/workspace/retrieval_lab/runs/08_2_holdout_rr4b_nf4/20261213T122708Z_fd2953/export/fresh_en30_en__rr4b_native",
+    "/workspace/retrieval_lab/runs/08_2_holdout_rr4b_nf4/20261213T122708Z_fd2953/export/fresh_en30_en__rr4b-nf4_native",
+    "/workspace/retrieval_lab/runs/08_2_holdout_rr4b_nf4/20261213T122708Z_fd2953/export/fresh_en30_ar__bge-rr_native",
+    "/workspace/retrieval_lab/runs/08_2_holdout_rr4b_nf4/20261213T122708Z_fd2953/export/fresh_en30_ar__rr4b_native",
+    "/workspace/retrieval_lab/runs/08_2_holdout_rr4b_nf4/20261213T122708Z_fd2953/export/fresh_en30_ar__rr4b-nf4_native",
+    "/workspace/retrieval_lab/runs/08_2_holdout_rr4b_nf4/20261213T122708Z_fd2953/export/fresh_en30_ru__bge-rr_native",
+    "/workspace/retrieval_lab/runs/08_2_holdout_rr4b_nf4/20261213T122708Z_fd2953/export/fresh_en30_ru__rr4b_native",
+    "/workspace/retrieval_lab/runs/08_2_holdout_rr4b_nf4/20261213T122708Z_fd2953/export/fresh_en30_ru__rr4b-nf4_native"
+  ]
+}
