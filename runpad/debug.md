@@ -106,3 +106,11 @@ watch -n 10 'find /workspace/.cache/huggingface/hub -name "*.incomplete" -exec d
 ``` 
 חשוב להבין את ההבדל
 - du — כמה מקום המודל תופס בדיסק.
+
+
+
+:
+``` bash
+pkill -f llama-server; sleep 2; nvidia-smi --query-gpu=memory.used --format=csv
+``` 
+
