@@ -1,0 +1,417 @@
+FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:41:28[0m [90m[startup.py:38][0m 
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:41:28[0m [90m[startup.py:38][0m        [1m█     █     █▄   ▄█[0m
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:41:28[0m [90m[startup.py:38][0m  [93m▄▄[0m [94m▄█[0m [1m█     █     █ ▀▄▀ █[0m  version [1m0.35.0[0m
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:41:28[0m [90m[startup.py:38][0m   [93m█[0m[94m▄█▀[0m [1m█     █     █     █[0m  model   [1mgaunernst/gemma-3-12b-it-int4-awq[0m
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:41:28[0m [90m[startup.py:38][0m    [94m▀▀[0m  [1m▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀[0m
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:41:28[0m [90m[startup.py:38][0m 
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:41:28[0m [90m[startup.py:96][0m non-default args: {'model_tag': 'gaunernst/gemma-3-12b-it-int4-awq', 'host': '127.0.0.1', 'port': 8094, 'model': 'gaunernst/gemma-3-12b-it-int4-awq', 'max_model_len': 8192, 'served_model_name': ['vllm-gemma-awq'], 'generation_config': 'vllm', 'gpu_memory_utilization': 0.5, 'limit_mm_per_prompt': {'image': 0}, 'max_num_seqs': 8}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/88fd3f7d2554aed4f46b4553e6077bab019c219c.60ec6b49.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/88fd3f7d2554aed4f46b4553e6077bab019c219c.60ec6b49.incomplete'.
+Continuing without setting permissions.
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:41:41[0m [90m[model.py:788][0m Resolved architecture: Gemma3ForConditionalGeneration
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:41:41[0m [90m[model.py:2434][0m Using max model len 8192
+Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/453c7966d4b5d0b4a317c585989f64c58c2a6bf0.6a4c6b76.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/453c7966d4b5d0b4a317c585989f64c58c2a6bf0.6a4c6b76.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/b1e00fc184f61b698181821169c6374cd5813e5c.3c0a4379.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/b1e00fc184f61b698181821169c6374cd5813e5c.3c0a4379.incomplete'.
+Continuing without setting permissions.
+/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/model_executor/models/gemma3_mm.py:11: FutureWarning: `Gemma3ProcessorKwargs` is deprecated and will be removed in version 5.29.0. Use `ProcessingKwargs` instead.
+  from transformers.models.gemma3.processing_gemma3 import Gemma3ProcessorKwargs
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/37a4c871d263a349f50e4a313db3e72164950702.282edd31.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/37a4c871d263a349f50e4a313db3e72164950702.282edd31.incomplete'.
+Continuing without setting permissions.
+Fetching 14 files:   7%|▋         | 1/14 [00:01<00:21,  1.64s/it]Fetching 14 files:  14%|█▍        | 2/14 [00:02<00:10,  1.12it/s]Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/52373fe24473b1aa44333d318f578ae6bf04b49b.fa87d829.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/52373fe24473b1aa44333d318f578ae6bf04b49b.fa87d829.incomplete'.
+Continuing without setting permissions.
+Fetching 14 files:  21%|██▏       | 3/14 [00:04<00:16,  1.46s/it]Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/b2e3dcf20b773c6d66ebcccf297b1d287d9cb04e.d41816da.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/b2e3dcf20b773c6d66ebcccf297b1d287d9cb04e.d41816da.incomplete'.
+Continuing without setting permissions.
+Fetching 14 files:  29%|██▊       | 4/14 [00:04<00:10,  1.05s/it]Fetching 14 files:  36%|███▌      | 5/14 [00:04<00:07,  1.27it/s]Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/e17bde03d42feda32d1abfca6d3b598b9a020df7.0e6e498c.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/e17bde03d42feda32d1abfca6d3b598b9a020df7.0e6e498c.incomplete'.
+Continuing without setting permissions.
+Fetching 14 files:  43%|████▎     | 6/14 [00:06<00:09,  1.23s/it]Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/719b0cd0d7a373a400b0c119ee0e051f41ea88d9.bde72e8e.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/719b0cd0d7a373a400b0c119ee0e051f41ea88d9.bde72e8e.incomplete'.
+Continuing without setting permissions.
+Fetching 14 files:  50%|█████     | 7/14 [00:07<00:06,  1.04it/s]Fetching 14 files:  57%|█████▋    | 8/14 [00:08<00:05,  1.13it/s]Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/1a6193244714d3d78be48666cb02cdbfac62ad86.7afa1984.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/1a6193244714d3d78be48666cb02cdbfac62ad86.7afa1984.incomplete'.
+Continuing without setting permissions.
+Fetching 14 files:  64%|██████▍   | 9/14 [00:08<00:03,  1.32it/s]Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/a518ffa650d50507ec3965013c6abb15eae01be0.d0a60599.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/a518ffa650d50507ec3965013c6abb15eae01be0.d0a60599.incomplete'.
+Continuing without setting permissions.
+Fetching 14 files:  71%|███████▏  | 10/14 [00:09<00:02,  1.53it/s]Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/4667f2089529e8e7657cfb6d1c19910ae71ff5f28aa7ab2ff2763330affad795.70c87ddc.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/4667f2089529e8e7657cfb6d1c19910ae71ff5f28aa7ab2ff2763330affad795.70c87ddc.incomplete'.
+Continuing without setting permissions.
+Fetching 14 files:  79%|███████▊  | 11/14 [00:09<00:01,  1.84it/s]Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/e90ec5bc7e5f189b7b21635e66af5eb81ebd0573.fc6a464e.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/e90ec5bc7e5f189b7b21635e66af5eb81ebd0573.fc6a464e.incomplete'.
+Continuing without setting permissions.
+Fetching 14 files:  86%|████████▌ | 12/14 [00:09<00:00,  2.41it/s]Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/7bdd14f0eaec30c8d2c56bc9d543587676e19c0f.3d5a1eeb.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/7bdd14f0eaec30c8d2c56bc9d543587676e19c0f.3d5a1eeb.incomplete'.
+Continuing without setting permissions.
+Fetching 14 files:  93%|█████████▎| 13/14 [00:10<00:00,  1.85it/s]Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c.fc3ac320.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c.fc3ac320.incomplete'.
+Continuing without setting permissions.
+Fetching 14 files: 100%|██████████| 14/14 [00:10<00:00,  2.01it/s]Fetching 14 files: 100%|██████████| 14/14 [00:10<00:00,  1.31it/s]
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:41:56[0m [90m[model.py:1040][0m All limits of multimodal modalities supported by the model are set to 0, running in text-only mode.
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:41:56[0m [90m[model.py:1097][0m Disabled mm_prefix attention mode because multimodal inputs are configuration-disabled. Attention backends without mm_prefix support may now be selected.
+Parse safetensors files:   0%|          | 0/2 [00:00<?, ?it/s]Parse safetensors files:  50%|█████     | 1/2 [00:00<00:00,  1.14it/s]Parse safetensors files: 100%|██████████| 2/2 [00:01<00:00,  1.96it/s]Parse safetensors files: 100%|██████████| 2/2 [00:01<00:00,  1.77it/s]
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:42:03[0m [90m[kernel.py:601][0m Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'], rotary_embedding=['native'], rotary_embedding_query_only=['native'])
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:42:19[0m [90m[numa_utils.py:575][0m Automatic NUMA binding unavailable on this host; starting unbound. Enable debug logging for the skip reason.
+FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:42:28[0m [90m[core.py:156][0m Initializing a V1 LLM engine (v0.35.0) with config: model='gaunernst/gemma-3-12b-it-int4-awq', speculative_config=None, tokenizer='gaunernst/gemma-3-12b-it-int4-awq', skip_tokenizer_init=False, tokenizer_mode=auto, revision=main, tokenizer_revision=main, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=auto_awq, quantization_config=None, enforce_eager=False, aux_output_config=AuxOutputConfig(enable_return_routed_experts=False, max_bytes=None), kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, per_request_spec_decode_metrics='none', kv_cache_metrics=False, kv_cache_metrics_sample=0.01, custom_histogram_buckets=None, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=0, served_model_name=vllm-gemma-awq, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'ir_enable_torch_wrap': True, 'splitting_ops': ['vllm::unified_attention_with_output', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::short_conv', 'vllm::zaya_cca', 'vllm::qwen4_exp_ple_short_conv', 'vllm::qwen4_exp_qsa_with_output', 'vllm::qwen4_exp_qsa_prepare_with_output', 'vllm::linear_attention', 'vllm::qwen_gdn_attention_core', 'vllm::qwen_gdn_attention_core_fused_norm_packed', 'vllm::qwen_gdn_attention_core_fused_norm_rocm', 'vllm::gdn_attention_core_xpu', 'vllm::olmo_hybrid_gdn_full_forward', 'vllm::nemotron_shortcut_gdp', 'vllm::nemotron_shortcut_sdsa_indexer', 'vllm::sparse_attn_indexer', 'vllm::rocm_aiter_sparse_attn_indexer', 'vllm::deepseek_v4_attention', 'vllm::hpc_rope_norm_forward', 'vllm::step5_csa_attention', 'vllm::unified_kv_cache_update', 'vllm::unified_mla_kv_cache_update'], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_token_budget': 5120, 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'cudagraph_decoder_replay': True, 'decoder_replay_cudagraph_capture_sizes': [], 'decoder_replay_trim_threshold': 768, 'compile_sizes': [], 'compile_ranges_endpoints': [2048], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'use_breakable_cudagraph': False, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16], 'prefill_cudagraph_capture_token_sizes': [1, 2, 4, 8, 16], 'max_prefill_cudagraph_capture_tokens': 16, 'decode_cudagraph_capture_request_sizes': [1, 2, 4, 8], 'max_decode_cudagraph_capture_requests': 8, 'max_decode_cudagraph_capture_tokens': None, 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 16, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'], rotary_embedding=['native'], rotary_embedding_query_only=['native']), enable_flashinfer_autotune=True, enable_flashinfer_mm_encoder_autotune=False, enable_rocm_segmented_attn_autotune=False, enable_rocm_aiter_gemm_warmup=False, enable_cutedsl_warmup=True, enable_jit_warmup=True, monokernel=False, moe_backend='auto', step5_attention_backend='native', sparse_indexer_topk_backend='auto', flashinfer_sparse_mla_kernel='auto', linear_backend='auto', linear_backend_per_quant=None, rdna_hybrid_w4a16_prefill_dequant='disable', b12x_moe_uncompressed_scales=False)
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:42:29[0m [90m[parallel_state.py:1981][0m world_size=1 rank=0 local_rank=0 distributed_init_method=file:///tmp/vllm_dist_bf20090ea2004f239d633a75ca2cb67b backend=nccl
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:42:29[0m [90m[parallel_state.py:2461][0m rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, ETP rank 0, EP rank N/A, EPLB rank N/A
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:42:29[0m [90m[cuda.py:240][0m NVIDIA Confidential Computing not detected via NVML
+/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/model_executor/models/gemma3_mm.py:11: FutureWarning: `Gemma3ProcessorKwargs` is deprecated and will be removed in version 5.29.0. Use `ProcessingKwargs` instead.
+  from transformers.models.gemma3.processing_gemma3 import Gemma3ProcessorKwargs
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:42:29[0m [90m[model_runner.py:421][0m Loading model from scratch...
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:42:29[0m [90m[interfaces.py:308][0m Contains out of vocabulary multimodal tokens? False
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:42:29[0m [90m[model.py:1097][0m Disabled mm_prefix attention mode because multimodal inputs are configuration-disabled. Attention backends without mm_prefix support may now be selected.
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:42:34[0m [90m[flash_attn.py:1201][0m Using FlashAttention version 2
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:42:35[0m [90m[base_loader.py:149][0m Initializing model took 5.357649 seconds
+Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/527c47483ed676e9d10f3dcb3280f77b16951b02e057596ba06496ead00c3b3f.43b4d8e0.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/527c47483ed676e9d10f3dcb3280f77b16951b02e057596ba06496ead00c3b3f.43b4d8e0.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/11590a9f31d6b7c2c072446b5c1ec53c29bc0626a323bf6bd23da373fbe851ce.8a4989d1.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--gaunernst--gemma-3-12b-it-int4-awq/blobs/11590a9f31d6b7c2c072446b5c1ec53c29bc0626a323bf6bd23da373fbe851ce.8a4989d1.incomplete'.
+Continuing without setting permissions.
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:43:14[0m [90m[weight_utils.py:505][0m Time spent downloading weights for gaunernst/gemma-3-12b-it-int4-awq: 36.351648 seconds
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:43:14[0m [90m[weight_utils.py:1090][0m Filesystem type for checkpoints: FUSE.GEESEFS. Checkpoint size: 8.45 GiB. Available RAM: 21.52 GiB.
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:43:14[0m [90m[weight_utils.py:1113][0m Auto-prefetch is disabled because the filesystem (FUSE.GEESEFS) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.
+Loading safetensors checkpoint shards:   0% Completed | 0/2 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  50% Completed | 1/2 [01:44<01:44, 104.38s/it]
+Loading safetensors checkpoint shards: 100% Completed | 2/2 [02:13<00:00, 60.38s/it]
+ Loading safetensors checkpoint shards: 100% Completed | 2/2 [02:13<00:00, 66.98s/it]
+
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:45:28[0m [90m[default_loader.py:572][0m Loading weights took 134.11 seconds
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:45:31[0m [90m[utils.py:415][0m Backends selected for Gemma3ForConditionalGeneration (gaunernst/gemma-3-12b-it-int4-awq):
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:45:31[0m [90m[utils.py:415][0m   layer     | count | backend                  | modules
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:45:31[0m [90m[utils.py:415][0m   attention |    48 | FLASH_ATTN               | language_model.model.layers.[0-47].self_attn.attn
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:45:31[0m [90m[utils.py:415][0m   linear    |     2 | unquantized [w=bfloat16] | language_model.model.embed_tokens, language_model.lm_head
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:45:31[0m [90m[utils.py:415][0m   linear    |   192 | MarlinLinearKernel       | language_model.model.layers.[0-47].self_attn.{qkv_proj,o_proj}, language_model.model.layers.[0-47].mlp.{gate_up_proj,down_proj}
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:45:31[0m [90m[model_runner.py:461][0m Model loading took 8.45 GiB memory and 181.819485 seconds
+[0;36m(EngineCore pid=7225)[0;0m [33mWARNING[0m [90m12-14 09:45:31[0m [90m[topk_topp_sampler.py:126][0m FlashInfer top-p/top-k sampling unavailable: FlashInfer kernels are disabled; falling back. Set VLLM_USE_FLASHINFER_SAMPLER=0 to silence.
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:45:31[0m [90m[torch_utils.py:302][0m Reducing Torch threads from 7 to 1 for serving. Set OMP_NUM_THREADS in the external environment to override.
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:45:31[0m [90m[utils.py:428][0m Using LBNHC KV cache layout.
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:45:32[0m [90m[monitor.py:40][0m [backbone] Starting torch.compile
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:45:43[0m [90m[backends.py:1065][0m [backbone] Using cache directory: /root/.cache/vllm/torch_compile_cache/ff5a54a9d9/rank_0_0/backbone for vLLM's torch.compile
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:45:43[0m [90m[backends.py:1122][0m [backbone] Dynamo bytecode transform time: 11.10 s
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:45:53[0m [90m[backends.py:378][0m [backbone] Compiling a graph for compile range (1, 2048) takes 9.16 s
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:45:59[0m [90m[backends.py:907][0m collected artifacts: 49 entries, 4 artifacts, 12619443 bytes total
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:45:59[0m [90m[decorators.py:741][0m [backbone] saved AOT compiled function to /root/.cache/vllm/torch_compile_cache/torch_aot_compile/e73d78ccbc47c21d98ff91164363255ac2b06a69452b6261c4fbd552edfdf621/rank_0_0/model
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:45:59[0m [90m[monitor.py:62][0m [backbone] torch.compile took 26.42 s in total
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:45:59[0m [90m[monitor.py:91][0m [backbone] Initial profiling/warmup run took 0.03 s
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:46:06[0m [90m[gpu_worker.py:866][0m Available KV cache memory: 11.77 GiB
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:46:06[0m [90m[kv_cache_utils.py:908][0m kv cache group sizes (64, 64, 64, 64, 64, 64)
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:46:06[0m [90m[kv_cache_utils.py:909][0m kv lcm block sizes 64
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:46:06[0m [90m[kernel_warmup.py:298][0m JIT kernel warmup starting.
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:46:06[0m [90m[kernel_warmup.py:308][0m JIT kernel warmup finished in 0.00s.
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/5 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):  40%|████      | 2/5 [00:00<00:00, 12.92it/s]Capturing CUDA graphs (PIECEWISE):  80%|████████  | 4/5 [00:00<00:00, 12.69it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 5/5 [00:00<00:00, 12.68it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/4 [00:00<?, ?it/s]Capturing CUDA graphs (FULL):  50%|█████     | 2/4 [00:00<00:00, 17.14it/s]Capturing CUDA graphs (FULL): 100%|██████████| 4/4 [00:00<00:00, 17.33it/s]Capturing CUDA graphs (FULL): 100%|██████████| 4/4 [00:00<00:00, 17.25it/s]
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:46:14[0m [90m[model_runner.py:1247][0m Graph capturing finished in 1 secs, took 0.08 GiB
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:46:14[0m [90m[gpu_worker.py:1237][0m Free memory on device (44.08/44.42 GiB) on startup. Desired GPU memory utilization is (0.5, 22.21 GiB). Actual usage is 8.55 GiB for consumed memory (weights + non-torch), 1.89 GiB for peak activation, and 0.08 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=12399529472` (11.55 GiB) to fit into requested memory, or `--kv-cache-memory=35882192384` (33.42 GiB) to fully utilize gpu memory. Current kv cache memory in use is 11.77 GiB.
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:46:16[0m [90m[jit_monitor.py:87][0m Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:46:16[0m [90m[extensible_kv_cache.py:710][0m Memory after warmup: 35.44 GiB free, 0.02 GiB committed to the KV cache, 1.89 GiB kept for transient activations (1.89 GiB allocated at peak, 0.81 GiB of torch reservation growth); 2992 KV cache blocks (11.69 GiB) fit within the requested 22.21 GiB. Torch may reserve up to 31.84 GiB.
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:46:16[0m [90m[kv_cache_utils.py:1218][0m GPU KV cache size: 45,985 tokens, Maximum concurrency for 8,192 tokens per request: 5.61x
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:46:16[0m [90m[extensible_kv_cache.py:546][0m Extended KV cache to 2992 blocks (11.69 GiB).
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:46:16[0m [90m[core.py:445][0m init engine (profile, create kv cache, warmup model) took 44.98 s (compilation: 26.42 s)
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Fetching 14 files:   7%|▋         | 1/14 [00:00<00:08,  1.60it/s]Fetching 14 files:  14%|█▍        | 2/14 [00:01<00:07,  1.52it/s]Fetching 14 files:  21%|██▏       | 3/14 [00:01<00:06,  1.82it/s]Fetching 14 files:  29%|██▊       | 4/14 [00:02<00:05,  1.97it/s]Fetching 14 files:  36%|███▌      | 5/14 [00:02<00:04,  2.17it/s]Fetching 14 files:  43%|████▎     | 6/14 [00:03<00:03,  2.03it/s]Fetching 14 files:  50%|█████     | 7/14 [00:03<00:03,  2.16it/s]Fetching 14 files:  57%|█████▋    | 8/14 [00:03<00:02,  2.25it/s]Fetching 14 files:  64%|██████▍   | 9/14 [00:04<00:02,  2.09it/s]Fetching 14 files:  71%|███████▏  | 10/14 [00:04<00:01,  2.45it/s]Fetching 14 files:  79%|███████▊  | 11/14 [00:05<00:01,  2.52it/s]Fetching 14 files:  86%|████████▌ | 12/14 [00:05<00:00,  2.45it/s]Fetching 14 files:  93%|█████████▎| 13/14 [00:05<00:00,  2.47it/s]Fetching 14 files: 100%|██████████| 14/14 [00:06<00:00,  2.51it/s]Fetching 14 files: 100%|██████████| 14/14 [00:06<00:00,  2.22it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Parse safetensors files:   0%|          | 0/2 [00:00<?, ?it/s]Parse safetensors files:  50%|█████     | 1/2 [00:00<00:00,  1.73it/s]Parse safetensors files: 100%|██████████| 2/2 [00:00<00:00,  2.12it/s]Parse safetensors files: 100%|██████████| 2/2 [00:00<00:00,  2.05it/s]
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:46:29[0m [90m[kernel.py:601][0m Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'], rotary_embedding=['native'], rotary_embedding_query_only=['native'])
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:29[0m [90m[entry.py:135][0m Supported tasks: ['generate']
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:29[0m [90m[factories.py:109][0m Scale-out endpoints are disabled. Restart vllm serve with --enable-scale-out to enable them.
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:32[0m [90m[hf.py:762][0m Detected the chat template content format to be 'openai'. You can set `--chat-template-content-format` to override this.
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[entry.py:139][0m Starting vLLM server on http://127.0.0.1:8094
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:189][0m Available routes are:
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /openapi.json, Methods: HEAD, GET
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /docs, Methods: HEAD, GET
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /docs/oauth2-redirect, Methods: HEAD, GET
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /redoc, Methods: HEAD, GET
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /load, Methods: GET
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /version, Methods: GET
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /kv_event_sources, Methods: GET
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /health, Methods: GET
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /health_generate, Methods: GET
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /metrics, Methods: GET
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /tokenize, Methods: POST
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /detokenize, Methods: POST
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /v1/models, Methods: GET
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /v1/systemone, Methods: POST
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /v1/decisions, Methods: POST
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /ping, Methods: GET
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /ping, Methods: POST
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /invocations, Methods: POST
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /v1/chat/completions, Methods: POST
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /v1/chat/completions/batch, Methods: POST
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /v1/responses, Methods: POST
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /v1/responses/{response_id}, Methods: GET
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /v1/responses/{response_id}/cancel, Methods: POST
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /v1/completions, Methods: POST
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /v1/messages, Methods: POST
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /v1/messages/count_tokens, Methods: POST
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /generative_scoring, Methods: POST
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /scale_elastic_ep, Methods: POST
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /is_scaling_elastic_ep, Methods: POST
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /v1/chat/completions/render, Methods: POST (disabled)
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /v1/messages/render, Methods: POST (disabled)
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /v1/completions/render, Methods: POST (disabled)
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /v1/responses/render, Methods: POST (disabled)
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /v1/chat/completions/derender, Methods: POST (disabled)
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /v1/completions/derender, Methods: POST (disabled)
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /inference/v1/generate, Methods: POST (disabled)
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:35[0m [90m[launcher.py:199][0m Route: /inference/v1/abort_requests, Methods: POST (disabled)
+INFO:     Started server process [6841]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:58724 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58734 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58742 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41278 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:45[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 302.1 tokens/s, Avg generation throughput: 15.5 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 3 reqs, GPU KV cache usage: 3.5%, Prefix cache hit rate: 6.1%
+INFO:     127.0.0.1:41294 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41298 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41310 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42208 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42218 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:46:55[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 629.3 tokens/s, Avg generation throughput: 35.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 5 reqs, GPU KV cache usage: 3.7%, Prefix cache hit rate: 10.0%
+INFO:     127.0.0.1:42234 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42236 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42240 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40100 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40102 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:47:05[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 646.6 tokens/s, Avg generation throughput: 32.8 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 5 reqs, GPU KV cache usage: 3.7%, Prefix cache hit rate: 11.0%
+INFO:     127.0.0.1:40112 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40126 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40140 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37574 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37584 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:47:15[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 719.5 tokens/s, Avg generation throughput: 34.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 5 reqs, GPU KV cache usage: 3.8%, Prefix cache hit rate: 11.2%
+INFO:     127.0.0.1:37598 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37610 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37622 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54270 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54284 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:47:25[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 740.1 tokens/s, Avg generation throughput: 33.5 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 5 reqs, GPU KV cache usage: 3.6%, Prefix cache hit rate: 11.3%
+INFO:     127.0.0.1:54294 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54306 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54312 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54318 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53684 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53698 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:47:35[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 626.0 tokens/s, Avg generation throughput: 32.8 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 6 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 11.6%
+INFO:     127.0.0.1:53710 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53724 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33936 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33948 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:47:45[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 680.2 tokens/s, Avg generation throughput: 36.4 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 4 reqs, GPU KV cache usage: 3.7%, Prefix cache hit rate: 11.7%
+INFO:     127.0.0.1:33960 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33970 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33986 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51084 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51096 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:47:55[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 790.7 tokens/s, Avg generation throughput: 31.9 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 5 reqs, GPU KV cache usage: 4.0%, Prefix cache hit rate: 11.6%
+INFO:     127.0.0.1:51106 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51110 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51122 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33014 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33028 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:48:05[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 572.7 tokens/s, Avg generation throughput: 35.1 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 5 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 11.6%
+INFO:     127.0.0.1:33042 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33052 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33068 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38954 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:48:15[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 645.3 tokens/s, Avg generation throughput: 34.8 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 4 reqs, GPU KV cache usage: 3.8%, Prefix cache hit rate: 11.7%
+INFO:     127.0.0.1:38970 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:48:25[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 169.1 tokens/s, Avg generation throughput: 47.3 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 3.8%, Prefix cache hit rate: 11.7%
+INFO:     127.0.0.1:48502 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48512 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48516 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47206 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47214 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:48:35[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 691.6 tokens/s, Avg generation throughput: 31.6 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 5 reqs, GPU KV cache usage: 3.8%, Prefix cache hit rate: 11.8%
+INFO:     127.0.0.1:47218 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47226 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47236 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35118 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:48:45[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 587.6 tokens/s, Avg generation throughput: 36.6 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 4 reqs, GPU KV cache usage: 3.9%, Prefix cache hit rate: 11.7%
+INFO:     127.0.0.1:35134 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35150 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35162 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53128 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53132 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:48:55[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 649.6 tokens/s, Avg generation throughput: 32.2 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 5 reqs, GPU KV cache usage: 3.6%, Prefix cache hit rate: 11.8%
+INFO:     127.0.0.1:53146 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53148 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53152 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53154 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39588 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39602 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:49:05[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 751.3 tokens/s, Avg generation throughput: 29.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 6 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 11.8%
+INFO:     127.0.0.1:39616 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39622 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32922 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32932 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:49:15[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 821.3 tokens/s, Avg generation throughput: 35.5 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 4 reqs, GPU KV cache usage: 3.7%, Prefix cache hit rate: 11.7%
+INFO:     127.0.0.1:32934 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32938 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32948 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38658 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38664 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38668 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:49:25[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 676.2 tokens/s, Avg generation throughput: 31.2 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 6 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 11.7%
+INFO:     127.0.0.1:38674 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38682 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38692 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40910 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40924 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:49:35[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 769.1 tokens/s, Avg generation throughput: 28.7 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 5 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 11.7%
+INFO:     127.0.0.1:40930 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40934 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36758 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36768 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36776 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:49:45[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 730.9 tokens/s, Avg generation throughput: 33.9 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 5 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 11.7%
+INFO:     127.0.0.1:36788 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36794 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36796 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56626 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56640 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56654 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:49:55[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 853.0 tokens/s, Avg generation throughput: 28.6 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 6 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 11.7%
+INFO:     127.0.0.1:56668 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56670 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56676 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56684 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52260 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:50:05[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 930.3 tokens/s, Avg generation throughput: 32.1 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 5 reqs, GPU KV cache usage: 3.8%, Prefix cache hit rate: 11.7%
+INFO:     127.0.0.1:52274 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52282 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52292 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57484 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57498 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57504 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:50:15[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 874.1 tokens/s, Avg generation throughput: 29.2 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 6 reqs, GPU KV cache usage: 3.6%, Prefix cache hit rate: 11.7%
+INFO:     127.0.0.1:57506 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57518 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57526 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57530 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35604 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35612 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:50:25[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 868.2 tokens/s, Avg generation throughput: 30.8 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 6 reqs, GPU KV cache usage: 3.7%, Prefix cache hit rate: 11.7%
+INFO:     127.0.0.1:35620 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35624 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35636 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35650 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43318 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43332 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43346 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:50:35[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 868.7 tokens/s, Avg generation throughput: 26.5 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 7 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 11.7%
+INFO:     127.0.0.1:43350 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43366 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43372 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49992 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:50:45[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 783.0 tokens/s, Avg generation throughput: 28.9 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 4 reqs, GPU KV cache usage: 5.5%, Prefix cache hit rate: 15.5%
+INFO:     127.0.0.1:49998 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50000 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50012 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50018 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41240 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41248 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41252 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:50:55[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 17.7 tokens/s, Avg generation throughput: 49.3 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 7 reqs, GPU KV cache usage: 5.4%, Prefix cache hit rate: 27.5%
+INFO:     127.0.0.1:41268 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41274 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41278 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41290 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46884 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46900 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46912 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:51:05[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 15.4 tokens/s, Avg generation throughput: 49.4 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 7 reqs, GPU KV cache usage: 5.4%, Prefix cache hit rate: 36.5%
+INFO:     127.0.0.1:46918 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46930 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46946 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46952 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46962 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46970 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46062 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46068 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:51:15[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 18.5 tokens/s, Avg generation throughput: 49.2 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 8 reqs, GPU KV cache usage: 5.4%, Prefix cache hit rate: 44.3%
+INFO:     127.0.0.1:46074 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46076 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46078 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46084 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39210 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39214 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:51:25[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 15.8 tokens/s, Avg generation throughput: 49.7 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 6 reqs, GPU KV cache usage: 5.4%, Prefix cache hit rate: 49.0%
+INFO:     127.0.0.1:39220 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39230 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39244 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59316 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59330 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59334 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:51:35[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 12.8 tokens/s, Avg generation throughput: 49.6 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 6 reqs, GPU KV cache usage: 5.4%, Prefix cache hit rate: 53.0%
+INFO:     127.0.0.1:59346 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59358 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59372 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59374 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42568 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42582 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:51:45[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 443.5 tokens/s, Avg generation throughput: 39.2 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 6 reqs, GPU KV cache usage: 3.7%, Prefix cache hit rate: 54.2%
+INFO:     127.0.0.1:42598 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42610 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42616 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39574 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39576 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39588 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:51:55[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 601.0 tokens/s, Avg generation throughput: 42.6 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 6 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 53.5%
+INFO:     127.0.0.1:39590 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39598 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39612 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39626 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35206 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35222 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:52:05[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 785.1 tokens/s, Avg generation throughput: 40.8 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 6 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 52.6%
+INFO:     127.0.0.1:35238 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35246 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35272 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35274 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35270 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35256 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50426 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35290 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50410 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50394 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50458 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50464 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50440 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50456 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50500 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50480 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50484 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50468 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:52:15[0m [90m[loggers.py:347][0m Engine 000: Avg prompt throughput: 350.4 tokens/s, Avg generation throughput: 147.7 tokens/s, Running: 8 reqs, Waiting: 0 reqs, Finished: 18 reqs, GPU KV cache usage: 28.5%, Prefix cache hit rate: 55.9%
+INFO:     127.0.0.1:50572 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50558 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50526 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50548 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50544 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50540 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50522 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50514 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50596 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50580 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50600 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50592 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50642 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50628 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50620 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50612 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:52:20[0m [90m[launcher.py:263][0m [shutdown] API server: shutdown triggered
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:52:20[0m [90m[launcher.py:276][0m [shutdown] API server: stopping engine client mode=abort timeout=0s
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:52:20[0m [90m[core_client.py:832][0m [shutdown] MPClient: start timeout=0s
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:52:20[0m [90m[core_client.py:834][0m [shutdown] MPClient: stopping engine manager
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:52:20[0m [90m[utils.py:741][0m [shutdown] Process manager: send sigterm to process EngineCore
+[0;36m(APIServer pid=6841)[0;0m [33mWARNING[0m [90m12-14 09:52:20[0m [90m[utils.py:761][0m [shutdown] Process manager: force killing remaining processes count=1
+[0;36m(APIServer pid=6841)[0;0m [33mWARNING[0m [90m12-14 09:52:20[0m [90m[utils.py:766][0m [shutdown] Process manager: force killing remaining process EngineCore pid 7225
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:52:20[0m [90m[core.py:1749][0m [shutdown] EngineCore: trigger received signal=SIGTERM
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:52:20[0m [90m[core.py:1962][0m [shutdown] EngineCore: start mode=abort timeout=0s
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:52:20[0m [90m[core.py:1993][0m [shutdown] EngineCore: request processing complete; starting resource teardown
+[0;36m(EngineCore pid=7225)[0;0m [32mINFO[0m [90m12-14 09:52:20[0m [90m[core.py:1797][0m [shutdown] EngineCore: exiting busy loop
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:52:20[0m [90m[core_client.py:836][0m [shutdown] MPClient: engine manager stopped
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:52:20[0m [90m[core_client.py:837][0m [shutdown] MPClient: cleaning up background resources
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:52:20[0m [90m[core_client.py:839][0m [shutdown] MPClient: complete
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:52:20[0m [90m[launcher.py:285][0m [shutdown] API server: engine client stopped
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:52:20[0m [90m[launcher.py:288][0m [shutdown] API server: signalling HTTP server shutdown
+[0;36m(APIServer pid=6841)[0;0m [32mINFO[0m [90m12-14 09:52:20[0m [90m[launcher.py:311][0m [shutdown] API server: shutting down FastAPI HTTP server
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+/usr/lib/python3.12/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

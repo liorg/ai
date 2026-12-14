@@ -1,0 +1,16 @@
+0.00.177.686 I srv  llama_server: initializing ...
+0.00.177.706 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.178.066 E gguf_init_from_reader: failed to read magic
+0.00.179.980 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.189.652 I srv    load_model: loading model '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-GGUF/snapshots/858acec7ec0541a46c39985c95d3b52d8f3ab183/gemma-3-12b-it-qat-Q4_0.gguf'
+0.00.189.894 E gguf_init_from_reader: failed to read magic
+0.00.190.100 E llama_model_load: error loading model: llama_model_loader: failed to load model from /workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-GGUF/snapshots/858acec7ec0541a46c39985c95d3b52d8f3ab183/gemma-3-12b-it-qat-Q4_0.gguf
+0.00.190.109 E llama_model_load_from_file_impl: failed to load model
+0.00.190.141 E common_fit_params: encountered an error while trying to fit params to free device memory: failed to load model
+0.00.190.223 E gguf_init_from_reader: failed to read magic
+0.00.190.291 E llama_model_load: error loading model: llama_model_loader: failed to load model from /workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-GGUF/snapshots/858acec7ec0541a46c39985c95d3b52d8f3ab183/gemma-3-12b-it-qat-Q4_0.gguf
+0.00.190.292 E llama_model_load_from_file_impl: failed to load model
+0.00.190.295 E cmn  common_init_: failed to load model '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-GGUF/snapshots/858acec7ec0541a46c39985c95d3b52d8f3ab183/gemma-3-12b-it-qat-Q4_0.gguf'
+0.00.190.298 E srv    load_model: failed to load model, '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-GGUF/snapshots/858acec7ec0541a46c39985c95d3b52d8f3ab183/gemma-3-12b-it-qat-Q4_0.gguf'
+0.00.190.307 I srv    operator(): operator(): cleaning up before exit...
+0.00.193.340 E srv  server_run_i: exiting due to model loading error

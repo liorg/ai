@@ -1,0 +1,26 @@
+[
+  {
+    "engine": "vllm-gemma-awq",
+    "concurrency": 1,
+    "requests": 16,
+    "total_s": 28.0,
+    "median_latency_s": 1.7,
+    "tokens_per_s_total": 41.4
+  },
+  {
+    "engine": "vllm-gemma-awq",
+    "concurrency": 4,
+    "requests": 16,
+    "total_s": 6.3,
+    "median_latency_s": 1.54,
+    "tokens_per_s_total": 180.1
+  },
+  {
+    "engine": "vllm-gemma-awq",
+    "concurrency": 8,
+    "requests": 16,
+    "total_s": 4.4,
+    "median_latency_s": 1.81,
+    "tokens_per_s_total": 256.7
+  }
+]

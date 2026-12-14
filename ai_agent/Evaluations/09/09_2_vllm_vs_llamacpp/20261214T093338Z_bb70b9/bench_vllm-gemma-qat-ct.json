@@ -1,0 +1,26 @@
+[
+  {
+    "engine": "vllm-gemma-qat-ct",
+    "concurrency": 1,
+    "requests": 16,
+    "total_s": 24.8,
+    "median_latency_s": 1.5,
+    "tokens_per_s_total": 41.0
+  },
+  {
+    "engine": "vllm-gemma-qat-ct",
+    "concurrency": 4,
+    "requests": 16,
+    "total_s": 5.8,
+    "median_latency_s": 1.26,
+    "tokens_per_s_total": 174.9
+  },
+  {
+    "engine": "vllm-gemma-qat-ct",
+    "concurrency": 8,
+    "requests": 16,
+    "total_s": 3.8,
+    "median_latency_s": 1.53,
+    "tokens_per_s_total": 270.2
+  }
+]

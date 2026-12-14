@@ -1,0 +1,26 @@
+[
+  {
+    "engine": "vllm-qwen3-4b-awq",
+    "concurrency": 1,
+    "requests": 16,
+    "total_s": 10.6,
+    "median_latency_s": 0.62,
+    "tokens_per_s_total": 119.1
+  },
+  {
+    "engine": "vllm-qwen3-4b-awq",
+    "concurrency": 4,
+    "requests": 16,
+    "total_s": 2.8,
+    "median_latency_s": 0.62,
+    "tokens_per_s_total": 451.9
+  },
+  {
+    "engine": "vllm-qwen3-4b-awq",
+    "concurrency": 8,
+    "requests": 16,
+    "total_s": 1.9,
+    "median_latency_s": 0.74,
+    "tokens_per_s_total": 683.6
+  }
+]

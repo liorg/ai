@@ -1,0 +1,7 @@
+{
+  "status": "running",
+  "gpu": "NVIDIA A40",
+  "engines": {},
+  "vllm": "0.35.0",
+  "engine_commit": "77e37107f83fe5f03ec103d2b0dbb3e29a101185"
+}

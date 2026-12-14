@@ -1,0 +1,218 @@
+FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+[0;36m(APIServer pid=7507)[0;0m [32mINFO[0m [90m12-14 09:52:36[0m [90m[startup.py:38][0m 
+[0;36m(APIServer pid=7507)[0;0m [32mINFO[0m [90m12-14 09:52:36[0m [90m[startup.py:38][0m        [1m█     █     █▄   ▄█[0m
+[0;36m(APIServer pid=7507)[0;0m [32mINFO[0m [90m12-14 09:52:36[0m [90m[startup.py:38][0m  [93m▄▄[0m [94m▄█[0m [1m█     █     █ ▀▄▀ █[0m  version [1m0.35.0[0m
+[0;36m(APIServer pid=7507)[0;0m [32mINFO[0m [90m12-14 09:52:36[0m [90m[startup.py:38][0m   [93m█[0m[94m▄█▀[0m [1m█     █     █     █[0m  model   [1munsloth/gemma-3-12b-it-qat-int4[0m
+[0;36m(APIServer pid=7507)[0;0m [32mINFO[0m [90m12-14 09:52:36[0m [90m[startup.py:38][0m    [94m▀▀[0m  [1m▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀[0m
+[0;36m(APIServer pid=7507)[0;0m [32mINFO[0m [90m12-14 09:52:36[0m [90m[startup.py:38][0m 
+[0;36m(APIServer pid=7507)[0;0m [32mINFO[0m [90m12-14 09:52:36[0m [90m[startup.py:96][0m non-default args: {'model_tag': 'unsloth/gemma-3-12b-it-qat-int4', 'host': '127.0.0.1', 'port': 8094, 'model': 'unsloth/gemma-3-12b-it-qat-int4', 'max_model_len': 8192, 'served_model_name': ['vllm-gemma-qat-int4'], 'generation_config': 'vllm', 'gpu_memory_utilization': 0.5, 'limit_mm_per_prompt': {'image': 0}, 'max_num_seqs': 8}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/3a7def67463fc91e0f6bf89dd44079c09f7b4871.810a6d30.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/3a7def67463fc91e0f6bf89dd44079c09f7b4871.810a6d30.incomplete'.
+Continuing without setting permissions.
+[0;36m(APIServer pid=7507)[0;0m [32mINFO[0m [90m12-14 09:52:41[0m [90m[model.py:788][0m Resolved architecture: Gemma3ForConditionalGeneration
+[0;36m(APIServer pid=7507)[0;0m [32mINFO[0m [90m12-14 09:52:41[0m [90m[model.py:2434][0m Using max model len 8192
+Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/453c7966d4b5d0b4a317c585989f64c58c2a6bf0.1765106c.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/453c7966d4b5d0b4a317c585989f64c58c2a6bf0.1765106c.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/b1e00fc184f61b698181821169c6374cd5813e5c.cdc07936.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/b1e00fc184f61b698181821169c6374cd5813e5c.cdc07936.incomplete'.
+Continuing without setting permissions.
+/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/model_executor/models/gemma3_mm.py:11: FutureWarning: `Gemma3ProcessorKwargs` is deprecated and will be removed in version 5.29.0. Use `ProcessingKwargs` instead.
+  from transformers.models.gemma3.processing_gemma3 import Gemma3ProcessorKwargs
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/c5eb054c21efb5496f4623aeb619a750c9ed9357.91f92394.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/c5eb054c21efb5496f4623aeb619a750c9ed9357.91f92394.incomplete'.
+Continuing without setting permissions.
+Fetching 14 files:   7%|▋         | 1/14 [00:01<00:21,  1.67s/it]Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/09456bdfec771db5ad92358fa532028eeed59b34.30a65686.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/09456bdfec771db5ad92358fa532028eeed59b34.30a65686.incomplete'.
+Continuing without setting permissions.
+Fetching 14 files:  14%|█▍        | 2/14 [00:02<00:10,  1.10it/s]Fetching 14 files:  21%|██▏       | 3/14 [00:02<00:06,  1.58it/s]Fetching 14 files:  29%|██▊       | 4/14 [00:02<00:05,  1.85it/s]Fetching 14 files:  36%|███▌      | 5/14 [00:03<00:04,  2.03it/s]Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/f51b2b9646a66bff6a398584d461bb28b38701f9.0c549b35.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/f51b2b9646a66bff6a398584d461bb28b38701f9.0c549b35.incomplete'.
+Continuing without setting permissions.
+Fetching 14 files:  43%|████▎     | 6/14 [00:07<00:13,  1.71s/it]Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/1117055ab8e8c90e1b200be00cddb78943616d9e.04733809.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/1117055ab8e8c90e1b200be00cddb78943616d9e.04733809.incomplete'.
+Continuing without setting permissions.
+Fetching 14 files:  50%|█████     | 7/14 [00:07<00:09,  1.32s/it]Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/3d589876faad712a9bfb6d3a98073e0f4ab5f75c.ce0ed3d4.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/3d589876faad712a9bfb6d3a98073e0f4ab5f75c.ce0ed3d4.incomplete'.
+Continuing without setting permissions.
+Fetching 14 files:  57%|█████▋    | 8/14 [00:08<00:06,  1.05s/it]Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/7d4046bf0505a327dd5a0abbb427ecd4fc82f99c2ceaa170bc61ecde12809b0c.44c02627.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/7d4046bf0505a327dd5a0abbb427ecd4fc82f99c2ceaa170bc61ecde12809b0c.44c02627.incomplete'.
+Continuing without setting permissions.
+Fetching 14 files:  64%|██████▍   | 9/14 [00:08<00:04,  1.06it/s]Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/1a6193244714d3d78be48666cb02cdbfac62ad86.34cdd21b.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/1a6193244714d3d78be48666cb02cdbfac62ad86.34cdd21b.incomplete'.
+Continuing without setting permissions.
+Fetching 14 files:  71%|███████▏  | 10/14 [00:09<00:03,  1.29it/s]Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/719b0cd0d7a373a400b0c119ee0e051f41ea88d9.1b7cc45c.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/719b0cd0d7a373a400b0c119ee0e051f41ea88d9.1b7cc45c.incomplete'.
+Continuing without setting permissions.
+Fetching 14 files:  79%|███████▊  | 11/14 [00:09<00:01,  1.53it/s]Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/e17bde03d42feda32d1abfca6d3b598b9a020df7.f44d470d.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/e17bde03d42feda32d1abfca6d3b598b9a020df7.f44d470d.incomplete'.
+Continuing without setting permissions.
+Fetching 14 files:  86%|████████▌ | 12/14 [00:10<00:01,  1.73it/s]Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/72c9f6bc082907666631052305438b5e7db2a8e2.e3e3d6cd.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/72c9f6bc082907666631052305438b5e7db2a8e2.e3e3d6cd.incomplete'.
+Continuing without setting permissions.
+Fetching 14 files:  93%|█████████▎| 13/14 [00:10<00:00,  1.77it/s]Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c.abf31ce9.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c.abf31ce9.incomplete'.
+Continuing without setting permissions.
+Fetching 14 files: 100%|██████████| 14/14 [00:10<00:00,  2.12it/s]Fetching 14 files: 100%|██████████| 14/14 [00:10<00:00,  1.28it/s]
+[0;36m(APIServer pid=7507)[0;0m [32mINFO[0m [90m12-14 09:52:56[0m [90m[model.py:1040][0m All limits of multimodal modalities supported by the model are set to 0, running in text-only mode.
+[0;36m(APIServer pid=7507)[0;0m [32mINFO[0m [90m12-14 09:52:56[0m [90m[model.py:1097][0m Disabled mm_prefix attention mode because multimodal inputs are configuration-disabled. Attention backends without mm_prefix support may now be selected.
+Parse safetensors files:   0%|          | 0/5 [00:00<?, ?it/s]Parse safetensors files:  20%|██        | 1/5 [00:00<00:03,  1.01it/s]Parse safetensors files:  40%|████      | 2/5 [00:01<00:01,  1.67it/s]Parse safetensors files:  60%|██████    | 3/5 [00:01<00:01,  1.89it/s]Parse safetensors files:  80%|████████  | 4/5 [00:02<00:00,  2.04it/s]Parse safetensors files: 100%|██████████| 5/5 [00:02<00:00,  2.39it/s]Parse safetensors files: 100%|██████████| 5/5 [00:02<00:00,  2.01it/s]
+[0;36m(APIServer pid=7507)[0;0m [32mINFO[0m [90m12-14 09:53:01[0m [90m[kernel.py:601][0m Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'], rotary_embedding=['native'], rotary_embedding_query_only=['native'])
+[0;36m(APIServer pid=7507)[0;0m [32mINFO[0m [90m12-14 09:53:16[0m [90m[numa_utils.py:575][0m Automatic NUMA binding unavailable on this host; starting unbound. Enable debug logging for the skip reason.
+FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:53:22[0m [90m[core.py:156][0m Initializing a V1 LLM engine (v0.35.0) with config: model='unsloth/gemma-3-12b-it-qat-int4', speculative_config=None, tokenizer='unsloth/gemma-3-12b-it-qat-int4', skip_tokenizer_init=False, tokenizer_mode=auto, revision=main, tokenizer_revision=main, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=False, aux_output_config=AuxOutputConfig(enable_return_routed_experts=False, max_bytes=None), kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, per_request_spec_decode_metrics='none', kv_cache_metrics=False, kv_cache_metrics_sample=0.01, custom_histogram_buckets=None, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=0, served_model_name=vllm-gemma-qat-int4, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'ir_enable_torch_wrap': True, 'splitting_ops': ['vllm::unified_attention_with_output', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::short_conv', 'vllm::zaya_cca', 'vllm::qwen4_exp_ple_short_conv', 'vllm::qwen4_exp_qsa_with_output', 'vllm::qwen4_exp_qsa_prepare_with_output', 'vllm::linear_attention', 'vllm::qwen_gdn_attention_core', 'vllm::qwen_gdn_attention_core_fused_norm_packed', 'vllm::qwen_gdn_attention_core_fused_norm_rocm', 'vllm::gdn_attention_core_xpu', 'vllm::olmo_hybrid_gdn_full_forward', 'vllm::nemotron_shortcut_gdp', 'vllm::nemotron_shortcut_sdsa_indexer', 'vllm::sparse_attn_indexer', 'vllm::rocm_aiter_sparse_attn_indexer', 'vllm::deepseek_v4_attention', 'vllm::hpc_rope_norm_forward', 'vllm::step5_csa_attention', 'vllm::unified_kv_cache_update', 'vllm::unified_mla_kv_cache_update'], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_token_budget': 5120, 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'cudagraph_decoder_replay': True, 'decoder_replay_cudagraph_capture_sizes': [], 'decoder_replay_trim_threshold': 768, 'compile_sizes': [], 'compile_ranges_endpoints': [2048], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'use_breakable_cudagraph': False, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16], 'prefill_cudagraph_capture_token_sizes': [1, 2, 4, 8, 16], 'max_prefill_cudagraph_capture_tokens': 16, 'decode_cudagraph_capture_request_sizes': [1, 2, 4, 8], 'max_decode_cudagraph_capture_requests': 8, 'max_decode_cudagraph_capture_tokens': None, 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 16, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'], rotary_embedding=['native'], rotary_embedding_query_only=['native']), enable_flashinfer_autotune=True, enable_flashinfer_mm_encoder_autotune=False, enable_rocm_segmented_attn_autotune=False, enable_rocm_aiter_gemm_warmup=False, enable_cutedsl_warmup=True, enable_jit_warmup=True, monokernel=False, moe_backend='auto', step5_attention_backend='native', sparse_indexer_topk_backend='auto', flashinfer_sparse_mla_kernel='auto', linear_backend='auto', linear_backend_per_quant=None, rdna_hybrid_w4a16_prefill_dequant='disable', b12x_moe_uncompressed_scales=False)
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:53:24[0m [90m[parallel_state.py:1981][0m world_size=1 rank=0 local_rank=0 distributed_init_method=file:///tmp/vllm_dist_87afb1c6f2b9482fac1f290399caa823 backend=nccl
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:53:24[0m [90m[parallel_state.py:2461][0m rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, ETP rank 0, EP rank N/A, EPLB rank N/A
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:53:24[0m [90m[cuda.py:240][0m NVIDIA Confidential Computing not detected via NVML
+/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/model_executor/models/gemma3_mm.py:11: FutureWarning: `Gemma3ProcessorKwargs` is deprecated and will be removed in version 5.29.0. Use `ProcessingKwargs` instead.
+  from transformers.models.gemma3.processing_gemma3 import Gemma3ProcessorKwargs
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:53:24[0m [90m[model_runner.py:421][0m Loading model from scratch...
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:53:24[0m [90m[interfaces.py:308][0m Contains out of vocabulary multimodal tokens? False
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:53:24[0m [90m[model.py:1097][0m Disabled mm_prefix attention mode because multimodal inputs are configuration-disabled. Attention backends without mm_prefix support may now be selected.
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:53:25[0m [90m[flash_attn.py:1201][0m Using FlashAttention version 2
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:53:25[0m [90m[base_loader.py:149][0m Initializing model took 1.263045 seconds
+Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/6b2557daf7989da295b3e00cdb0bd5c392abadb6d0491d3ef33b04d202746c55.7ff549b4.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/6b2557daf7989da295b3e00cdb0bd5c392abadb6d0491d3ef33b04d202746c55.7ff549b4.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/8862f97af92293585ec619bb6fc2682428e64a1b95d0938db0a4c1d8903bb481.1b2d27a8.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/8862f97af92293585ec619bb6fc2682428e64a1b95d0938db0a4c1d8903bb481.1b2d27a8.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/5d17315b2469c4a1a790508d0c23a04987423d24d81db43994ed10b3aee73681.622635ba.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/5d17315b2469c4a1a790508d0c23a04987423d24d81db43994ed10b3aee73681.622635ba.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/38d6ca555f08ac02e08afe37ce23d7246a45c0414aa8a894431bb35afd4a6116.60cb3833.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/38d6ca555f08ac02e08afe37ce23d7246a45c0414aa8a894431bb35afd4a6116.60cb3833.incomplete'.
+Continuing without setting permissions.
+Could not set the permissions on the file '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/44c1b7be0c407dfb0929f8e5a1cf4f704ea9d841e80b0f922a11ddbb01843104.cdea067f.incomplete'. Error: [Errno 1] Operation not permitted: '/workspace/.cache/huggingface/hub/models--unsloth--gemma-3-12b-it-qat-int4/blobs/44c1b7be0c407dfb0929f8e5a1cf4f704ea9d841e80b0f922a11ddbb01843104.cdea067f.incomplete'.
+Continuing without setting permissions.
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:55:44[0m [90m[weight_utils.py:505][0m Time spent downloading weights for unsloth/gemma-3-12b-it-qat-int4: 137.038803 seconds
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:55:44[0m [90m[weight_utils.py:1090][0m Filesystem type for checkpoints: FUSE.GEESEFS. Checkpoint size: 22.70 GiB. Available RAM: 22.27 GiB.
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:55:44[0m [90m[weight_utils.py:1120][0m Auto-prefetch is disabled because the filesystem (FUSE.GEESEFS) is not a recognized network FS (NFS/Lustre) and the checkpoint size (22.70 GiB) exceeds 90% of available RAM (22.27 GiB).
+Loading safetensors checkpoint shards:   0% Completed | 0/5 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  20% Completed | 1/5 [00:57<03:49, 57.43s/it]
+Loading safetensors checkpoint shards:  40% Completed | 2/5 [01:17<01:46, 35.46s/it]
+Loading safetensors checkpoint shards:  60% Completed | 3/5 [01:38<00:57, 28.68s/it]
+Loading safetensors checkpoint shards:  80% Completed | 4/5 [01:59<00:25, 25.72s/it]
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [02:20<00:00, 23.93s/it]
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [02:20<00:00, 28.01s/it]
+
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:58:05[0m [90m[default_loader.py:572][0m Loading weights took 140.23 seconds
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:58:05[0m [90m[utils.py:415][0m Backends selected for Gemma3ForConditionalGeneration (unsloth/gemma-3-12b-it-qat-int4):
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:58:05[0m [90m[utils.py:415][0m   layer     | count | backend                  | modules
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:58:05[0m [90m[utils.py:415][0m   attention |    48 | FLASH_ATTN               | language_model.model.layers.[0-47].self_attn.attn
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:58:05[0m [90m[utils.py:415][0m   linear    |   194 | unquantized [w=bfloat16] | language_model.model.embed_tokens, language_model.model.layers.[0-47].self_attn.{qkv_proj,o_proj}, language_model.model.layers.[0-47].mlp.{gate_up_proj,down_proj}, language_model.lm_head
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:58:05[0m [90m[model_runner.py:461][0m Model loading took 22.62 GiB memory and 280.763307 seconds
+[0;36m(EngineCore pid=7722)[0;0m [33mWARNING[0m [90m12-14 09:58:05[0m [90m[topk_topp_sampler.py:126][0m FlashInfer top-p/top-k sampling unavailable: FlashInfer kernels are disabled; falling back. Set VLLM_USE_FLASHINFER_SAMPLER=0 to silence.
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:58:05[0m [90m[torch_utils.py:302][0m Reducing Torch threads from 7 to 1 for serving. Set OMP_NUM_THREADS in the external environment to override.
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:58:05[0m [90m[utils.py:428][0m Using LBNHC KV cache layout.
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:58:06[0m [90m[monitor.py:40][0m [backbone] Starting torch.compile
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:58:14[0m [90m[backends.py:1065][0m [backbone] Using cache directory: /root/.cache/vllm/torch_compile_cache/f9d606198a/rank_0_0/backbone for vLLM's torch.compile
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:58:14[0m [90m[backends.py:1122][0m [backbone] Dynamo bytecode transform time: 8.35 s
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:58:23[0m [90m[backends.py:378][0m [backbone] Compiling a graph for compile range (1, 2048) takes 8.36 s
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:58:27[0m [90m[backends.py:907][0m collected artifacts: 49 entries, 4 artifacts, 12575141 bytes total
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:58:27[0m [90m[decorators.py:741][0m [backbone] saved AOT compiled function to /root/.cache/vllm/torch_compile_cache/torch_aot_compile/3d8aa5943492290960b3eff3ac04762bb63c73b0118987e7bfa76a8e186b0c81/rank_0_0/model
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:58:27[0m [90m[monitor.py:62][0m [backbone] torch.compile took 21.37 s in total
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:58:27[0m [90m[monitor.py:91][0m [backbone] Initial profiling/warmup run took 0.01 s
+[0;36m(EngineCore pid=7722)[0;0m [32mINFO[0m [90m12-14 09:58:34[0m [90m[gpu_worker.py:866][0m Available KV cache memory: -2.34 GiB
+[0;36m(EngineCore pid=7722)[0;0m [31mERROR[0m [90m12-14 09:58:35[0m [90m[core.py:1808][0m EngineCore failed to start.
+[0;36m(EngineCore pid=7722)[0;0m [31mERROR[0m [90m12-14 09:58:35[0m [90m[core.py:1808][0m Traceback (most recent call last):
+[0;36m(EngineCore pid=7722)[0;0m [31mERROR[0m [90m12-14 09:58:35[0m [90m[core.py:1808][0m   File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 1779, in run_engine_core
+[0;36m(EngineCore pid=7722)[0;0m [31mERROR[0m [90m12-14 09:58:35[0m [90m[core.py:1808][0m     engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+[0;36m(EngineCore pid=7722)[0;0m [31mERROR[0m [90m12-14 09:58:35[0m [90m[core.py:1808][0m                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore pid=7722)[0;0m [31mERROR[0m [90m12-14 09:58:35[0m [90m[core.py:1808][0m   File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+[0;36m(EngineCore pid=7722)[0;0m [31mERROR[0m [90m12-14 09:58:35[0m [90m[core.py:1808][0m     return func(*args, **kwargs)
+[0;36m(EngineCore pid=7722)[0;0m [31mERROR[0m [90m12-14 09:58:35[0m [90m[core.py:1808][0m            ^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore pid=7722)[0;0m [31mERROR[0m [90m12-14 09:58:35[0m [90m[core.py:1808][0m   File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 1443, in __init__
+[0;36m(EngineCore pid=7722)[0;0m [31mERROR[0m [90m12-14 09:58:35[0m [90m[core.py:1808][0m     super().__init__(
+[0;36m(EngineCore pid=7722)[0;0m [31mERROR[0m [90m12-14 09:58:35[0m [90m[core.py:1808][0m   File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 181, in __init__
+[0;36m(EngineCore pid=7722)[0;0m [31mERROR[0m [90m12-14 09:58:35[0m [90m[core.py:1808][0m     kv_cache_config = self._initialize_kv_caches(vllm_config)
+[0;36m(EngineCore pid=7722)[0;0m [31mERROR[0m [90m12-14 09:58:35[0m [90m[core.py:1808][0m                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore pid=7722)[0;0m [31mERROR[0m [90m12-14 09:58:35[0m [90m[core.py:1808][0m   File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+[0;36m(EngineCore pid=7722)[0;0m [31mERROR[0m [90m12-14 09:58:35[0m [90m[core.py:1808][0m     return func(*args, **kwargs)
+[0;36m(EngineCore pid=7722)[0;0m [31mERROR[0m [90m12-14 09:58:35[0m [90m[core.py:1808][0m            ^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore pid=7722)[0;0m [31mERROR[0m [90m12-14 09:58:35[0m [90m[core.py:1808][0m   File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 353, in _initialize_kv_caches
+[0;36m(EngineCore pid=7722)[0;0m [31mERROR[0m [90m12-14 09:58:35[0m [90m[core.py:1808][0m     kv_cache_configs = get_kv_cache_configs(
+[0;36m(EngineCore pid=7722)[0;0m [31mERROR[0m [90m12-14 09:58:35[0m [90m[core.py:1808][0m                        ^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore pid=7722)[0;0m [31mERROR[0m [90m12-14 09:58:35[0m [90m[core.py:1808][0m   File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/v1/core/kv_cache_planning.py", line 1431, in get_kv_cache_configs
+[0;36m(EngineCore pid=7722)[0;0m [31mERROR[0m [90m12-14 09:58:35[0m [90m[core.py:1808][0m     _check_enough_kv_cache_memory(builder, vllm_config, groups, avail_mem)
+[0;36m(EngineCore pid=7722)[0;0m [31mERROR[0m [90m12-14 09:58:35[0m [90m[core.py:1808][0m   File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/v1/core/kv_cache_planning.py", line 108, in _check_enough_kv_cache_memory
+[0;36m(EngineCore pid=7722)[0;0m [31mERROR[0m [90m12-14 09:58:35[0m [90m[core.py:1808][0m     raise ValueError(
+[0;36m(EngineCore pid=7722)[0;0m [31mERROR[0m [90m12-14 09:58:35[0m [90m[core.py:1808][0m ValueError: No available memory for the cache blocks. The KV cache gets what is left after the model and its activations within `gpu_memory_utilization`=0.5; increase it (with the extensible KV cache it defaults to 1.0) or decrease `max_model_len` or `max_num_seqs`. See https://docs.vllm.ai/en/latest/configuration/conserving_memory/ for more details.
+Process EngineCore:
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 1812, in run_engine_core
+    raise e
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 1779, in run_engine_core
+    engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 1443, in __init__
+    super().__init__(
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 181, in __init__
+    kv_cache_config = self._initialize_kv_caches(vllm_config)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 353, in _initialize_kv_caches
+    kv_cache_configs = get_kv_cache_configs(
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/v1/core/kv_cache_planning.py", line 1431, in get_kv_cache_configs
+    _check_enough_kv_cache_memory(builder, vllm_config, groups, avail_mem)
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/v1/core/kv_cache_planning.py", line 108, in _check_enough_kv_cache_memory
+    raise ValueError(
+ValueError: No available memory for the cache blocks. The KV cache gets what is left after the model and its activations within `gpu_memory_utilization`=0.5; increase it (with the extensible KV cache it defaults to 1.0) or decrease `max_model_len` or `max_num_seqs`. See https://docs.vllm.ai/en/latest/configuration/conserving_memory/ for more details.
+[0;36m(APIServer pid=7507)[0;0m [32mINFO[0m [90m12-14 09:58:37[0m [90m[utils.py:741][0m [shutdown] Process manager: send sigterm to process EngineCore
+Traceback (most recent call last):
+  File "/root/retrieval_lab_local/vllm_env/bin/vllm", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/entrypoints/cli/main.py", line 117, in main
+    args.dispatch_function(args)
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/entrypoints/cli/serve.py", line 157, in cmd
+    uvloop.run(run_server(args))
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/uvloop/__init__.py", line 93, in run
+    return __asyncio.run(
+           ^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "uvloop/loop.pyx", line 1514, in uvloop.loop.Loop.run_until_complete
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/uvloop/__init__.py", line 48, in wrapper
+    return await main
+           ^^^^^^^^^^
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/entrypoints/launchers/api_server/entry.py", line 176, in run_server
+    await run_server_worker(listen_address, sock, args, **uvicorn_kwargs)
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/entrypoints/launchers/api_server/entry.py", line 190, in run_server_worker
+    async with build_async_engine_client(
+  File "/usr/lib/python3.12/contextlib.py", line 210, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/entrypoints/launchers/api_server/entry.py", line 60, in build_async_engine_client
+    async with build_async_engine_client_from_engine_args(
+  File "/usr/lib/python3.12/contextlib.py", line 210, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/entrypoints/launchers/api_server/entry.py", line 94, in build_async_engine_client_from_engine_args
+    async_llm = AsyncLLM.from_vllm_config(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py", line 278, in from_vllm_config
+    return cls(
+           ^^^^
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py", line 206, in __init__
+    self.engine_core = EngineCoreClient.make_async_mp_client(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 184, in make_async_mp_client
+    return AsyncMPClient(
+           ^^^^^^^^^^^^^^
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 1205, in __init__
+    super().__init__(
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 738, in __init__
+    with launch_core_engines(
+  File "/usr/lib/python3.12/contextlib.py", line 144, in __exit__
+    next(self.gen)
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1410, in launch_core_engines
+    wait_for_engine_startup(
+  File "/root/retrieval_lab_local/vllm_env/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1494, in wait_for_engine_startup
+    raise RuntimeError(
+RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+usage: vllm serve [model_tag] [options]
+vllm serve: error: argument --limit-mm-per-prompt: Value image=0 cannot be converted to <function loads at 0x7cec2b2ad800>.

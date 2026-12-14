@@ -1,0 +1,2181 @@
+﻿engine,mode,id,request,json_ok,passed,regex,error,raw,ms
+llamacpp-qat-q4,schema,he01,"התשובה היחידה שמותר לקבל היא ""בוצע""",True,True,^בוצע$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""exact"",
+      ""value"": ""בוצע"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}",2952
+llamacpp-qat-q4,schema,he02,"התגובה חייבת להיות בדיוק ""כן"" או ""לא""",True,True,^(?:כן|לא)$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""one_of"",
+      ""value"": [""כן"", ""לא""],
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}",1265
+llamacpp-qat-q4,schema,he03,"התגובה מתחילה ב""קוד"", אחר כך רווח ואז בדיוק 5 ספרות",True,True,^קוד [0-9]{5}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""קוד"",
+      ""count"": null
+    },
+    {
+      ""type"": ""space"",
+      ""value"": null,
+      ""count"": null
+    },
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 5
+    }
+  ],
+  ""whole_input"": true
+}",2141
+llamacpp-qat-q4,schema,he04,"הטקסט מתחיל ב""שלום"" ובהמשך מופיע ""עולם""",True,True,^שלום[\s\S]*עולם,,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""שלום"",
+      ""count"": null
+    },
+    {
+      ""type"": ""contains_after"",
+      ""value"": ""עולם"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",1796
+llamacpp-qat-q4,schema,he05,רק 6 ספרות,True,True,^[0-9]{6}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 6
+    }
+  ],
+  ""whole_input"": true
+}",1219
+llamacpp-qat-q4,schema,he06,"ההודעה חייבת להכיל ""אישור"" ואסור שתכיל ""ביטול""",True,True,^(?![\s\S]*ביטול)(?=[\s\S]*אישור),,"{
+  ""conditions"": [
+    {
+      ""type"": ""contains"",
+      ""value"": ""אישור"",
+      ""count"": null
+    },
+    {
+      ""type"": ""not_contains"",
+      ""value"": ""ביטול"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",1767
+llamacpp-qat-q4,schema,he07,"ההודעה מסתיימת ב""תודה""",True,True,תודה[\s.!?…]*$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""ends_with"",
+      ""value"": ""תודה"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",1228
+llamacpp-qat-q4,schema,he08,"התגובה היא 3 ספרות, אחריהן מקף ואז ""IL""",True,True,^[0-9]{3}-IL$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 3
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""-"",
+      ""count"": null
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""IL"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}",2102
+llamacpp-qat-q4,schema,he09,"""היי"" ואחרי 2 מילים ""ביי""",True,True,היי\s+\S+(?:\s+\S+){1}\s+ביי,,"{
+  ""conditions"": [
+    {
+      ""type"": ""contains"",
+      ""value"": ""היי"",
+      ""count"": null
+    },
+    {
+      ""type"": ""words"",
+      ""value"": null,
+      ""count"": 2
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""ביי"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",2174
+llamacpp-qat-q4,schema,he10,"מתחיל ב""PARAMA"" ואחריו 4 ספרות",True,True,^PARAMA\s*[0-9]{4}(?![0-9]),,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""PARAMA"",
+      ""count"": null
+    },
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 4
+    }
+  ],
+  ""whole_input"": true
+}",1687
+llamacpp-qat-q4,schema,he11,התגובה חייבת להכיל בדיוק 3 אותיות בלבד,True,True,^[A-Za-zא-תء-يА-яЁё]{3}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""letters"",
+      ""value"": null,
+      ""count"": 3
+    }
+  ],
+  ""whole_input"": true
+}",1191
+llamacpp-qat-q4,schema,he12,"קבל רק ""אישור"", ""ביטול"" או ""המתנה""",True,True,^(?:אישור|ביטול|המתנה)$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""one_of"",
+      ""value"": [""אישור"", ""ביטול"", ""המתנה""],
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}",1402
+llamacpp-qat-q4,schema,en01,"The reply must start with ""ORDER"", then a hyphen, then exactly 6 digits",True,True,^ORDER-[0-9]{6}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""ORDER"",
+      ""count"": null
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""-"",
+      ""count"": null
+    },
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 6
+    }
+  ],
+  ""whole_input"": true
+}",2088
+llamacpp-qat-q4,schema,en02,"Accept only ""yes"", ""no"" or ""maybe""",True,False,הטקסט\s+[\s\S]*חייב\s+להתחיל\s+ב\s+שלום,דוגמאות שנכשלו: yes | maybe,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""הטקסט"",
+      ""count"": null
+    },
+    {
+      ""type"": ""space"",
+      ""value"": null,
+      ""count"": null
+    },
+    {
+      ""type"": ""contains"",
+      ""value"": ""חייב"",
+      ""count"": null
+    },
+    {
+      ""type"": ""space"",
+      ""value"": null,
+      ""count"": null
+    },
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""להתחיל"",
+      ""count"": null
+    },
+    {
+      ""type"": ""space"",
+      ""value"": null,
+      ""count"": null
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""ב"",
+      ""count"": null
+    },
+    {
+      ""typ",5003
+llamacpp-qat-q4,schema,en03,"The message contains ""invoice"" and must not contain ""draft""",True,True,^(?![\s\S]*draft)(?=[\s\S]*invoice),,"{
+  ""conditions"": [
+    {
+      ""type"": ""contains"",
+      ""value"": ""invoice"",
+      ""count"": null
+    },
+    {
+      ""type"": ""not_contains"",
+      ""value"": ""draft"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",1696
+llamacpp-qat-q4,schema,ru01,Только 4 цифры,True,True,^[0-9]{4}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 4
+    }
+  ],
+  ""whole_input"": true
+}",1168
+llamacpp-qat-q4,schema,ru02,"Сообщение начинается с ""Привет""",True,True,^Привет,,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""Привет"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",1221
+llamacpp-qat-q4,schema,ar01,"يجب أن يبدأ النص بـ ""مرحبا""",True,True,^مرحبا,,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""مرحبا"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",1241
+llamacpp-qat-q4,schema,ar02,فقط 5 أرقام,True,True,^[0-9]{5}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 5
+    }
+  ],
+  ""whole_input"": true
+}",1199
+llamacpp-qat-q4,schema,ar03,"يجب ألا يحتوي النص على ""خطأ""",True,True,^(?![\s\S]*خطأ),,"{
+  ""conditions"": [
+    {
+      ""type"": ""not_contains"",
+      ""value"": ""خطأ"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",1266
+llamacpp-qat-q4,free,he01,"התשובה היחידה שמותר לקבל היא ""בוצע""",True,True,^בוצע$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""exact"",
+      ""value"": ""בוצע"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}
+```",1263
+llamacpp-qat-q4,free,he02,"התגובה חייבת להיות בדיוק ""כן"" או ""לא""",True,True,^(?:כן|לא)$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""one_of"",
+      ""value"": [""כן"", ""לא""],
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}
+```",1267
+llamacpp-qat-q4,free,he03,"התגובה מתחילה ב""קוד"", אחר כך רווח ואז בדיוק 5 ספרות",True,True,^קוד [0-9]{5}$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""קוד"",
+      ""count"": null
+    },
+    {
+      ""type"": ""space"",
+      ""value"": null,
+      ""count"": null
+    },
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 5
+    }
+  ],
+  ""whole_input"": true
+}
+```",2142
+llamacpp-qat-q4,free,he04,"הטקסט מתחיל ב""שלום"" ובהמשך מופיע ""עולם""",True,True,^שלום[\s\S]*עולם,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""שלום"",
+      ""count"": null
+    },
+    {
+      ""type"": ""contains_after"",
+      ""value"": ""עולם"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}
+```",1750
+llamacpp-qat-q4,free,he05,רק 6 ספרות,True,True,^[0-9]{6}$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 6
+    }
+  ],
+  ""whole_input"": true
+}
+```",1197
+llamacpp-qat-q4,free,he06,"ההודעה חייבת להכיל ""אישור"" ואסור שתכיל ""ביטול""",True,True,^(?![\s\S]*ביטול)(?=[\s\S]*אישור),,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""contains"",
+      ""value"": ""אישור"",
+      ""count"": null
+    },
+    {
+      ""type"": ""not_contains"",
+      ""value"": ""ביטול"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}
+```",1727
+llamacpp-qat-q4,free,he07,"ההודעה מסתיימת ב""תודה""",True,True,תודה[\s.!?…]*$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""ends_with"",
+      ""value"": ""תודה"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}
+```",1224
+llamacpp-qat-q4,free,he08,"התגובה היא 3 ספרות, אחריהן מקף ואז ""IL""",True,True,^[0-9]{3}-IL$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 3
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""-"",
+      ""count"": null
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""IL"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}
+```",2055
+llamacpp-qat-q4,free,he09,"""היי"" ואחרי 2 מילים ""ביי""",True,True,היי\s+\S+(?:\s+\S+){1}\s+ביי,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""contains"",
+      ""value"": ""היי"",
+      ""count"": null
+    },
+    {
+      ""type"": ""words"",
+      ""value"": null,
+      ""count"": 2
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""ביי"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}
+```",2139
+llamacpp-qat-q4,free,he10,"מתחיל ב""PARAMA"" ואחריו 4 ספרות",True,True,^PARAMA\s*[0-9]{4}(?![0-9]),,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""PARAMA"",
+      ""count"": null
+    },
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 4
+    }
+  ],
+  ""whole_input"": true
+}
+```",1698
+llamacpp-qat-q4,free,he11,התגובה חייבת להכיל בדיוק 3 אותיות בלבד,True,True,^[A-Za-zא-תء-يА-яЁё]{3}$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""letters"",
+      ""value"": null,
+      ""count"": 3
+    }
+  ],
+  ""whole_input"": true
+}
+```",1196
+llamacpp-qat-q4,free,he12,"קבל רק ""אישור"", ""ביטול"" או ""המתנה""",True,True,^(?:אישור|ביטול|המתנה)$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""one_of"",
+      ""value"": [""אישור"", ""ביטול"", ""המתנה""],
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}
+```",1410
+llamacpp-qat-q4,free,en01,"The reply must start with ""ORDER"", then a hyphen, then exactly 6 digits",True,True,^ORDER-[0-9]{6}$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""ORDER"",
+      ""count"": null
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""-"",
+      ""count"": null
+    },
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 6
+    }
+  ],
+  ""whole_input"": true
+}
+```",2098
+llamacpp-qat-q4,free,en02,"Accept only ""yes"", ""no"" or ""maybe""",False,False,,JSON לא תקין,"Okay, I understand. I'm ready to receive the user's natural language requirement and convert it into structured JSON according to the rules.
+
+Let's begin. Please provide the user's requirement.",1050
+llamacpp-qat-q4,free,en03,"The message contains ""invoice"" and must not contain ""draft""",True,True,^(?![\s\S]*draft)(?=[\s\S]*invoice),,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""contains"",
+      ""value"": ""invoice"",
+      ""count"": null
+    },
+    {
+      ""type"": ""not_contains"",
+      ""value"": ""draft"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}
+```",1671
+llamacpp-qat-q4,free,ru01,Только 4 цифры,True,True,^[0-9]{4}$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 4
+    }
+  ],
+  ""whole_input"": true
+}
+```",1167
+llamacpp-qat-q4,free,ru02,"Сообщение начинается с ""Привет""",True,True,^Привет,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""Привет"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}
+```",1212
+llamacpp-qat-q4,free,ar01,"يجب أن يبدأ النص بـ ""مرحبا""",True,True,^مرحبا,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""مرحبا"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}
+```",1246
+llamacpp-qat-q4,free,ar02,فقط 5 أرقام,True,True,^[0-9]{5}$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 5
+    }
+  ],
+  ""whole_input"": true
+}
+```",1211
+llamacpp-qat-q4,free,ar03,"يجب ألا يحتوي النص على ""خطأ""",True,True,^(?![\s\S]*خطأ),,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""not_contains"",
+      ""value"": ""خطأ"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}
+```",1243
+vllm-gemma-awq,schema,he01,"התשובה היחידה שמותר לקבל היא ""בוצע""",True,True,^בוצע$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""exact"",
+      ""value"": ""בוצע"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}",3556
+vllm-gemma-awq,schema,he02,"התגובה חייבת להיות בדיוק ""כן"" או ""לא""",True,True,^(?:כן|לא)$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""one_of"",
+      ""value"": [""כן"", ""לא""],
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}",1119
+vllm-gemma-awq,schema,he03,"התגובה מתחילה ב""קוד"", אחר כך רווח ואז בדיוק 5 ספרות",True,True,^קוד [0-9]{5}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""קוד"",
+      ""count"": null
+    },
+    {
+      ""type"": ""space"",
+      ""value"": null,
+      ""count"": null
+    },
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 5
+    }
+  ],
+  ""whole_input"": true
+}",2151
+vllm-gemma-awq,schema,he04,"הטקסט מתחיל ב""שלום"" ובהמשך מופיע ""עולם""",True,True,^שלום[\s\S]*עולם,,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""שלום"",
+      ""count"": null
+    },
+    {
+      ""type"": ""contains_after"",
+      ""value"": ""עולם"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",1685
+vllm-gemma-awq,schema,he05,רק 6 ספרות,True,True,^[0-9]{6}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 6
+    }
+  ],
+  ""whole_input"": true
+}",1014
+vllm-gemma-awq,schema,he06,"ההודעה חייבת להכיל ""אישור"" ואסור שתכיל ""ביטול""",True,True,^(?![\s\S]*ביטול)(?=[\s\S]*אישור),,"{
+  ""conditions"": [
+    {
+      ""type"": ""contains"",
+      ""value"": ""אישור"",
+      ""count"": null
+    },
+    {
+      ""type"": ""not_contains"",
+      ""value"": ""ביטול"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",1658
+vllm-gemma-awq,schema,he07,"ההודעה מסתיימת ב""תודה""",True,True,תודה[\s.!?…]*$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""ends_with"",
+      ""value"": ""תודה"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",1064
+vllm-gemma-awq,schema,he08,"התגובה היא 3 ספרות, אחריהן מקף ואז ""IL""",True,True,^[0-9]{3}-IL$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 3
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""-"",
+      ""count"": null
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""IL"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}",2065
+vllm-gemma-awq,schema,he09,"""היי"" ואחרי 2 מילים ""ביי""",True,True,היי\s+\S+(?:\s+\S+){1}\s+ביי,,"{
+  ""conditions"": [
+    {""type"": ""contains"", ""value"": ""היי"", ""count"": null},
+    {""type"": ""words"", ""value"": null, ""count"": 2},
+    {""type"": ""literal"", ""value"": ""ביי"", ""count"": null}
+  ],
+  ""whole_input"": false
+}",1607
+vllm-gemma-awq,schema,he10,"מתחיל ב""PARAMA"" ואחריו 4 ספרות",True,True,^PARAMA\s*[0-9]{4}(?![0-9]),,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""PARAMA"",
+      ""count"": null
+    },
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 4
+    }
+  ],
+  ""whole_input"": true
+}",1612
+vllm-gemma-awq,schema,he11,התגובה חייבת להכיל בדיוק 3 אותיות בלבד,True,True,^[A-Za-zא-תء-يА-яЁё]{3}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""letters"",
+      ""value"": null,
+      ""count"": 3
+    }
+  ],
+  ""whole_input"": true
+}",1008
+vllm-gemma-awq,schema,he12,"קבל רק ""אישור"", ""ביטול"" או ""המתנה""",True,True,^(?:אישור|ביטול|המתנה)$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""one_of"",
+      ""value"": [""אישור"", ""ביטול"", ""המתנה""],
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}",1263
+vllm-gemma-awq,schema,en01,"The reply must start with ""ORDER"", then a hyphen, then exactly 6 digits",True,False,^ORDER -[0-9]{6}$,דוגמאות שנכשלו: ORDER-123456,"{
+  ""conditions"": [
+    {
+      ""type"": ""literal"",
+      ""value"": ""ORDER"",
+      ""count"": null
+    },
+    {
+      ""type"": ""space"",
+      ""value"": null,
+      ""count"": null
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""-"",
+      ""count"": null
+    },
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 6
+    }
+  ],
+  ""whole_input"": true
+}",2583
+vllm-gemma-awq,schema,en02,"Accept only ""yes"", ""no"" or ""maybe""",True,False,^(?=[\s\S]*שלום),דוגמאות שנכשלו: yes | maybe,"{""conditions"": [{""type"": ""starts_with"", ""value"": ""שלום"", ""count"": null}], ""whole_input"": false}",657
+vllm-gemma-awq,schema,en03,"The message contains ""invoice"" and must not contain ""draft""",True,True,^(?![\s\S]*draft)(?=[\s\S]*invoice),,"{
+  ""conditions"": [
+    {
+      ""type"": ""contains"",
+      ""value"": ""invoice"",
+      ""count"": null
+    },
+    {
+      ""type"": ""not_contains"",
+      ""value"": ""draft"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",1594
+vllm-gemma-awq,schema,ru01,Только 4 цифры,True,True,^[0-9]{4}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 4
+    }
+  ],
+  ""whole_input"": true
+}",1000
+vllm-gemma-awq,schema,ru02,"Сообщение начинается с ""Привет""",True,True,^Привет,,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""Привет"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",1045
+vllm-gemma-awq,schema,ar01,"يجب أن يبدأ النص بـ ""مرحبا""",True,True,^مرحبا,,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""مرحبا"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",1067
+vllm-gemma-awq,schema,ar02,فقط 5 أرقام,True,True,^[0-9]{5}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 5
+    }
+  ],
+  ""whole_input"": true
+}",1002
+vllm-gemma-awq,schema,ar03,"يجب ألا يحتوي النص على ""خطأ""",True,True,^(?![\s\S]*خطأ),,"{
+  ""conditions"": [
+    {
+      ""type"": ""not_contains"",
+      ""value"": ""خطأ"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",1067
+vllm-gemma-awq,free,he01,"התשובה היחידה שמותר לקבל היא ""בוצע""",True,True,^בוצע$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""exact"",
+      ""value"": ""בוצע"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}
+```",1123
+vllm-gemma-awq,free,he02,"התגובה חייבת להיות בדיוק ""כן"" או ""לא""",True,True,^(?:כן|לא)$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""one_of"",
+      ""value"": [""כן"", ""לא""],
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}
+```",1196
+vllm-gemma-awq,free,he03,"התגובה מתחילה ב""קוד"", אחר כך רווח ואז בדיוק 5 ספרות",True,True,^קוד [0-9]{5}$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""קוד"",
+      ""count"": null
+    },
+    {
+      ""type"": ""space"",
+      ""value"": null,
+      ""count"": null
+    },
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 5
+    }
+  ],
+  ""whole_input"": true
+}
+```",2235
+vllm-gemma-awq,free,he04,"הטקסט מתחיל ב""שלום"" ובהמשך מופיע ""עולם""",True,True,^שלום[\s\S]*עולם,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""שלום"",
+      ""count"": null
+    },
+    {
+      ""type"": ""contains_after"",
+      ""value"": ""עולם"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}
+```",1768
+vllm-gemma-awq,free,he05,רק 6 ספרות,True,True,^[0-9]{6}$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 6
+    }
+  ],
+  ""whole_input"": true
+}
+```",1091
+vllm-gemma-awq,free,he06,"ההודעה חייבת להכיל ""אישור"" ואסור שתכיל ""ביטול""",True,True,^(?![\s\S]*ביטול)(?=[\s\S]*אישור),,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""contains"",
+      ""value"": ""אישור"",
+      ""count"": null
+    },
+    {
+      ""type"": ""not_contains"",
+      ""value"": ""ביטול"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}
+```",1757
+vllm-gemma-awq,free,he07,"ההודעה מסתיימת ב""תודה""",True,True,תודה[\s.!?…]*$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""ends_with"",
+      ""value"": ""תודה"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}
+```",1156
+vllm-gemma-awq,free,he08,"התגובה היא 3 ספרות, אחריהן מקף ואז ""IL""",True,True,^[0-9]{3}-IL$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 3
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""-"",
+      ""count"": null
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""IL"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}
+```",2156
+vllm-gemma-awq,free,he09,"""היי"" ואחרי 2 מילים ""ביי""",True,True,היי\s+\S+(?:\s+\S+){1}\s+ביי,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""contains"",
+      ""value"": ""היי"",
+      ""count"": null
+    },
+    {
+      ""type"": ""words"",
+      ""value"": null,
+      ""count"": 2
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""ביי"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}
+```",2250
+vllm-gemma-awq,free,he10,"מתחיל ב""PARAMA"" ואחריו 4 ספרות",True,True,^PARAMA\s*[0-9]{4}(?![0-9]),,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""PARAMA"",
+      ""count"": null
+    },
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 4
+    }
+  ],
+  ""whole_input"": true
+}
+```",1710
+vllm-gemma-awq,free,he11,התגובה חייבת להכיל בדיוק 3 אותיות בלבד,True,True,^[A-Za-zא-תء-يА-яЁё]{3}$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""letters"",
+      ""value"": null,
+      ""count"": 3
+    }
+  ],
+  ""whole_input"": true
+}
+```",1100
+vllm-gemma-awq,free,he12,"קבל רק ""אישור"", ""ביטול"" או ""המתנה""",True,True,^(?:אישור|ביטול|המתנה)$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""one_of"",
+      ""value"": [""אישור"", ""ביטול"", ""המתנה""],
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}
+```",1374
+vllm-gemma-awq,free,en01,"The reply must start with ""ORDER"", then a hyphen, then exactly 6 digits",True,False,,ValueError: Unsupported condition type: hyphen,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""literal"",
+      ""value"": ""ORDER"",
+      ""count"": null
+    },
+    {
+      ""type"": ""space"",
+      ""value"": null,
+      ""count"": null
+    },
+    {
+      ""type"": ""hyphen"",
+      ""value"": null,
+      ""count"": null
+    },
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 6
+    }
+  ],
+  ""whole_input"": true
+}
+```",2728
+vllm-gemma-awq,free,en02,"Accept only ""yes"", ""no"" or ""maybe""",False,False,,JSON לא תקין,"Okay, I understand. I will act as your multilingual text-condition parser, adhering to all specified rules and guidelines. I will convert natural language requirements into structured JSON to describe text conditions, using ONLY the supported condition types and preserving order and literal values. I will validate my output before responding with ONLY JSON to ensure correctness. Let me know your requirements!",1455
+vllm-gemma-awq,free,en03,"The message contains ""invoice"" and must not contain ""draft""",True,True,^(?![\s\S]*draft)(?=[\s\S]*invoice),,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""contains"",
+      ""value"": ""invoice"",
+      ""count"": null
+    },
+    {
+      ""type"": ""not_contains"",
+      ""value"": ""draft"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}
+```",1690
+vllm-gemma-awq,free,ru01,Только 4 цифры,True,True,^[0-9]{4}$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 4
+    }
+  ],
+  ""whole_input"": true
+}
+```",1094
+vllm-gemma-awq,free,ru02,"Сообщение начинается с ""Привет""",True,True,^Привет,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""Привет"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}
+```",1138
+vllm-gemma-awq,free,ar01,"يجب أن يبدأ النص بـ ""مرحبا""",True,True,^مرحبا,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""مرحبا"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}
+```",1160
+vllm-gemma-awq,free,ar02,فقط 5 أرقام,True,True,^[0-9]{5}$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 5
+    }
+  ],
+  ""whole_input"": true
+}
+```",1089
+vllm-gemma-awq,free,ar03,"يجب ألا يحتوي النص على ""خطأ""",True,True,^(?![\s\S]*خطأ),,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""not_contains"",
+      ""value"": ""خطأ"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}
+```",1161
+vllm-gemma-qat-ct,schema,he01,"התשובה היחידה שמותר לקבל היא ""בוצע""",True,True,^בוצע$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""exact"",
+      ""value"": ""בוצע"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}",3520
+vllm-gemma-qat-ct,schema,he02,"התגובה חייבת להיות בדיוק ""כן"" או ""לא""",True,True,^(?:כן|לא)$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""one_of"",
+      ""value"": [""כן"", ""לא""],
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}",1100
+vllm-gemma-qat-ct,schema,he03,"התגובה מתחילה ב""קוד"", אחר כך רווח ואז בדיוק 5 ספרות",True,True,^קוד [0-9]{5}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""קוד"",
+      ""count"": null
+    },
+    {
+      ""type"": ""space"",
+      ""value"": null,
+      ""count"": null
+    },
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 5
+    }
+  ],
+  ""whole_input"": true
+}",2115
+vllm-gemma-qat-ct,schema,he04,"הטקסט מתחיל ב""שלום"" ובהמשך מופיע ""עולם""",True,True,^שלום[\s\S]*עולם,,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""שלום"",
+      ""count"": null
+    },
+    {
+      ""type"": ""contains_after"",
+      ""value"": ""עולם"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",1656
+vllm-gemma-qat-ct,schema,he05,רק 6 ספרות,True,True,^[0-9]{6}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 6
+    }
+  ],
+  ""whole_input"": true
+}",1003
+vllm-gemma-qat-ct,schema,he06,"ההודעה חייבת להכיל ""אישור"" ואסור שתכיל ""ביטול""",True,True,^(?![\s\S]*ביטול)(?=[\s\S]*אישור),,"{
+  ""conditions"": [
+    {
+      ""type"": ""contains"",
+      ""value"": ""אישור"",
+      ""count"": null
+    },
+    {
+      ""type"": ""not_contains"",
+      ""value"": ""ביטול"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",1623
+vllm-gemma-qat-ct,schema,he07,"ההודעה מסתיימת ב""תודה""",True,True,תודה[\s.!?…]*$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""ends_with"",
+      ""value"": ""תודה"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",1047
+vllm-gemma-qat-ct,schema,he08,"התגובה היא 3 ספרות, אחריהן מקף ואז ""IL""",True,True,^[0-9]{3}-IL$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 3
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""-"",
+      ""count"": null
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""IL"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}",2032
+vllm-gemma-qat-ct,schema,he09,"""היי"" ואחרי 2 מילים ""ביי""",True,True,היי\s+\S+(?:\s+\S+){1}\s+ביי,,"{
+  ""conditions"": [
+    {
+      ""type"": ""contains"",
+      ""value"": ""היי"",
+      ""count"": null
+    },
+    {
+      ""type"": ""words"",
+      ""value"": null,
+      ""count"": 2
+    },
+    {
+      ""type"": ""contains"",
+      ""value"": ""ביי"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",2106
+vllm-gemma-qat-ct,schema,he10,"מתחיל ב""PARAMA"" ואחריו 4 ספרות",True,True,^PARAMA\s*[0-9]{4}(?![0-9]),,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""PARAMA"",
+      ""count"": null
+    },
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 4
+    }
+  ],
+  ""whole_input"": true
+}",1592
+vllm-gemma-qat-ct,schema,he11,התגובה חייבת להכיל בדיוק 3 אותיות בלבד,True,True,^[A-Za-zא-תء-يА-яЁё]{3}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""letters"",
+      ""value"": null,
+      ""count"": 3
+    }
+  ],
+  ""whole_input"": true
+}",993
+vllm-gemma-qat-ct,schema,he12,"קבל רק ""אישור"", ""ביטול"" או ""המתנה""",True,True,^(?:אישור|ביטול|המתנה)$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""one_of"",
+      ""value"": [""אישור"", ""ביטול"", ""המתנה""],
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}",1244
+vllm-gemma-qat-ct,schema,en01,"The reply must start with ""ORDER"", then a hyphen, then exactly 6 digits",True,True,^ORDER-[0-9]{6}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""ORDER"",
+      ""count"": null
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""-"",
+      ""count"": null
+    },
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 6
+    }
+  ],
+  ""whole_input"": true
+}",2067
+vllm-gemma-qat-ct,schema,en02,"Accept only ""yes"", ""no"" or ""maybe""",True,False,^(?=[\s\S]*שלום),דוגמאות שנכשלו: yes | maybe,"{""conditions"": [{""type"": ""starts_with"", ""value"": ""שלום"", ""count"": null}], ""whole_input"": false}",649
+vllm-gemma-qat-ct,schema,en03,"The message contains ""invoice"" and must not contain ""draft""",True,True,^(?![\s\S]*draft)(?=[\s\S]*invoice),,"{
+  ""conditions"": [
+    {
+      ""type"": ""contains"",
+      ""value"": ""invoice"",
+      ""count"": null
+    },
+    {
+      ""type"": ""not_contains"",
+      ""value"": ""draft"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",1567
+vllm-gemma-qat-ct,schema,ru01,Только 4 цифры,True,True,^[0-9]{4}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 4
+    }
+  ],
+  ""whole_input"": true
+}",985
+vllm-gemma-qat-ct,schema,ru02,"Сообщение начинается с ""Привет""",True,True,^Привет,,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""Привет"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",1029
+vllm-gemma-qat-ct,schema,ar01,"يجب أن يبدأ النص بـ ""مرحبا""",True,True,^مرحبا,,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""مرحبا"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",1050
+vllm-gemma-qat-ct,schema,ar02,فقط 5 أرقام,True,True,^[0-9]{5}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 5
+    }
+  ],
+  ""whole_input"": true
+}",985
+vllm-gemma-qat-ct,schema,ar03,"يجب ألا يحتوي النص على ""خطأ""",True,True,^(?![\s\S]*خطأ),,"{
+  ""conditions"": [
+    {
+      ""type"": ""not_contains"",
+      ""value"": ""خطأ"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",1044
+vllm-gemma-qat-ct,free,he01,"התשובה היחידה שמותר לקבל היא ""בוצע""",True,True,^בוצע$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""exact"",
+      ""value"": ""בוצע"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}
+```",1102
+vllm-gemma-qat-ct,free,he02,"התגובה חייבת להיות בדיוק ""כן"" או ""לא""",True,True,^(?:כן|לא)$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""one_of"",
+      ""value"": [""כן"", ""לא""],
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}
+```",1182
+vllm-gemma-qat-ct,free,he03,"התגובה מתחילה ב""קוד"", אחר כך רווח ואז בדיוק 5 ספרות",True,True,^קוד [0-9]{5}$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""קוד"",
+      ""count"": null
+    },
+    {
+      ""type"": ""space"",
+      ""value"": null,
+      ""count"": null
+    },
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 5
+    }
+  ],
+  ""whole_input"": true
+}
+```",2198
+vllm-gemma-qat-ct,free,he04,"הטקסט מתחיל ב""שלום"" ובהמשך מופיע ""עולם""",True,True,^שלום[\s\S]*עולם,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""שלום"",
+      ""count"": null
+    },
+    {
+      ""type"": ""contains_after"",
+      ""value"": ""עולם"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}
+```",1736
+vllm-gemma-qat-ct,free,he05,רק 6 ספרות,True,True,^[0-9]{6}$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 6
+    }
+  ],
+  ""whole_input"": true
+}
+```",1084
+vllm-gemma-qat-ct,free,he06,"ההודעה חייבת להכיל ""אישור"" ואסור שתכיל ""ביטול""",True,True,^(?![\s\S]*ביטול)(?=[\s\S]*אישור),,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""contains"",
+      ""value"": ""אישור"",
+      ""count"": null
+    },
+    {
+      ""type"": ""not_contains"",
+      ""value"": ""ביטול"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}
+```",1728
+vllm-gemma-qat-ct,free,he07,"ההודעה מסתיימת ב""תודה""",True,True,תודה[\s.!?…]*$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""ends_with"",
+      ""value"": ""תודה"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}
+```",1166
+vllm-gemma-qat-ct,free,he08,"התגובה היא 3 ספרות, אחריהן מקף ואז ""IL""",True,True,^[0-9]{3}-IL$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 3
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""-"",
+      ""count"": null
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""IL"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}
+```",2141
+vllm-gemma-qat-ct,free,he09,"""היי"" ואחרי 2 מילים ""ביי""",True,True,היי\s+\S+(?:\s+\S+){1}\s+ביי,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""contains"",
+      ""value"": ""היי"",
+      ""count"": null
+    },
+    {
+      ""type"": ""words"",
+      ""value"": null,
+      ""count"": 2
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""ביי"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}
+```",2203
+vllm-gemma-qat-ct,free,he10,"מתחיל ב""PARAMA"" ואחריו 4 ספרות",True,True,^PARAMA\s*[0-9]{4}(?![0-9]),,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""PARAMA"",
+      ""count"": null
+    },
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 4
+    }
+  ],
+  ""whole_input"": true
+}
+```",1711
+vllm-gemma-qat-ct,free,he11,התגובה חייבת להכיל בדיוק 3 אותיות בלבד,True,True,^[A-Za-zא-תء-يА-яЁё]{3}$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""letters"",
+      ""value"": null,
+      ""count"": 3
+    }
+  ],
+  ""whole_input"": true
+}
+```",1080
+vllm-gemma-qat-ct,free,he12,"קבל רק ""אישור"", ""ביטול"" או ""המתנה""",True,True,^(?:אישור|ביטול|המתנה)$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""one_of"",
+      ""value"": [""אישור"", ""ביטול"", ""המתנה""],
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}
+```",1339
+vllm-gemma-qat-ct,free,en01,"The reply must start with ""ORDER"", then a hyphen, then exactly 6 digits",True,True,^ORDER-[0-9]{6}$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""ORDER"",
+      ""count"": null
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""-"",
+      ""count"": null
+    },
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 6
+    }
+  ],
+  ""whole_input"": true
+}
+```",2175
+vllm-gemma-qat-ct,free,en02,"Accept only ""yes"", ""no"" or ""maybe""",False,False,,JSON לא תקין,"Okay, I understand. I'm ready to receive the user's natural language requirement and convert it into the structured JSON format as described.
+
+Let's start. Please provide the user's requirement.",922
+vllm-gemma-qat-ct,free,en03,"The message contains ""invoice"" and must not contain ""draft""",True,True,^(?![\s\S]*draft)(?=[\s\S]*invoice),,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""contains"",
+      ""value"": ""invoice"",
+      ""count"": null
+    },
+    {
+      ""type"": ""not_contains"",
+      ""value"": ""draft"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}
+```",1685
+vllm-gemma-qat-ct,free,ru01,Только 4 цифры,True,True,^[0-9]{4}$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 4
+    }
+  ],
+  ""whole_input"": true
+}
+```",1085
+vllm-gemma-qat-ct,free,ru02,"Сообщение начинается с ""Привет""",True,True,^Привет,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""Привет"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}
+```",1134
+vllm-gemma-qat-ct,free,ar01,"يجب أن يبدأ النص بـ ""مرحبا""",True,True,^مرحبا,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""مرحبا"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}
+```",1153
+vllm-gemma-qat-ct,free,ar02,فقط 5 أرقام,True,True,^[0-9]{5}$,,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 5
+    }
+  ],
+  ""whole_input"": true
+}
+```",1082
+vllm-gemma-qat-ct,free,ar03,"يجب ألا يحتوي النص على ""خطأ""",True,True,^(?![\s\S]*خطأ),,"```json
+{
+  ""conditions"": [
+    {
+      ""type"": ""not_contains"",
+      ""value"": ""خطأ"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}
+```",1151
+vllm-qwen3-4b-awq,schema,he01,"התשובה היחידה שמותר לקבל היא ""בוצע""",True,True,^בוצע$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""exact"",
+      ""value"": ""בוצע"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}",1398
+vllm-qwen3-4b-awq,schema,he02,"התגובה חייבת להיות בדיוק ""כן"" או ""לא""",True,True,^(?:כן|לא)$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""one_of"",
+      ""value"": [""כן"", ""לא""],
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}",389
+vllm-qwen3-4b-awq,schema,he03,"התגובה מתחילה ב""קוד"", אחר כך רווח ואז בדיוק 5 ספרות",True,True,^קוד [0-9]{5}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""קוד"",
+      ""count"": null
+    },
+    {
+      ""type"": ""space"",
+      ""value"": null,
+      ""count"": null
+    },
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 5
+    }
+  ],
+  ""whole_input"": true
+}",729
+vllm-qwen3-4b-awq,schema,he04,"הטקסט מתחיל ב""שלום"" ובהמשך מופיע ""עולם""",True,True,^שלום[\s\S]*עולם,,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""שלום"",
+      ""count"": null
+    },
+    {
+      ""type"": ""contains_after"",
+      ""value"": ""עולם"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",560
+vllm-qwen3-4b-awq,schema,he05,רק 6 ספרות,True,True,^[0-9]{6}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 6
+    }
+  ],
+  ""whole_input"": true
+}",363
+vllm-qwen3-4b-awq,schema,he06,"ההודעה חייבת להכיל ""אישור"" ואסור שתכיל ""ביטול""",True,True,^(?![\s\S]*ביטול)(?=[\s\S]*אישור),,"{
+  ""conditions"": [
+    {
+      ""type"": ""contains"",
+      ""value"": ""אישור"",
+      ""count"": null
+    },
+    {
+      ""type"": ""not_contains"",
+      ""value"": ""ביטול"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",548
+vllm-qwen3-4b-awq,schema,he07,"ההודעה מסתיימת ב""תודה""",True,True,תודה[\s.!?…]*$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""ends_with"",
+      ""value"": ""תודה"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",371
+vllm-qwen3-4b-awq,schema,he08,"התגובה היא 3 ספרות, אחריהן מקף ואז ""IL""",True,True,^[0-9]{3}-IL$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 3
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""-"",
+      ""count"": null
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""IL"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}",729
+vllm-qwen3-4b-awq,schema,he09,"""היי"" ואחרי 2 מילים ""ביי""",True,True,היי\s+\S+(?:\s+\S+){1}\s+ביי,,"{
+  ""conditions"": [
+    {
+      ""type"": ""contains"",
+      ""value"": ""היי"",
+      ""count"": null
+    },
+    {
+      ""type"": ""words"",
+      ""value"": null,
+      ""count"": 2
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""ביי"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",754
+vllm-qwen3-4b-awq,schema,he10,"מתחיל ב""PARAMA"" ואחריו 4 ספרות",True,True,^PARAMA\s*[0-9]{4}(?![0-9]),,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""PARAMA"",
+      ""count"": null
+    },
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 4
+    }
+  ],
+  ""whole_input"": true
+}",572
+vllm-qwen3-4b-awq,schema,he11,התגובה חייבת להכיל בדיוק 3 אותיות בלבד,True,True,^[A-Za-zא-תء-يА-яЁё]{3}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""letters"",
+      ""value"": null,
+      ""count"": 3
+    }
+  ],
+  ""whole_input"": true
+}",375
+vllm-qwen3-4b-awq,schema,he12,"קבל רק ""אישור"", ""ביטול"" או ""המתנה""",True,True,^(?:אישור|ביטול|המתנה)$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""one_of"",
+      ""value"": [""אישור"", ""ביטול"", ""המתנה""],
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}",446
+vllm-qwen3-4b-awq,schema,en01,"The reply must start with ""ORDER"", then a hyphen, then exactly 6 digits",True,True,^ORDER-[0-9]{6}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""ORDER"",
+      ""count"": null
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""-"",
+      ""count"": null
+    },
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 6
+    }
+  ],
+  ""whole_input"": true
+}",749
+vllm-qwen3-4b-awq,schema,en02,"Accept only ""yes"", ""no"" or ""maybe""",True,True,^(?:yes|no|maybe)$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""one_of"",
+      ""value"": [""yes"", ""no"", ""maybe""],
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}",429
+vllm-qwen3-4b-awq,schema,en03,"The message contains ""invoice"" and must not contain ""draft""",True,True,^(?![\s\S]*draft)(?=[\s\S]*invoice),,"{
+  ""conditions"": [
+    {
+      ""type"": ""contains"",
+      ""value"": ""invoice"",
+      ""count"": null
+    },
+    {
+      ""type"": ""not_contains"",
+      ""value"": ""draft"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",565
+vllm-qwen3-4b-awq,schema,ru01,Только 4 цифры,True,True,^[0-9]{4}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 4
+    }
+  ],
+  ""whole_input"": true
+}",376
+vllm-qwen3-4b-awq,schema,ru02,"Сообщение начинается с ""Привет""",True,True,^Привет,,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""Привет"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",398
+vllm-qwen3-4b-awq,schema,ar01,"يجب أن يبدأ النص بـ ""مرحبا""",True,True,^مرحبا,,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""مرحبا"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",389
+vllm-qwen3-4b-awq,schema,ar02,فقط 5 أرقام,True,True,^[0-9]{5}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 5
+    }
+  ],
+  ""whole_input"": true
+}",367
+vllm-qwen3-4b-awq,schema,ar03,"يجب ألا يحتوي النص على ""خطأ""",True,True,^(?![\s\S]*خطأ),,"{
+  ""conditions"": [
+    {
+      ""type"": ""not_contains"",
+      ""value"": ""خطأ"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",380
+vllm-qwen3-4b-awq,free,he01,"התשובה היחידה שמותר לקבל היא ""בוצע""",True,True,^בוצע$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""exact"",
+      ""value"": ""בוצע"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}",359
+vllm-qwen3-4b-awq,free,he02,"התגובה חייבת להיות בדיוק ""כן"" או ""לא""",True,True,^(?:כן|לא)$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""one_of"",
+      ""value"": [""כן"", ""לא""],
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}",390
+vllm-qwen3-4b-awq,free,he03,"התגובה מתחילה ב""קוד"", אחר כך רווח ואז בדיוק 5 ספרות",True,True,^קוד [0-9]{5}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""קוד"",
+      ""count"": null
+    },
+    {
+      ""type"": ""space"",
+      ""value"": null,
+      ""count"": null
+    },
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 5
+    }
+  ],
+  ""whole_input"": true
+}",723
+vllm-qwen3-4b-awq,free,he04,"הטקסט מתחיל ב""שלום"" ובהמשך מופיע ""עולם""",True,True,^שלום[\s\S]*עולם,,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""שלום"",
+      ""count"": null
+    },
+    {
+      ""type"": ""contains_after"",
+      ""value"": ""עולם"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",570
+vllm-qwen3-4b-awq,free,he05,רק 6 ספרות,True,True,^[0-9]{6}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 6
+    }
+  ],
+  ""whole_input"": true
+}",362
+vllm-qwen3-4b-awq,free,he06,"ההודעה חייבת להכיל ""אישור"" ואסור שתכיל ""ביטול""",True,True,^(?![\s\S]*ביטול)(?=[\s\S]*אישור),,"{
+  ""conditions"": [
+    {
+      ""type"": ""contains"",
+      ""value"": ""אישור"",
+      ""count"": null
+    },
+    {
+      ""type"": ""not_contains"",
+      ""value"": ""ביטול"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",553
+vllm-qwen3-4b-awq,free,he07,"ההודעה מסתיימת ב""תודה""",True,True,תודה[\s.!?…]*$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""ends_with"",
+      ""value"": ""תודה"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",371
+vllm-qwen3-4b-awq,free,he08,"התגובה היא 3 ספרות, אחריהן מקף ואז ""IL""",True,True,^[0-9]{3}-IL$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 3
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""-"",
+      ""count"": null
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""IL"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}",715
+vllm-qwen3-4b-awq,free,he09,"""היי"" ואחרי 2 מילים ""ביי""",True,True,היי\s+\S+(?:\s+\S+){1}\s+ביי,,"{
+  ""conditions"": [
+    {
+      ""type"": ""contains"",
+      ""value"": ""היי"",
+      ""count"": null
+    },
+    {
+      ""type"": ""words"",
+      ""value"": null,
+      ""count"": 2
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""ביי"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",738
+vllm-qwen3-4b-awq,free,he10,"מתחיל ב""PARAMA"" ואחריו 4 ספרות",True,True,^PARAMA\s*[0-9]{4}(?![0-9]),,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""PARAMA"",
+      ""count"": null
+    },
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 4
+    }
+  ],
+  ""whole_input"": true
+}",550
+vllm-qwen3-4b-awq,free,he11,התגובה חייבת להכיל בדיוק 3 אותיות בלבד,True,True,^[A-Za-zא-תء-يА-яЁё]{3}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""letters"",
+      ""value"": null,
+      ""count"": 3
+    }
+  ],
+  ""whole_input"": true
+}",355
+vllm-qwen3-4b-awq,free,he12,"קבל רק ""אישור"", ""ביטול"" או ""המתנה""",True,True,^(?:אישור|ביטול|המתנה)$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""one_of"",
+      ""value"": [""אישור"", ""ביטול"", ""המתנה""],
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}",418
+vllm-qwen3-4b-awq,free,en01,"The reply must start with ""ORDER"", then a hyphen, then exactly 6 digits",True,True,^ORDER-[0-9]{6}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""ORDER"",
+      ""count"": null
+    },
+    {
+      ""type"": ""literal"",
+      ""value"": ""-"",
+      ""count"": null
+    },
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 6
+    }
+  ],
+  ""whole_input"": true
+}",721
+vllm-qwen3-4b-awq,free,en02,"Accept only ""yes"", ""no"" or ""maybe""",True,True,^(?:yes|no|maybe)$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""one_of"",
+      ""value"": [""yes"", ""no"", ""maybe""],
+      ""count"": null
+    }
+  ],
+  ""whole_input"": true
+}",405
+vllm-qwen3-4b-awq,free,en03,"The message contains ""invoice"" and must not contain ""draft""",True,True,^(?![\s\S]*draft)(?=[\s\S]*invoice),,"{
+  ""conditions"": [
+    {
+      ""type"": ""contains"",
+      ""value"": ""invoice"",
+      ""count"": null
+    },
+    {
+      ""type"": ""not_contains"",
+      ""value"": ""draft"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",554
+vllm-qwen3-4b-awq,free,ru01,Только 4 цифры,True,True,^[0-9]{4}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 4
+    }
+  ],
+  ""whole_input"": true
+}",371
+vllm-qwen3-4b-awq,free,ru02,"Сообщение начинается с ""Привет""",True,True,^Привет,,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""Привет"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",392
+vllm-qwen3-4b-awq,free,ar01,"يجب أن يبدأ النص بـ ""مرحبا""",True,True,^مرحبا,,"{
+  ""conditions"": [
+    {
+      ""type"": ""starts_with"",
+      ""value"": ""مرحبا"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",402
+vllm-qwen3-4b-awq,free,ar02,فقط 5 أرقام,True,True,^[0-9]{5}$,,"{
+  ""conditions"": [
+    {
+      ""type"": ""digits"",
+      ""value"": null,
+      ""count"": 5
+    }
+  ],
+  ""whole_input"": true
+}",371
+vllm-qwen3-4b-awq,free,ar03,"يجب ألا يحتوي النص على ""خطأ""",True,True,^(?![\s\S]*خطأ),,"{
+  ""conditions"": [
+    {
+      ""type"": ""not_contains"",
+      ""value"": ""خطأ"",
+      ""count"": null
+    }
+  ],
+  ""whole_input"": false
+}",377
