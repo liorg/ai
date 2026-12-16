@@ -1,0 +1,3966 @@
+{
+  "t71:B01": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "13-executions",
+      "10-watching-a-call"
+    ],
+    "ms": 2741
+  },
+  "t71:B02": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "01-what-it-does",
+      "10-watching-a-call"
+    ],
+    "ms": 3134
+  },
+  "t71:B03": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "07-playback",
+      "10-watching-a-call"
+    ],
+    "ms": 2414
+  },
+  "t71:B04": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "03-phones",
+      "08-templates"
+    ],
+    "ms": 2194
+  },
+  "t71:B05": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "03-phones",
+      "04-contacts"
+    ],
+    "ms": 2216
+  },
+  "t71:B06": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates"
+    ],
+    "ms": 1775
+  },
+  "t71:B07": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "07-playback",
+      "08-templates"
+    ],
+    "ms": 2214
+  },
+  "t71:B08": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components"
+    ],
+    "ms": 1794
+  },
+  "t71:B09": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "07-playback"
+    ],
+    "ms": 2052
+  },
+  "t71:B10": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates"
+    ],
+    "ms": 1767
+  },
+  "t71:B11": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components"
+    ],
+    "ms": 1614
+  },
+  "t71:B12": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "09-schedules"
+    ],
+    "ms": 2368
+  },
+  "t71:B13": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components"
+    ],
+    "ms": 1612
+  },
+  "t71:B14": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "07-playback"
+    ],
+    "ms": 2196
+  },
+  "t71:B15": {
+    "ambiguous": true,
+    "parts": [
+      "14-settings",
+      "02-signing-in"
+    ],
+    "ms": 1632
+  },
+  "t71:B16": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios",
+      "14-settings"
+    ],
+    "ms": 1897
+  },
+  "t71:B17": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "06-components"
+    ],
+    "ms": 1897
+  },
+  "t71:B18": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "08-templates"
+    ],
+    "ms": 1897
+  },
+  "t71:B19": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "04-contacts"
+    ],
+    "ms": 1903
+  },
+  "t71:B20": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "12-chat-view"
+    ],
+    "ms": 2246
+  },
+  "t71:B21": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components"
+    ],
+    "ms": 1318
+  },
+  "t71:B22": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "04-contacts",
+      "12-chat-view"
+    ],
+    "ms": 1960
+  },
+  "t71:B23": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "10-watching-a-call"
+    ],
+    "ms": 2159
+  },
+  "t71:B24": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "12-chat-view"
+    ],
+    "ms": 1961
+  },
+  "t71:B25": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components"
+    ],
+    "ms": 1788
+  },
+  "t71:B26": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "12-chat-view"
+    ],
+    "ms": 1965
+  },
+  "t71:B27": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "08-templates"
+    ],
+    "ms": 1919
+  },
+  "t71:B28": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "04-contacts",
+      "08-templates"
+    ],
+    "ms": 1916
+  },
+  "t71:B29": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "08-templates",
+      "13-executions"
+    ],
+    "ms": 2191
+  },
+  "t71:B30": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "12-chat-view"
+    ],
+    "ms": 1945
+  },
+  "t71:B31": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "03-phones",
+      "04-contacts"
+    ],
+    "ms": 1747
+  },
+  "t71:B32": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "03-phones",
+      "13-executions"
+    ],
+    "ms": 1902
+  },
+  "t71:B33": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "03-phones",
+      "04-contacts"
+    ],
+    "ms": 1903
+  },
+  "t71:B34": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "04-contacts"
+    ],
+    "ms": 1903
+  },
+  "t71:B35": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "07-playback",
+      "09-schedules"
+    ],
+    "ms": 1927
+  },
+  "t71:B36": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "06-components"
+    ],
+    "ms": 1898
+  },
+  "t71:B37": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "09-schedules",
+      "06-components"
+    ],
+    "ms": 1944
+  },
+  "t71:B38": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "09-schedules"
+    ],
+    "ms": 1944
+  },
+  "t71:B39": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "04-contacts"
+    ],
+    "ms": 1922
+  },
+  "t71:B40": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "07-playback",
+      "11-reading-a-call"
+    ],
+    "ms": 1991
+  },
+  "t71:B41": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "07-playback",
+      "13-executions"
+    ],
+    "ms": 1748
+  },
+  "t71:B42": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "10-watching-a-call"
+    ],
+    "ms": 2144
+  },
+  "t71:B43": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "04-contacts",
+      "08-templates"
+    ],
+    "ms": 1902
+  },
+  "t71:B44": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "05-scenarios",
+      "08-templates"
+    ],
+    "ms": 1897
+  },
+  "t71:B45": {
+    "ambiguous": true,
+    "parts": [
+      "11-reading-a-call",
+      "10-watching-a-call",
+      "05-scenarios"
+    ],
+    "ms": 2367
+  },
+  "t71:B46": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "06-components"
+    ],
+    "ms": 1763
+  },
+  "t71:B47": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "12-chat-view"
+    ],
+    "ms": 1804
+  },
+  "t71:B48": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates"
+    ],
+    "ms": 1320
+  },
+  "t71:B49": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "03-phones",
+      "04-contacts"
+    ],
+    "ms": 2056
+  },
+  "t71:B50": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "12-chat-view"
+    ],
+    "ms": 2105
+  },
+  "t71:B51": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "03-phones"
+    ],
+    "ms": 1775
+  },
+  "t71:G01": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "01-what-it-does",
+      "06-components"
+    ],
+    "ms": 2150
+  },
+  "t71:G02": {
+    "ambiguous": true,
+    "parts": [
+      "09-schedules",
+      "01-what-it-does",
+      "05-scenarios"
+    ],
+    "ms": 2350
+  },
+  "t71:G03": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "13-executions",
+      "07-playback"
+    ],
+    "ms": 1904
+  },
+  "t71:G04": {
+    "ambiguous": true,
+    "parts": [
+      "13-executions",
+      "07-playback",
+      "05-scenarios"
+    ],
+    "ms": 1911
+  },
+  "t71:G05": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "08-templates"
+    ],
+    "ms": 1771
+  },
+  "t71:G06": {
+    "ambiguous": true,
+    "parts": [
+      "01-what-it-does",
+      "11-reading-a-call",
+      "14-settings",
+      "25-plans"
+    ],
+    "ms": 2356
+  },
+  "t71:G07": {
+    "ambiguous": true,
+    "parts": [
+      "25-plans",
+      "01-what-it-does"
+    ],
+    "ms": 1695
+  },
+  "t71:G08": {
+    "ambiguous": true,
+    "parts": [
+      "09-schedules",
+      "05-scenarios",
+      "14-settings",
+      "25-plans"
+    ],
+    "ms": 2065
+  },
+  "t71:G09": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "07-playback",
+      "13-executions",
+      "01-what-it-does"
+    ],
+    "ms": 2283
+  },
+  "t71:G10": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "13-executions",
+      "08-templates"
+    ],
+    "ms": 1756
+  },
+  "t71:G11": {
+    "ambiguous": true,
+    "parts": [
+      "25-plans",
+      "01-what-it-does",
+      "13-executions"
+    ],
+    "ms": 1976
+  },
+  "t71:G12": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "08-templates"
+    ],
+    "ms": 1753
+  },
+  "t71:G13": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "01-what-it-does",
+      "05-scenarios"
+    ],
+    "ms": 2271
+  },
+  "t71:G14": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates"
+    ],
+    "ms": 1188
+  },
+  "t71:G15": {
+    "ambiguous": true,
+    "parts": [
+      "25-plans",
+      "02-signing-in",
+      "14-settings"
+    ],
+    "ms": 1901
+  },
+  "t71:G16": {
+    "ambiguous": true,
+    "parts": [
+      "20-rented-phones",
+      "21-sms",
+      "24-mail"
+    ],
+    "ms": 1924
+  },
+  "t71:G17": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "12-chat-view"
+    ],
+    "ms": 2064
+  },
+  "t71:G18": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "09-schedules"
+    ],
+    "ms": 2365
+  },
+  "t71:G19": {
+    "ambiguous": true,
+    "parts": [
+      "22-languages",
+      "14-settings"
+    ],
+    "ms": 1440
+  },
+  "t71:G20": {
+    "ambiguous": true,
+    "parts": [
+      "14-settings",
+      "02-signing-in"
+    ],
+    "ms": 1484
+  },
+  "v3:Q001:he": {
+    "ambiguous": true,
+    "parts": [
+      "09-schedules",
+      "05-scenarios"
+    ],
+    "ms": 1483
+  },
+  "v3:Q001:en": {
+    "ambiguous": true,
+    "parts": [
+      "09-schedules",
+      "05-scenarios",
+      "07-playback"
+    ],
+    "ms": 1913
+  },
+  "v3:Q002:he": {
+    "ambiguous": true,
+    "parts": [
+      "02-signing-in",
+      "14-settings",
+      "03-phones"
+    ],
+    "ms": 1911
+  },
+  "v3:Q002:en": {
+    "ambiguous": true,
+    "parts": [
+      "02-signing-in",
+      "14-settings"
+    ],
+    "ms": 1801
+  },
+  "v3:Q003:he": {
+    "ambiguous": true,
+    "parts": [
+      "02-signing-in",
+      "14-settings",
+      "25-plans"
+    ],
+    "ms": 2086
+  },
+  "v3:Q003:en": {
+    "ambiguous": true,
+    "parts": [
+      "02-signing-in",
+      "14-settings",
+      "05-scenarios"
+    ],
+    "ms": 2238
+  },
+  "v3:Q004:he": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "18-api-explorer",
+      "19-api-reference"
+    ],
+    "ms": 2259
+  },
+  "v3:Q004:en": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "18-api-explorer",
+      "19-api-reference"
+    ],
+    "ms": 1976
+  },
+  "v3:Q005:he": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "04-contacts",
+      "05-scenarios"
+    ],
+    "ms": 1604
+  },
+  "v3:Q005:en": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "04-contacts",
+      "05-scenarios"
+    ],
+    "ms": 2098
+  },
+  "v3:Q006:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "07-playback",
+      "08-templates"
+    ],
+    "ms": 2233
+  },
+  "v3:Q006:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 1081
+  },
+  "v3:Q007:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "07-playback",
+      "13-executions"
+    ],
+    "ms": 2082
+  },
+  "v3:Q007:en": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "07-playback",
+      "13-executions"
+    ],
+    "ms": 2235
+  },
+  "v3:Q008:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates"
+    ],
+    "ms": 1791
+  },
+  "v3:Q008:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 1238
+  },
+  "v3:Q009:he": {
+    "ambiguous": true,
+    "parts": [
+      "09-schedules",
+      "11-reading-a-call",
+      "10-watching-a-call"
+    ],
+    "ms": 2721
+  },
+  "v3:Q009:en": {
+    "ambiguous": true,
+    "parts": [
+      "09-schedules",
+      "11-reading-a-call"
+    ],
+    "ms": 2036
+  },
+  "v3:Q010:he": {
+    "ambiguous": true,
+    "parts": [
+      "18-api-explorer",
+      "19-api-reference",
+      "09-schedules"
+    ],
+    "ms": 2010
+  },
+  "v3:Q010:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 771
+  },
+  "v3:Q011:he": {
+    "ambiguous": true,
+    "parts": [
+      "01-what-it-does",
+      "02-signing-in",
+      "03-phones",
+      "04-contacts"
+    ],
+    "ms": 2312
+  },
+  "v3:Q011:en": {
+    "ambiguous": true,
+    "parts": [
+      "01-what-it-does",
+      "02-signing-in",
+      "03-phones",
+      "04-contacts"
+    ],
+    "ms": 2466
+  },
+  "v3:Q012:he": {
+    "ambiguous": true,
+    "parts": [
+      "01-what-it-does",
+      "05-scenarios",
+      "08-templates",
+      "25-plans"
+    ],
+    "ms": 2598
+  },
+  "v3:Q012:en": {
+    "ambiguous": true,
+    "parts": [
+      "01-what-it-does",
+      "05-scenarios",
+      "04-contacts",
+      "08-templates"
+    ],
+    "ms": 2599
+  },
+  "v3:Q013:he": {
+    "ambiguous": true,
+    "parts": [
+      "01-what-it-does",
+      "05-scenarios",
+      "04-contacts"
+    ],
+    "ms": 1847
+  },
+  "v3:Q013:en": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "06-components"
+    ],
+    "ms": 1449
+  },
+  "v3:Q014:he": {
+    "ambiguous": true,
+    "parts": [
+      "02-signing-in",
+      "04-contacts",
+      "14-settings",
+      "18-api-explorer"
+    ],
+    "ms": 2269
+  },
+  "v3:Q014:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 609
+  },
+  "v3:Q015:he": {
+    "ambiguous": true,
+    "parts": [
+      "02-signing-in",
+      "05-scenarios",
+      "25-plans"
+    ],
+    "ms": 1963
+  },
+  "v3:Q015:en": {
+    "ambiguous": true,
+    "parts": [
+      "02-signing-in",
+      "14-settings",
+      "25-plans"
+    ],
+    "ms": 1795
+  },
+  "v3:Q016:he": {
+    "ambiguous": true,
+    "parts": [
+      "02-signing-in",
+      "14-settings",
+      "25-plans",
+      "23-unwanted"
+    ],
+    "ms": 2254
+  },
+  "v3:Q016:en": {
+    "ambiguous": true,
+    "parts": [
+      "02-signing-in",
+      "14-settings",
+      "05-scenarios"
+    ],
+    "ms": 1962
+  },
+  "v3:Q017:he": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "11-reading-a-call",
+      "24-mail"
+    ],
+    "ms": 1986
+  },
+  "v3:Q017:en": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "11-reading-a-call"
+    ],
+    "ms": 1857
+  },
+  "v3:Q018:he": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "20-rented-phones",
+      "24-mail"
+    ],
+    "ms": 1662
+  },
+  "v3:Q018:en": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "04-contacts",
+      "12-chat-view",
+      "20-rented-phones"
+    ],
+    "ms": 2104
+  },
+  "v3:Q019:he": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "04-contacts",
+      "20-rented-phones",
+      "24-mail"
+    ],
+    "ms": 2082
+  },
+  "v3:Q019:en": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "04-contacts",
+      "20-rented-phones",
+      "24-mail"
+    ],
+    "ms": 2078
+  },
+  "v3:Q020:he": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "04-contacts",
+      "20-rented-phones",
+      "21-sms"
+    ],
+    "ms": 2065
+  },
+  "v3:Q020:en": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "04-contacts",
+      "12-chat-view",
+      "20-rented-phones"
+    ],
+    "ms": 2112
+  },
+  "v3:Q021:he": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "20-rented-phones",
+      "21-sms",
+      "24-mail"
+    ],
+    "ms": 2067
+  },
+  "v3:Q021:en": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "20-rented-phones",
+      "21-sms",
+      "13-executions"
+    ],
+    "ms": 2063
+  },
+  "v3:Q022:he": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "20-rented-phones",
+      "21-sms",
+      "23-unwanted"
+    ],
+    "ms": 2096
+  },
+  "v3:Q022:en": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "20-rented-phones",
+      "24-mail"
+    ],
+    "ms": 1957
+  },
+  "v3:Q023:he": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "25-plans"
+    ],
+    "ms": 1893
+  },
+  "v3:Q023:en": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "01-what-it-does"
+    ],
+    "ms": 2131
+  },
+  "v3:Q024:he": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "08-templates"
+    ],
+    "ms": 1735
+  },
+  "v3:Q024:en": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "12-chat-view"
+    ],
+    "ms": 1961
+  },
+  "v3:Q025:he": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "13-executions"
+    ],
+    "ms": 1904
+  },
+  "v3:Q025:en": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "06-components"
+    ],
+    "ms": 1926
+  },
+  "v3:Q026:he": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "14-settings"
+    ],
+    "ms": 1893
+  },
+  "v3:Q026:en": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "12-chat-view"
+    ],
+    "ms": 2104
+  },
+  "v3:Q027:he": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios"
+    ],
+    "ms": 1620
+  },
+  "v3:Q027:en": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "06-components"
+    ],
+    "ms": 1906
+  },
+  "v3:Q028:he": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "01-what-it-does",
+      "12-chat-view"
+    ],
+    "ms": 2170
+  },
+  "v3:Q028:en": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "13-executions"
+    ],
+    "ms": 1749
+  },
+  "v3:Q029:he": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "12-chat-view"
+    ],
+    "ms": 2102
+  },
+  "v3:Q029:en": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "12-chat-view",
+      "23-unwanted"
+    ],
+    "ms": 2723
+  },
+  "v3:Q030:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "03-phones"
+    ],
+    "ms": 1895
+  },
+  "v3:Q030:en": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "07-playback"
+    ],
+    "ms": 1926
+  },
+  "v3:Q031:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "07-playback",
+      "10-watching-a-call"
+    ],
+    "ms": 2165
+  },
+  "v3:Q031:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 1084
+  },
+  "v3:Q032:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "01-what-it-does",
+      "06-components"
+    ],
+    "ms": 2015
+  },
+  "v3:Q032:en": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "01-what-it-does"
+    ],
+    "ms": 2165
+  },
+  "v3:Q033:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "07-playback"
+    ],
+    "ms": 1768
+  },
+  "v3:Q033:en": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "07-playback",
+      "10-watching-a-call"
+    ],
+    "ms": 2752
+  },
+  "v3:Q034:he": {
+    "ambiguous": true,
+    "parts": [
+      "06-components",
+      "05-scenarios"
+    ],
+    "ms": 1166
+  },
+  "v3:Q034:en": {
+    "ambiguous": true,
+    "parts": [
+      "06-components",
+      "05-scenarios"
+    ],
+    "ms": 1166
+  },
+  "v3:Q035:he": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios"
+    ],
+    "ms": 1470
+  },
+  "v3:Q035:en": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios"
+    ],
+    "ms": 1623
+  },
+  "v3:Q036:he": {
+    "ambiguous": true,
+    "parts": [
+      "06-components",
+      "05-scenarios",
+      "01-what-it-does"
+    ],
+    "ms": 2133
+  },
+  "v3:Q036:en": {
+    "ambiguous": true,
+    "parts": [
+      "06-components",
+      "05-scenarios",
+      "04-contacts"
+    ],
+    "ms": 1890
+  },
+  "v3:Q037:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "04-contacts",
+      "24-mail"
+    ],
+    "ms": 1884
+  },
+  "v3:Q037:en": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "24-mail"
+    ],
+    "ms": 1740
+  },
+  "v3:Q038:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "08-templates"
+    ],
+    "ms": 1742
+  },
+  "v3:Q038:en": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "08-templates"
+    ],
+    "ms": 1737
+  },
+  "v3:Q039:he": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios"
+    ],
+    "ms": 1628
+  },
+  "v3:Q039:en": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "18-api-explorer"
+    ],
+    "ms": 2114
+  },
+  "v3:Q040:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "09-schedules"
+    ],
+    "ms": 2090
+  },
+  "v3:Q040:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 1388
+  },
+  "v3:Q041:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "03-phones"
+    ],
+    "ms": 2062
+  },
+  "v3:Q041:en": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "13-executions"
+    ],
+    "ms": 2060
+  },
+  "v3:Q042:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "07-playback",
+      "08-templates"
+    ],
+    "ms": 2495
+  },
+  "v3:Q042:en": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "04-contacts",
+      "06-components",
+      "23-unwanted"
+    ],
+    "ms": 2517
+  },
+  "v3:Q043:he": {
+    "ambiguous": true,
+    "parts": [
+      "06-components",
+      "05-scenarios",
+      "18-api-explorer"
+    ],
+    "ms": 1793
+  },
+  "v3:Q043:en": {
+    "ambiguous": true,
+    "parts": [
+      "06-components",
+      "05-scenarios",
+      "04-contacts"
+    ],
+    "ms": 1906
+  },
+  "v3:Q044:he": {
+    "ambiguous": true,
+    "parts": [
+      "06-components",
+      "05-scenarios",
+      "01-what-it-does"
+    ],
+    "ms": 2449
+  },
+  "v3:Q044:en": {
+    "ambiguous": true,
+    "parts": [
+      "06-components",
+      "05-scenarios",
+      "13-executions"
+    ],
+    "ms": 2206
+  },
+  "v3:Q045:he": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 1230
+  },
+  "v3:Q045:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 1227
+  },
+  "v3:Q046:he": {
+    "ambiguous": true,
+    "parts": [
+      "07-playback",
+      "01-what-it-does",
+      "05-scenarios"
+    ],
+    "ms": 1996
+  },
+  "v3:Q046:en": {
+    "ambiguous": true,
+    "parts": [
+      "07-playback",
+      "05-scenarios",
+      "10-watching-a-call"
+    ],
+    "ms": 1997
+  },
+  "v3:Q047:he": {
+    "ambiguous": true,
+    "parts": [
+      "07-playback",
+      "01-what-it-does",
+      "14-settings"
+    ],
+    "ms": 1826
+  },
+  "v3:Q047:en": {
+    "ambiguous": true,
+    "parts": [
+      "07-playback",
+      "05-scenarios",
+      "04-contacts"
+    ],
+    "ms": 1450
+  },
+  "v3:Q048:he": {
+    "ambiguous": true,
+    "parts": [
+      "07-playback",
+      "05-scenarios",
+      "11-reading-a-call"
+    ],
+    "ms": 2436
+  },
+  "v3:Q048:en": {
+    "ambiguous": true,
+    "parts": [
+      "07-playback",
+      "05-scenarios",
+      "11-reading-a-call"
+    ],
+    "ms": 2435
+  },
+  "v3:Q049:he": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios"
+    ],
+    "ms": 858
+  },
+  "v3:Q049:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 613
+  },
+  "v3:Q050:he": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios"
+    ],
+    "ms": 1751
+  },
+  "v3:Q050:en": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios"
+    ],
+    "ms": 1752
+  },
+  "v3:Q051:he": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios"
+    ],
+    "ms": 1752
+  },
+  "v3:Q051:en": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios"
+    ],
+    "ms": 1751
+  },
+  "v3:Q052:he": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "18-api-explorer",
+      "19-api-reference"
+    ],
+    "ms": 2549
+  },
+  "v3:Q052:en": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios",
+      "03-phones"
+    ],
+    "ms": 2340
+  },
+  "v3:Q053:he": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios"
+    ],
+    "ms": 1471
+  },
+  "v3:Q053:en": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios",
+      "07-playback"
+    ],
+    "ms": 2052
+  },
+  "v3:Q054:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates"
+    ],
+    "ms": 1911
+  },
+  "v3:Q054:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 1370
+  },
+  "v3:Q055:he": {
+    "ambiguous": true,
+    "parts": [
+      "09-schedules",
+      "01-what-it-does",
+      "05-scenarios"
+    ],
+    "ms": 2615
+  },
+  "v3:Q055:en": {
+    "ambiguous": true,
+    "parts": [
+      "09-schedules",
+      "05-scenarios"
+    ],
+    "ms": 2238
+  },
+  "v3:Q056:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "09-schedules"
+    ],
+    "ms": 1810
+  },
+  "v3:Q056:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 1080
+  },
+  "v3:Q057:he": {
+    "ambiguous": true,
+    "parts": [
+      "09-schedules",
+      "05-scenarios",
+      "04-contacts"
+    ],
+    "ms": 2234
+  },
+  "v3:Q057:en": {
+    "ambiguous": true,
+    "parts": [
+      "09-schedules",
+      "05-scenarios",
+      "10-watching-a-call"
+    ],
+    "ms": 2206
+  },
+  "v3:Q058:he": {
+    "ambiguous": true,
+    "parts": [
+      "09-schedules",
+      "05-scenarios",
+      "13-executions"
+    ],
+    "ms": 1955
+  },
+  "v3:Q058:en": {
+    "ambiguous": true,
+    "parts": [
+      "09-schedules",
+      "05-scenarios"
+    ],
+    "ms": 1509
+  },
+  "v3:Q059:he": {
+    "ambiguous": true,
+    "parts": [
+      "09-schedules",
+      "05-scenarios"
+    ],
+    "ms": 1662
+  },
+  "v3:Q059:en": {
+    "ambiguous": true,
+    "parts": [
+      "09-schedules",
+      "05-scenarios"
+    ],
+    "ms": 1662
+  },
+  "v3:Q060:he": {
+    "ambiguous": true,
+    "parts": [
+      "10-watching-a-call",
+      "12-chat-view",
+      "11-reading-a-call"
+    ],
+    "ms": 2283
+  },
+  "v3:Q060:en": {
+    "ambiguous": true,
+    "parts": [
+      "10-watching-a-call",
+      "11-reading-a-call"
+    ],
+    "ms": 1953
+  },
+  "v3:Q061:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "12-chat-view"
+    ],
+    "ms": 1818
+  },
+  "v3:Q061:en": {
+    "ambiguous": true,
+    "parts": [
+      "10-watching-a-call",
+      "05-scenarios",
+      "06-components"
+    ],
+    "ms": 2001
+  },
+  "v3:Q062:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "10-watching-a-call",
+      "11-reading-a-call"
+    ],
+    "ms": 2396
+  },
+  "v3:Q062:en": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "10-watching-a-call",
+      "11-reading-a-call",
+      "13-executions"
+    ],
+    "ms": 2649
+  },
+  "v3:Q063:he": {
+    "ambiguous": true,
+    "parts": [
+      "10-watching-a-call",
+      "12-chat-view"
+    ],
+    "ms": 1730
+  },
+  "v3:Q063:en": {
+    "ambiguous": true,
+    "parts": [
+      "10-watching-a-call",
+      "13-executions",
+      "05-scenarios"
+    ],
+    "ms": 1846
+  },
+  "v3:Q064:he": {
+    "ambiguous": true,
+    "parts": [
+      "11-reading-a-call",
+      "10-watching-a-call"
+    ],
+    "ms": 1936
+  },
+  "v3:Q064:en": {
+    "ambiguous": true,
+    "parts": [
+      "11-reading-a-call",
+      "10-watching-a-call"
+    ],
+    "ms": 1935
+  },
+  "v3:Q065:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "11-reading-a-call",
+      "10-watching-a-call"
+    ],
+    "ms": 2241
+  },
+  "v3:Q065:en": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "10-watching-a-call",
+      "11-reading-a-call",
+      "08-templates"
+    ],
+    "ms": 2370
+  },
+  "v3:Q066:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "01-what-it-does",
+      "10-watching-a-call",
+      "11-reading-a-call"
+    ],
+    "ms": 2772
+  },
+  "v3:Q066:en": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "10-watching-a-call",
+      "11-reading-a-call"
+    ],
+    "ms": 2549
+  },
+  "v3:Q067:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "03-phones"
+    ],
+    "ms": 1616
+  },
+  "v3:Q067:en": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "03-phones"
+    ],
+    "ms": 1456
+  },
+  "v3:Q068:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "04-contacts",
+      "12-chat-view",
+      "01-what-it-does"
+    ],
+    "ms": 2190
+  },
+  "v3:Q068:en": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "12-chat-view",
+      "11-reading-a-call",
+      "10-watching-a-call"
+    ],
+    "ms": 2433
+  },
+  "v3:Q069:he": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "04-contacts",
+      "12-chat-view"
+    ],
+    "ms": 1794
+  },
+  "v3:Q069:en": {
+    "ambiguous": true,
+    "parts": [
+      "12-chat-view",
+      "04-contacts",
+      "05-scenarios",
+      "10-watching-a-call"
+    ],
+    "ms": 2501
+  },
+  "v3:Q070:he": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios",
+      "12-chat-view"
+    ],
+    "ms": 1814
+  },
+  "v3:Q070:en": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "09-schedules",
+      "13-executions",
+      "10-watching-a-call"
+    ],
+    "ms": 2795
+  },
+  "v3:Q071:he": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios",
+      "12-chat-view"
+    ],
+    "ms": 1970
+  },
+  "v3:Q071:en": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "12-chat-view"
+    ],
+    "ms": 1194
+  },
+  "v3:Q072:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "04-contacts",
+      "12-chat-view"
+    ],
+    "ms": 2413
+  },
+  "v3:Q072:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 773
+  },
+  "v3:Q073:he": {
+    "ambiguous": true,
+    "parts": [
+      "13-executions",
+      "05-scenarios"
+    ],
+    "ms": 1640
+  },
+  "v3:Q073:en": {
+    "ambiguous": true,
+    "parts": [
+      "13-executions",
+      "05-scenarios",
+      "06-components"
+    ],
+    "ms": 2084
+  },
+  "v3:Q074:he": {
+    "ambiguous": true,
+    "parts": [
+      "13-executions",
+      "05-scenarios"
+    ],
+    "ms": 1640
+  },
+  "v3:Q074:en": {
+    "ambiguous": true,
+    "parts": [
+      "13-executions",
+      "05-scenarios",
+      "06-components"
+    ],
+    "ms": 2240
+  },
+  "v3:Q075:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "13-executions"
+    ],
+    "ms": 1640
+  },
+  "v3:Q075:en": {
+    "ambiguous": true,
+    "parts": [
+      "13-executions",
+      "05-scenarios"
+    ],
+    "ms": 1484
+  },
+  "v3:Q076:he": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "04-contacts",
+      "05-scenarios"
+    ],
+    "ms": 1926
+  },
+  "v3:Q076:en": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "13-executions"
+    ],
+    "ms": 1774
+  },
+  "v3:Q077:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "09-schedules",
+      "13-executions"
+    ],
+    "ms": 1948
+  },
+  "v3:Q077:en": {
+    "ambiguous": true,
+    "parts": [
+      "13-executions",
+      "05-scenarios",
+      "09-schedules"
+    ],
+    "ms": 1948
+  },
+  "v3:Q078:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "10-watching-a-call",
+      "11-reading-a-call",
+      "13-executions"
+    ],
+    "ms": 2860
+  },
+  "v3:Q078:en": {
+    "ambiguous": true,
+    "parts": [
+      "13-executions",
+      "11-reading-a-call",
+      "10-watching-a-call"
+    ],
+    "ms": 2416
+  },
+  "v3:Q079:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "07-playback",
+      "13-executions"
+    ],
+    "ms": 1923
+  },
+  "v3:Q079:en": {
+    "ambiguous": true,
+    "parts": [
+      "13-executions",
+      "05-scenarios",
+      "07-playback"
+    ],
+    "ms": 1772
+  },
+  "v3:Q080:he": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "04-contacts",
+      "23-unwanted"
+    ],
+    "ms": 1620
+  },
+  "v3:Q080:en": {
+    "ambiguous": true,
+    "parts": [
+      "02-signing-in",
+      "14-settings",
+      "03-phones",
+      "23-unwanted"
+    ],
+    "ms": 2101
+  },
+  "v3:Q081:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "03-phones"
+    ],
+    "ms": 1928
+  },
+  "v3:Q081:en": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "14-settings",
+      "23-unwanted"
+    ],
+    "ms": 1928
+  },
+  "v3:Q082:he": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios",
+      "25-plans"
+    ],
+    "ms": 1932
+  },
+  "v3:Q082:en": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "14-settings",
+      "05-scenarios"
+    ],
+    "ms": 1777
+  },
+  "v3:Q083:he": {
+    "ambiguous": true,
+    "parts": [
+      "14-settings",
+      "24-mail"
+    ],
+    "ms": 1461
+  },
+  "v3:Q083:en": {
+    "ambiguous": true,
+    "parts": [
+      "14-settings",
+      "24-mail"
+    ],
+    "ms": 1463
+  },
+  "v3:Q084:he": {
+    "ambiguous": true,
+    "parts": [
+      "14-settings",
+      "05-scenarios",
+      "10-watching-a-call"
+    ],
+    "ms": 1991
+  },
+  "v3:Q084:en": {
+    "ambiguous": true,
+    "parts": [
+      "14-settings",
+      "02-signing-in",
+      "18-api-explorer",
+      "22-languages"
+    ],
+    "ms": 2258
+  },
+  "v3:Q085:he": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "23-unwanted",
+      "24-mail"
+    ],
+    "ms": 1748
+  },
+  "v3:Q085:en": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "23-unwanted",
+      "20-rented-phones",
+      "21-sms"
+    ],
+    "ms": 2433
+  },
+  "v3:Q086:he": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "04-contacts",
+      "10-watching-a-call",
+      "11-reading-a-call"
+    ],
+    "ms": 2523
+  },
+  "v3:Q086:en": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "20-rented-phones",
+      "24-mail"
+    ],
+    "ms": 1638
+  },
+  "v3:Q087:he": {
+    "ambiguous": true,
+    "parts": [
+      "01-what-it-does",
+      "02-signing-in",
+      "14-settings",
+      "05-scenarios"
+    ],
+    "ms": 2475
+  },
+  "v3:Q087:en": {
+    "ambiguous": true,
+    "parts": [
+      "02-signing-in",
+      "05-scenarios",
+      "14-settings",
+      "25-plans"
+    ],
+    "ms": 2230
+  },
+  "v3:Q088:he": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "03-phones"
+    ],
+    "ms": 1774
+  },
+  "v3:Q088:en": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "12-chat-view"
+    ],
+    "ms": 1976
+  },
+  "v3:Q089:he": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "12-chat-view"
+    ],
+    "ms": 1976
+  },
+  "v3:Q089:en": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "10-watching-a-call",
+      "11-reading-a-call"
+    ],
+    "ms": 2238
+  },
+  "v3:Q090:he": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "13-executions",
+      "20-rented-phones",
+      "21-sms"
+    ],
+    "ms": 2264
+  },
+  "v3:Q090:en": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "12-chat-view",
+      "20-rented-phones",
+      "21-sms"
+    ],
+    "ms": 2328
+  },
+  "v3:Q091:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "11-reading-a-call",
+      "10-watching-a-call",
+      "12-chat-view"
+    ],
+    "ms": 2444
+  },
+  "v3:Q091:en": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "10-watching-a-call",
+      "11-reading-a-call",
+      "04-contacts"
+    ],
+    "ms": 2395
+  },
+  "v3:Q092:he": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios"
+    ],
+    "ms": 1174
+  },
+  "v3:Q092:en": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "04-contacts"
+    ],
+    "ms": 1619
+  },
+  "v3:Q093:he": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios",
+      "12-chat-view"
+    ],
+    "ms": 1975
+  },
+  "v3:Q093:en": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios",
+      "11-reading-a-call"
+    ],
+    "ms": 2176
+  },
+  "v3:Q094:he": {
+    "ambiguous": true,
+    "parts": [
+      "06-components",
+      "05-scenarios",
+      "18-api-explorer"
+    ],
+    "ms": 1980
+  },
+  "v3:Q094:en": {
+    "ambiguous": true,
+    "parts": [
+      "06-components",
+      "05-scenarios",
+      "13-executions"
+    ],
+    "ms": 1780
+  },
+  "v3:Q095:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "01-what-it-does",
+      "08-templates"
+    ],
+    "ms": 2175
+  },
+  "v3:Q095:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 933
+  },
+  "v3:Q096:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "09-schedules"
+    ],
+    "ms": 2111
+  },
+  "v3:Q096:en": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "13-executions",
+      "25-plans"
+    ],
+    "ms": 2527
+  },
+  "v3:Q097:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "13-executions"
+    ],
+    "ms": 1933
+  },
+  "v3:Q097:en": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "07-playback",
+      "13-executions",
+      "06-components"
+    ],
+    "ms": 2519
+  },
+  "v3:Q098:he": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios"
+    ],
+    "ms": 1639
+  },
+  "v3:Q098:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 780
+  },
+  "v3:Q099:he": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios"
+    ],
+    "ms": 1781
+  },
+  "v3:Q099:en": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios"
+    ],
+    "ms": 1788
+  },
+  "v3:Q100:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "13-executions",
+      "25-plans"
+    ],
+    "ms": 2203
+  },
+  "v3:Q100:en": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "07-playback",
+      "13-executions",
+      "14-settings"
+    ],
+    "ms": 2053
+  },
+  "v3:Q101:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "13-executions",
+      "10-watching-a-call"
+    ],
+    "ms": 2186
+  },
+  "v3:Q101:en": {
+    "ambiguous": true,
+    "parts": [
+      "13-executions",
+      "05-scenarios",
+      "10-watching-a-call",
+      "11-reading-a-call"
+    ],
+    "ms": 2870
+  },
+  "v3:Q102:he": {
+    "ambiguous": true,
+    "parts": [
+      "09-schedules",
+      "05-scenarios",
+      "13-executions"
+    ],
+    "ms": 2096
+  },
+  "v3:Q102:en": {
+    "ambiguous": true,
+    "parts": [
+      "09-schedules",
+      "05-scenarios"
+    ],
+    "ms": 1197
+  },
+  "v3:Q103:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "01-what-it-does"
+    ],
+    "ms": 2177
+  },
+  "v3:Q103:en": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "07-playback"
+    ],
+    "ms": 1776
+  },
+  "v3:Q104:he": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 1091
+  },
+  "v3:Q104:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 1092
+  },
+  "v3:Q105:he": {
+    "ambiguous": true,
+    "parts": [
+      "18-api-explorer",
+      "19-api-reference"
+    ],
+    "ms": 2323
+  },
+  "v3:Q105:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 943
+  },
+  "v3:Q106:he": {
+    "ambiguous": true,
+    "parts": [
+      "18-api-explorer",
+      "19-api-reference"
+    ],
+    "ms": 2011
+  },
+  "v3:Q106:en": {
+    "ambiguous": true,
+    "parts": [
+      "18-api-explorer",
+      "19-api-reference"
+    ],
+    "ms": 1855
+  },
+  "v3:Q107:he": {
+    "ambiguous": true,
+    "parts": [
+      "18-api-explorer",
+      "19-api-reference",
+      "05-scenarios"
+    ],
+    "ms": 2323
+  },
+  "v3:Q107:en": {
+    "ambiguous": true,
+    "parts": [
+      "18-api-explorer",
+      "19-api-reference",
+      "05-scenarios"
+    ],
+    "ms": 2171
+  },
+  "v3:Q108:he": {
+    "ambiguous": true,
+    "parts": [
+      "18-api-explorer",
+      "19-api-reference"
+    ],
+    "ms": 1853
+  },
+  "v3:Q108:en": {
+    "ambiguous": true,
+    "parts": [
+      "18-api-explorer",
+      "19-api-reference",
+      "05-scenarios"
+    ],
+    "ms": 2167
+  },
+  "v3:Q109:he": {
+    "ambiguous": true,
+    "parts": [
+      "18-api-explorer",
+      "19-api-reference",
+      "01-what-it-does"
+    ],
+    "ms": 2539
+  },
+  "v3:Q109:en": {
+    "ambiguous": true,
+    "parts": [
+      "18-api-explorer",
+      "19-api-reference"
+    ],
+    "ms": 1709
+  },
+  "v3:Q110:he": {
+    "ambiguous": true,
+    "parts": [
+      "18-api-explorer",
+      "19-api-reference",
+      "03-phones"
+    ],
+    "ms": 2164
+  },
+  "v3:Q110:en": {
+    "ambiguous": true,
+    "parts": [
+      "18-api-explorer",
+      "19-api-reference",
+      "03-phones",
+      "04-contacts"
+    ],
+    "ms": 2766
+  },
+  "v3:Q111:he": {
+    "ambiguous": true,
+    "parts": [
+      "18-api-explorer",
+      "19-api-reference"
+    ],
+    "ms": 2031
+  },
+  "v3:Q111:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 1092
+  },
+  "v3:Q112:he": {
+    "ambiguous": true,
+    "parts": [
+      "18-api-explorer",
+      "19-api-reference",
+      "21-sms"
+    ],
+    "ms": 2628
+  },
+  "v3:Q112:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 1094
+  },
+  "v3:Q113:he": {
+    "ambiguous": true,
+    "parts": [
+      "19-api-reference",
+      "03-phones",
+      "04-contacts"
+    ],
+    "ms": 2122
+  },
+  "v3:Q113:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 1095
+  },
+  "v3:Q114:he": {
+    "ambiguous": true,
+    "parts": [
+      "18-api-explorer",
+      "19-api-reference",
+      "01-what-it-does"
+    ],
+    "ms": 2545
+  },
+  "v3:Q114:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 937
+  },
+  "v3:Q115:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "18-api-explorer",
+      "19-api-reference"
+    ],
+    "ms": 2321
+  },
+  "v3:Q115:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 936
+  },
+  "v3:Q116:he": {
+    "ambiguous": true,
+    "parts": [
+      "18-api-explorer",
+      "19-api-reference",
+      "09-schedules"
+    ],
+    "ms": 2320
+  },
+  "v3:Q116:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 1074
+  },
+  "v3:Q117:he": {
+    "ambiguous": true,
+    "parts": [
+      "20-rented-phones",
+      "21-sms",
+      "24-mail",
+      "25-plans"
+    ],
+    "ms": 2407
+  },
+  "v3:Q117:en": {
+    "ambiguous": true,
+    "parts": [
+      "20-rented-phones",
+      "21-sms",
+      "24-mail",
+      "25-plans"
+    ],
+    "ms": 2428
+  },
+  "v3:Q118:he": {
+    "ambiguous": true,
+    "parts": [
+      "20-rented-phones",
+      "21-sms",
+      "24-mail"
+    ],
+    "ms": 1982
+  },
+  "v3:Q118:en": {
+    "ambiguous": true,
+    "parts": [
+      "20-rented-phones",
+      "21-sms",
+      "24-mail",
+      "25-plans"
+    ],
+    "ms": 2407
+  },
+  "v3:Q119:he": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "20-rented-phones",
+      "21-sms"
+    ],
+    "ms": 1827
+  },
+  "v3:Q119:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 777
+  },
+  "v3:Q120:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "11-reading-a-call",
+      "14-settings",
+      "25-plans"
+    ],
+    "ms": 2449
+  },
+  "v3:Q120:en": {
+    "ambiguous": true,
+    "parts": [
+      "20-rented-phones",
+      "25-plans"
+    ],
+    "ms": 1699
+  },
+  "v3:Q121:he": {
+    "ambiguous": true,
+    "parts": [
+      "25-plans",
+      "21-sms",
+      "14-settings"
+    ],
+    "ms": 1741
+  },
+  "v3:Q121:en": {
+    "ambiguous": true,
+    "parts": [
+      "20-rented-phones",
+      "21-sms",
+      "25-plans",
+      "14-settings"
+    ],
+    "ms": 2706
+  },
+  "v3:Q122:he": {
+    "ambiguous": true,
+    "parts": [
+      "20-rented-phones",
+      "25-plans",
+      "21-sms"
+    ],
+    "ms": 1960
+  },
+  "v3:Q122:en": {
+    "ambiguous": true,
+    "parts": [
+      "20-rented-phones",
+      "25-plans"
+    ],
+    "ms": 1516
+  },
+  "v3:Q123:he": {
+    "ambiguous": true,
+    "parts": [
+      "21-sms",
+      "20-rented-phones"
+    ],
+    "ms": 1517
+  },
+  "v3:Q123:en": {
+    "ambiguous": true,
+    "parts": [
+      "20-rented-phones",
+      "21-sms"
+    ],
+    "ms": 1515
+  },
+  "v3:Q124:he": {
+    "ambiguous": true,
+    "parts": [
+      "21-sms",
+      "10-watching-a-call",
+      "11-reading-a-call"
+    ],
+    "ms": 2069
+  },
+  "v3:Q124:en": {
+    "ambiguous": true,
+    "parts": [
+      "21-sms",
+      "11-reading-a-call",
+      "10-watching-a-call",
+      "12-chat-view"
+    ],
+    "ms": 3036
+  },
+  "v3:Q125:he": {
+    "ambiguous": true,
+    "parts": [
+      "21-sms",
+      "22-languages",
+      "23-unwanted"
+    ],
+    "ms": 1917
+  },
+  "v3:Q125:en": {
+    "ambiguous": true,
+    "parts": [
+      "21-sms",
+      "11-reading-a-call",
+      "12-chat-view"
+    ],
+    "ms": 2502
+  },
+  "v3:Q126:he": {
+    "ambiguous": true,
+    "parts": [
+      "21-sms",
+      "23-unwanted",
+      "14-settings"
+    ],
+    "ms": 1923
+  },
+  "v3:Q126:en": {
+    "ambiguous": true,
+    "parts": [
+      "21-sms",
+      "14-settings",
+      "23-unwanted"
+    ],
+    "ms": 2072
+  },
+  "v3:Q127:he": {
+    "ambiguous": true,
+    "parts": [
+      "22-languages",
+      "14-settings"
+    ],
+    "ms": 1450
+  },
+  "v3:Q127:en": {
+    "ambiguous": true,
+    "parts": [
+      "22-languages",
+      "14-settings"
+    ],
+    "ms": 1151
+  },
+  "v3:Q128:he": {
+    "ambiguous": true,
+    "parts": [
+      "22-languages",
+      "14-settings"
+    ],
+    "ms": 1783
+  },
+  "v3:Q128:en": {
+    "ambiguous": true,
+    "parts": [
+      "22-languages",
+      "14-settings"
+    ],
+    "ms": 1783
+  },
+  "v3:Q129:he": {
+    "ambiguous": true,
+    "parts": [
+      "22-languages",
+      "23-unwanted"
+    ],
+    "ms": 1957
+  },
+  "v3:Q129:en": {
+    "ambiguous": true,
+    "parts": [
+      "22-languages",
+      "03-phones",
+      "20-rented-phones",
+      "21-sms"
+    ],
+    "ms": 2724
+  },
+  "v3:Q130:he": {
+    "ambiguous": true,
+    "parts": [
+      "22-languages",
+      "05-scenarios",
+      "08-templates"
+    ],
+    "ms": 1932
+  },
+  "v3:Q130:en": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "22-languages"
+    ],
+    "ms": 1783
+  },
+  "v3:Q131:he": {
+    "ambiguous": true,
+    "parts": [
+      "23-unwanted",
+      "04-contacts"
+    ],
+    "ms": 1331
+  },
+  "v3:Q131:en": {
+    "ambiguous": true,
+    "parts": [
+      "23-unwanted",
+      "04-contacts"
+    ],
+    "ms": 1328
+  },
+  "v3:Q132:he": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios",
+      "23-unwanted"
+    ],
+    "ms": 1940
+  },
+  "v3:Q132:en": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "23-unwanted",
+      "05-scenarios"
+    ],
+    "ms": 1939
+  },
+  "v3:Q133:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "23-unwanted"
+    ],
+    "ms": 2099
+  },
+  "v3:Q133:en": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "23-unwanted",
+      "05-scenarios"
+    ],
+    "ms": 2121
+  },
+  "v3:Q134:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "23-unwanted"
+    ],
+    "ms": 2098
+  },
+  "v3:Q134:en": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "23-unwanted",
+      "25-plans"
+    ],
+    "ms": 2540
+  },
+  "v3:Q135:he": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 1070
+  },
+  "v3:Q135:en": {
+    "ambiguous": true,
+    "parts": [
+      "23-unwanted",
+      "05-scenarios",
+      "10-watching-a-call"
+    ],
+    "ms": 2041
+  },
+  "v3:Q136:he": {
+    "ambiguous": true,
+    "parts": [
+      "24-mail",
+      "03-phones",
+      "20-rented-phones"
+    ],
+    "ms": 1979
+  },
+  "v3:Q136:en": {
+    "ambiguous": true,
+    "parts": [
+      "24-mail",
+      "20-rented-phones",
+      "21-sms"
+    ],
+    "ms": 1983
+  },
+  "v3:Q137:he": {
+    "ambiguous": true,
+    "parts": [
+      "24-mail",
+      "03-phones",
+      "25-plans"
+    ],
+    "ms": 1760
+  },
+  "v3:Q137:en": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "24-mail",
+      "03-phones"
+    ],
+    "ms": 1740
+  },
+  "v3:Q138:he": {
+    "ambiguous": true,
+    "parts": [
+      "24-mail",
+      "11-reading-a-call",
+      "10-watching-a-call"
+    ],
+    "ms": 2231
+  },
+  "v3:Q138:en": {
+    "ambiguous": true,
+    "parts": [
+      "24-mail",
+      "10-watching-a-call",
+      "11-reading-a-call"
+    ],
+    "ms": 2231
+  },
+  "v3:Q139:he": {
+    "ambiguous": true,
+    "parts": [
+      "24-mail",
+      "01-what-it-does",
+      "11-reading-a-call"
+    ],
+    "ms": 2234
+  },
+  "v3:Q139:en": {
+    "ambiguous": true,
+    "parts": [
+      "24-mail",
+      "01-what-it-does",
+      "25-plans"
+    ],
+    "ms": 1990
+  },
+  "v3:Q140:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "24-mail"
+    ],
+    "ms": 1763
+  },
+  "v3:Q140:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 918
+  },
+  "v3:Q141:he": {
+    "ambiguous": true,
+    "parts": [
+      "24-mail",
+      "25-plans",
+      "20-rented-phones"
+    ],
+    "ms": 2262
+  },
+  "v3:Q141:en": {
+    "ambiguous": true,
+    "parts": [
+      "20-rented-phones",
+      "24-mail",
+      "25-plans"
+    ],
+    "ms": 1975
+  },
+  "v3:Q142:he": {
+    "ambiguous": true,
+    "parts": [
+      "25-plans",
+      "05-scenarios",
+      "13-executions"
+    ],
+    "ms": 2065
+  },
+  "v3:Q142:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 1086
+  },
+  "v3:Q143:he": {
+    "ambiguous": true,
+    "parts": [
+      "25-plans",
+      "20-rented-phones",
+      "21-sms"
+    ],
+    "ms": 2107
+  },
+  "v3:Q143:en": {
+    "ambiguous": true,
+    "parts": [
+      "20-rented-phones",
+      "25-plans",
+      "21-sms"
+    ],
+    "ms": 1970
+  },
+  "v3:Q144:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "09-schedules",
+      "25-plans",
+      "23-unwanted"
+    ],
+    "ms": 2574
+  },
+  "v3:Q144:en": {
+    "ambiguous": true,
+    "parts": [
+      "25-plans",
+      "01-what-it-does",
+      "14-settings"
+    ],
+    "ms": 1975
+  },
+  "v3:Q145:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "09-schedules",
+      "03-phones"
+    ],
+    "ms": 1626
+  },
+  "v3:Q145:en": {
+    "ambiguous": true,
+    "parts": [
+      "25-plans",
+      "14-settings",
+      "02-signing-in"
+    ],
+    "ms": 1776
+  },
+  "v3:Q146:he": {
+    "ambiguous": true,
+    "parts": [
+      "25-plans",
+      "02-signing-in",
+      "14-settings"
+    ],
+    "ms": 1776
+  },
+  "v3:Q146:en": {
+    "ambiguous": true,
+    "parts": [
+      "25-plans",
+      "02-signing-in",
+      "14-settings"
+    ],
+    "ms": 1945
+  },
+  "v3:Q147:he": {
+    "ambiguous": true,
+    "parts": [
+      "07-playback",
+      "05-scenarios"
+    ],
+    "ms": 1792
+  },
+  "v3:Q147:en": {
+    "ambiguous": true,
+    "parts": [
+      "07-playback",
+      "05-scenarios",
+      "10-watching-a-call"
+    ],
+    "ms": 2335
+  },
+  "v3:Q148:he": {
+    "ambiguous": true,
+    "parts": [
+      "20-rented-phones",
+      "21-sms",
+      "25-plans"
+    ],
+    "ms": 2289
+  },
+  "v3:Q148:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 1237
+  },
+  "v3:Q149:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "11-reading-a-call",
+      "10-watching-a-call"
+    ],
+    "ms": 2570
+  },
+  "v3:Q149:en": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "11-reading-a-call",
+      "10-watching-a-call",
+      "04-contacts"
+    ],
+    "ms": 2866
+  },
+  "v3:Q150:he": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "07-playback",
+      "01-what-it-does"
+    ],
+    "ms": 2164
+  },
+  "v3:Q150:en": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 779
+  },
+  "fresh_he30:HE001": {
+    "ambiguous": true,
+    "parts": [
+      "07-playback",
+      "05-scenarios",
+      "04-contacts"
+    ],
+    "ms": 1784
+  },
+  "fresh_he30:HE002": {
+    "ambiguous": true,
+    "parts": [
+      "09-schedules",
+      "14-settings",
+      "10-watching-a-call"
+    ],
+    "ms": 2188
+  },
+  "fresh_he30:HE003": {
+    "ambiguous": true,
+    "parts": [
+      "09-schedules",
+      "05-scenarios",
+      "04-contacts"
+    ],
+    "ms": 1965
+  },
+  "fresh_he30:HE004": {
+    "ambiguous": true,
+    "parts": [
+      "09-schedules",
+      "07-playback",
+      "05-scenarios"
+    ],
+    "ms": 1983
+  },
+  "fresh_he30:HE005": {
+    "ambiguous": true,
+    "parts": [
+      "07-playback",
+      "05-scenarios",
+      "10-watching-a-call"
+    ],
+    "ms": 2204
+  },
+  "fresh_he30:HE006": {
+    "ambiguous": true,
+    "parts": [
+      "09-schedules",
+      "03-phones",
+      "04-contacts",
+      "10-watching-a-call"
+    ],
+    "ms": 2333
+  },
+  "fresh_he30:HE007": {
+    "ambiguous": true,
+    "parts": [
+      "10-watching-a-call",
+      "12-chat-view"
+    ],
+    "ms": 1772
+  },
+  "fresh_he30:HE008": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "11-reading-a-call",
+      "03-phones"
+    ],
+    "ms": 1880
+  },
+  "fresh_he30:HE009": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "10-watching-a-call",
+      "11-reading-a-call"
+    ],
+    "ms": 2575
+  },
+  "fresh_he30:HE010": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "07-playback",
+      "11-reading-a-call"
+    ],
+    "ms": 1883
+  },
+  "fresh_he30:HE011": {
+    "ambiguous": true,
+    "parts": [
+      "11-reading-a-call",
+      "05-scenarios",
+      "08-templates"
+    ],
+    "ms": 1885
+  },
+  "fresh_he30:HE012": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "11-reading-a-call",
+      "13-executions"
+    ],
+    "ms": 2029
+  },
+  "fresh_he30:HE013": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "03-phones"
+    ],
+    "ms": 1784
+  },
+  "fresh_he30:HE014": {
+    "ambiguous": true,
+    "parts": [
+      "18-api-explorer",
+      "19-api-reference",
+      "05-scenarios"
+    ],
+    "ms": 2034
+  },
+  "fresh_he30:HE015": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios",
+      "12-chat-view"
+    ],
+    "ms": 1990
+  },
+  "fresh_he30:HE016": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "12-chat-view",
+      "04-contacts"
+    ],
+    "ms": 1990
+  },
+  "fresh_he30:HE017": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "11-reading-a-call",
+      "13-executions",
+      "25-plans"
+    ],
+    "ms": 2168
+  },
+  "fresh_he30:HE018": {
+    "ambiguous": true,
+    "parts": [
+      "14-settings",
+      "22-languages",
+      "05-scenarios"
+    ],
+    "ms": 1803
+  },
+  "fresh_he30:HE019": {
+    "ambiguous": true,
+    "parts": [
+      "02-signing-in",
+      "14-settings",
+      "25-plans"
+    ],
+    "ms": 1824
+  },
+  "fresh_he30:HE020": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "23-unwanted",
+      "21-sms"
+    ],
+    "ms": 1955
+  },
+  "fresh_he30:HE021": {
+    "ambiguous": true,
+    "parts": [
+      "14-settings",
+      "05-scenarios",
+      "13-executions"
+    ],
+    "ms": 1957
+  },
+  "fresh_he30:HE022": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "14-settings",
+      "22-languages"
+    ],
+    "ms": 1934
+  },
+  "fresh_he30:HE023": {
+    "ambiguous": true,
+    "parts": [
+      "18-api-explorer",
+      "19-api-reference"
+    ],
+    "ms": 1889
+  },
+  "fresh_he30:HE024": {
+    "ambiguous": true,
+    "parts": [
+      "18-api-explorer",
+      "19-api-reference",
+      "05-scenarios"
+    ],
+    "ms": 2201
+  },
+  "fresh_he30:HE025": {
+    "ambiguous": true,
+    "parts": [
+      "25-plans",
+      "01-what-it-does"
+    ],
+    "ms": 1888
+  },
+  "fresh_he30:HE026": {
+    "ambiguous": true,
+    "parts": [
+      "09-schedules",
+      "05-scenarios",
+      "14-settings",
+      "25-plans"
+    ],
+    "ms": 2423
+  },
+  "fresh_he30:HE027": {
+    "ambiguous": true,
+    "parts": [
+      "01-what-it-does",
+      "14-settings",
+      "18-api-explorer"
+    ],
+    "ms": 2219
+  },
+  "fresh_he30:HE028": {
+    "ambiguous": true,
+    "parts": [
+      "25-plans",
+      "14-settings",
+      "22-languages"
+    ],
+    "ms": 1613
+  },
+  "fresh_he30:HE029": {
+    "ambiguous": true,
+    "parts": [
+      "01-what-it-does",
+      "11-reading-a-call",
+      "14-settings",
+      "25-plans"
+    ],
+    "ms": 2557
+  },
+  "fresh_he30:HE030": {
+    "ambiguous": true,
+    "parts": [
+      "25-plans",
+      "01-what-it-does"
+    ],
+    "ms": 1408
+  },
+  "fresh_en30:H001": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "20-rented-phones",
+      "21-sms"
+    ],
+    "ms": 1853
+  },
+  "fresh_en30:H002": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "05-scenarios",
+      "13-executions"
+    ],
+    "ms": 2229
+  },
+  "fresh_en30:H003": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "11-reading-a-call",
+      "10-watching-a-call"
+    ],
+    "ms": 2388
+  },
+  "fresh_en30:H004": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 942
+  },
+  "fresh_en30:H005": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 938
+  },
+  "fresh_en30:H006": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "14-settings"
+    ],
+    "ms": 2220
+  },
+  "fresh_en30:H007": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "07-playback"
+    ],
+    "ms": 2216
+  },
+  "fresh_en30:H008": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "11-reading-a-call"
+    ],
+    "ms": 2470
+  },
+  "fresh_en30:H009": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "18-api-explorer",
+      "19-api-reference",
+      "05-scenarios"
+    ],
+    "ms": 2758
+  },
+  "fresh_en30:H010": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "18-api-explorer",
+      "19-api-reference"
+    ],
+    "ms": 2767
+  },
+  "fresh_en30:H011": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 1071
+  },
+  "fresh_en30:H012": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios",
+      "03-phones",
+      "04-contacts"
+    ],
+    "ms": 2053
+  },
+  "fresh_en30:H013": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 947
+  },
+  "fresh_en30:H014": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 947
+  },
+  "fresh_en30:H015": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "04-contacts",
+      "13-executions"
+    ],
+    "ms": 1892
+  },
+  "fresh_en30:H016": {
+    "ambiguous": true,
+    "parts": [
+      "19-api-reference",
+      "18-api-explorer",
+      "05-scenarios",
+      "11-reading-a-call"
+    ],
+    "ms": 2694
+  },
+  "fresh_en30:H017": {
+    "ambiguous": true,
+    "parts": [
+      "04-contacts",
+      "05-scenarios",
+      "12-chat-view",
+      "18-api-explorer"
+    ],
+    "ms": 2785
+  },
+  "fresh_en30:H018": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "03-phones",
+      "13-executions"
+    ],
+    "ms": 1929
+  },
+  "fresh_en30:H019": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios",
+      "13-executions"
+    ],
+    "ms": 1769
+  },
+  "fresh_en30:H020": {
+    "ambiguous": false,
+    "parts": [],
+    "ms": 942
+  },
+  "fresh_en30:H021": {
+    "ambiguous": true,
+    "parts": [
+      "22-languages",
+      "05-scenarios",
+      "10-watching-a-call"
+    ],
+    "ms": 2352
+  },
+  "fresh_en30:H022": {
+    "ambiguous": true,
+    "parts": [
+      "22-languages",
+      "02-signing-in"
+    ],
+    "ms": 1831
+  },
+  "fresh_en30:H023": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "24-mail"
+    ],
+    "ms": 1945
+  },
+  "fresh_en30:H024": {
+    "ambiguous": true,
+    "parts": [
+      "24-mail",
+      "05-scenarios",
+      "04-contacts"
+    ],
+    "ms": 1945
+  },
+  "fresh_en30:H025": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "20-rented-phones",
+      "25-plans"
+    ],
+    "ms": 2166
+  },
+  "fresh_en30:H026": {
+    "ambiguous": true,
+    "parts": [
+      "25-plans",
+      "05-scenarios"
+    ],
+    "ms": 1654
+  },
+  "fresh_en30:H027": {
+    "ambiguous": true,
+    "parts": [
+      "25-plans",
+      "05-scenarios",
+      "13-executions"
+    ],
+    "ms": 1942
+  },
+  "fresh_en30:H028": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "07-playback"
+    ],
+    "ms": 1938
+  },
+  "fresh_en30:H029": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "06-components",
+      "08-templates"
+    ],
+    "ms": 1936
+  },
+  "fresh_en30:H030": {
+    "ambiguous": true,
+    "parts": [
+      "08-templates",
+      "05-scenarios",
+      "01-what-it-does"
+    ],
+    "ms": 2021
+  },
+  "amb:A01": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "03-phones"
+    ],
+    "ms": 1777
+  },
+  "amb:A02": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "10-watching-a-call",
+      "11-reading-a-call",
+      "13-executions"
+    ],
+    "ms": 2393
+  },
+  "amb:A03": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "13-executions"
+    ],
+    "ms": 1775
+  },
+  "amb:A04": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "02-signing-in",
+      "08-templates",
+      "12-chat-view"
+    ],
+    "ms": 2305
+  },
+  "amb:A05": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "13-executions",
+      "25-plans"
+    ],
+    "ms": 1908
+  },
+  "amb:A06": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "13-executions",
+      "14-settings"
+    ],
+    "ms": 1905
+  },
+  "amb:A07": {
+    "ambiguous": true,
+    "parts": [
+      "01-what-it-does",
+      "05-scenarios",
+      "07-playback",
+      "10-watching-a-call"
+    ],
+    "ms": 2379
+  },
+  "amb:A08": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "06-components",
+      "03-phones"
+    ],
+    "ms": 2049
+  },
+  "amb:E01": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "04-contacts",
+      "08-templates"
+    ],
+    "ms": 1759
+  },
+  "amb:E02": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "03-phones",
+      "13-executions"
+    ],
+    "ms": 2033
+  },
+  "amb:E03": {
+    "ambiguous": true,
+    "parts": [
+      "01-what-it-does",
+      "05-scenarios",
+      "10-watching-a-call",
+      "13-executions"
+    ],
+    "ms": 2366
+  },
+  "amb:E04": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "07-playback",
+      "10-watching-a-call",
+      "13-executions"
+    ],
+    "ms": 2275
+  },
+  "amb:A10": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "13-executions",
+      "25-plans"
+    ],
+    "ms": 1900
+  },
+  "amb:A11": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "07-playback",
+      "13-executions"
+    ],
+    "ms": 1610
+  },
+  "amb:A12": {
+    "ambiguous": true,
+    "parts": [
+      "01-what-it-does",
+      "05-scenarios",
+      "10-watching-a-call",
+      "11-reading-a-call"
+    ],
+    "ms": 2456
+  },
+  "amb:A13": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "04-contacts",
+      "12-chat-view",
+      "23-unwanted"
+    ],
+    "ms": 1942
+  },
+  "amb:A14": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "10-watching-a-call",
+      "11-reading-a-call",
+      "13-executions"
+    ],
+    "ms": 2385
+  },
+  "amb:A15": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "23-unwanted"
+    ],
+    "ms": 1473
+  },
+  "amb:A16": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "04-contacts",
+      "10-watching-a-call",
+      "11-reading-a-call"
+    ],
+    "ms": 1876
+  },
+  "amb:A17": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "01-what-it-does"
+    ],
+    "ms": 1546
+  },
+  "amb:E05": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "08-templates",
+      "13-executions",
+      "09-schedules"
+    ],
+    "ms": 1604
+  },
+  "amb:E06": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "02-signing-in",
+      "18-api-explorer",
+      "13-executions"
+    ],
+    "ms": 1637
+  },
+  "amb:E07": {
+    "ambiguous": true,
+    "parts": [
+      "03-phones",
+      "04-contacts",
+      "05-scenarios",
+      "20-rented-phones"
+    ],
+    "ms": 1141
+  },
+  "amb:E08": {
+    "ambiguous": true,
+    "parts": [
+      "05-scenarios",
+      "07-playback",
+      "11-reading-a-call",
+      "13-executions"
+    ],
+    "ms": 1129
+  }
+}

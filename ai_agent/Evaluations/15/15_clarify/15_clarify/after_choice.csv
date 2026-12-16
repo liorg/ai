@@ -1,0 +1,109 @@
+﻿split,q,בחירה,הוצע,type,פרק במקורות,פעולה,פעולות,שפה,ms,תשובה
+dev,איך מוסיפים חדש?,05 Scenario,True,answer,True,True,new-scenario,True,5024.0,"כדי להוסיף חדש, יש ללחוץ על **+ New** בלשונית התרחישים [S3]. אם בחרתם ב""כל הטלפונים"", יש לבחור את הטלפון תחילה [S3]."
+dev,איך מוסיפים חדש?,04 Bot (agent),True,answer,True,True,add-contact,True,4295.0,"כדי להוסיף חדש, יש ללחוץ על לשונית 👥 Bots (Agents) לאחר לחיצה על טלפון בסרגל העליון → לחיצה על טלפון. כתובת ה-URL היא `grossman.bot/phones/<phone>/contacts`. כדי לפתוח את האשף, יש להשתמש בכתובת `…/con"
+dev,איך מוסיפים חדש?,09,False,,,,,,,
+dev,איך מוסיפים חדש?,08 Template,True,answer,True,True,new-template,True,3127.0,"ניתן להוסיף תבנית חדשה בלשונית ""תבניות"" בסרגל העליון → טלפונים → תבניות [S4]. לאחר מכן יש לשמור אותה כטיוטה, אך דבר לא נשלח עדיין [S4]."
+dev,איך מוסיפים חדש?,13 Load test,True,answer,True,True,new-execution,False,2665.0,"כדי להוסיף חדש, פתחו את הקישור [grossman.bot/executions/new](https://grossman.bot/executions/new) או לחצו על **＋ New** בתוך ה-wizard [S3]."
+dev,איפה רואים את הסטטוס?,05,False,,,,,,,
+dev,איפה רואים את הסטטוס?,04,False,,,,,,,
+dev,איפה רואים את הסטטוס?,08,False,,,,,,,
+dev,איפה רואים את הסטטוס?,13 Load test,True,answer,True,True,check-execution-status,True,2644.0,"הסטטוס נראה בעמודה ""סטטוס"" בטבלה [S4]. אם הסטטוס הוא ""ממתין"", המסך מתעדכן אוטומטית כל חמש שניות [S5]."
+dev,איפה רואים את הסטטוס?,03 Phone,True,answer,True,True,check-phone-status,True,3192.0,"הסטטוס נראה בכרטיס שמציג את השם, המספר, התווית, הצבע והסטטוס החי של כל מספר שחיברת [S1]. ניתן לראות את הסטטוס גם ב-**Phone Detail** [S3]."
+dev,איך מסננים את הרשימה?,09 Schedule,True,answer,True,True,filter-schedules,True,1902.0,"אין דרך לסנן את הרשימה. ניתן לסנן לפי טלפון אחד ([S5], 2)."
+dev,איך מסננים את הרשימה?,08 Template,True,answer,True,True,filter-templates,True,3735.0,ניתן לסנן תבניות לפי סטטוס [S1].
+dev,איך מסננים את הרשימה?,21,False,,,,,,,
+dev,איך מחפשים?,04 Bot (agent),True,answer,True,True,find-contact,True,3471.0,"ניתן לחפש לפי שם או מספר בשדה ""חיפוש"" [S2].
+**כדי להגיע לשם:** שורת הכלים העליונה → טלפונים → לחץ על טלפון → לשונית 👥 Bots (Agents) [S2]."
+dev,איך מחפשים?,21 SMS,True,answer,True,True,search-sms,True,1934.0,ניתן לחפש הן בשם השולח והן בטקסט ההודעה [S3]. החיפוש מכסה גם מילים בקוד [S1].
+dev,איך מחפשים?,24 Mail,True,answer,True,True,search-mail,True,1813.0,"ניתן לחפש בדואר לפי השולח, הנושא או הטקסט [S1]."
+dev,איך מוחקים?,05 Scenario,True,answer,True,,,True,2526.0,"מחיקת תרחיש נעשית מרשימת התרחישים, בשורה שלו - ולא מהמעצב [S2]."
+dev,איך מוחקים?,08,False,,,,,,,
+dev,איך מוחקים?,03 Phone,True,answer,True,,disconnect-phone,True,5750.0,"כדי למחוק טלפון, יש ללחוץ על **🗑️ Delete phone** בתוך הדיאלוג של **ℹ️ פרטי הטלפון**. כפתור זה אינו מופיע על הקלף או בכותרת, ואינו מוצג כלל בטלפון שכור [S1].
+
+לאחר הלחיצה, המחיקה מתוכננת ולא מתבצעת מיד"
+dev,איך מוחקים?,04 Bot (agent),True,answer,True,,,True,3939.0,"בוטים (סוכנים) לעולם אינם נמחקים. אין מחיקה - ההודעות, רשומות ה-PING וההיסטוריה נשארות. מה שמשתנה הוא ה**מצב** של הבוט (סוכן), וכל שינוי מתויג עם הזמן שבו הוא התרחש [S1]."
+dev,למה זה אפור?,05,False,,,,,,,
+dev,למה זה אפור?,03 Phone,True,no_info,True,,,False,2742.0,לא מצאתי מידע על זה במדריך.
+dev,למה זה אפור?,20,False,,,,,,,
+dev,למה זה אפור?,04,False,,,,,,,
+dev,איך מפעילים את זה עכשיו?,09,False,,,,,,,
+dev,איך מפעילים את זה עכשיו?,13,False,,,,,,,
+dev,איך מפעילים את זה עכשיו?,07,False,,,,,,,
+dev,איך עורכים?,04 Bot (agent),True,answer,True,True,edit-contact,True,2931.0,"עורכים על ידי לחיצה על לשונית ""עריכה"" - שם. [S1]"
+dev,איך עורכים?,14 Settings,True,answer,True,True,edit-personal-details,True,3369.0,"כדי לערוך, יש ללחוץ על כפתור ה-**⚙️** בסרגל העליון, ליד האוואטר שלך [S1]. הגדרות נפתחות כחלון מעל המסך שהיית בו; **✕** או **ביטול** סוגרים אותו [S1]."
+dev,איך עורכים?,05,False,,,,,,,
+dev,How do I add a new one?,05 Scenario,True,answer,True,True,new-scenario,True,2635.0,"To add a new scenario, click the **+ New** button [S3]. If you select *All phones*, you must first pick the phone [S3]."
+dev,How do I add a new one?,04 Bot (agent),True,answer,True,True,add-contact,True,3710.0,"To add a new bot (agent), go to **Top bar → Phones → click a phone → 👥 Bots (Agents) tab**. The URL is `grossman.bot/phones/<phone>/contacts`. To start the PING handshake, click **Add Bot (Agent)** [S"
+dev,How do I add a new one?,09,False,,,,,,,
+dev,How do I add a new one?,08 Template,True,answer,True,True,new-template,True,2724.0,"To add a new template, you can create it by writing the template with its `{{1}}`, `{{2}}` slots [S5]. It will initially be saved as a draft [S3]."
+dev,How do I add a new one?,13 Load test,True,answer,True,True,new-execution,True,2443.0,"To add a new load test, click **＋ New** which opens a four-step wizard at [/executions/new](https://grossman.bot/executions/new) [S2]."
+dev,How do I delete it?,05 Scenario,True,answer,True,,,True,2229.0,"Deleting a scenario is done from the list, not from the designer [S1]."
+dev,How do I delete it?,08,False,,,,,,,
+dev,How do I delete it?,03 Phone,True,answer,True,,disconnect-phone,True,4233.0,"To delete a phone, you must use the **🗑️ Delete phone** button in the **ℹ️ phone details** dialog [S1]. This button is not on the card or in the header.
+
+The deletion is scheduled, not immediate [S1]."
+dev,How do I delete it?,04 Bot (agent),True,answer,True,,,True,3117.0,"A bot (agent) is never deleted [S1]. Instead, its state changes, and each change is stamped with the time it happened [S1]."
+dev,Where do I see the status?,05,False,,,,,,,
+dev,Where do I see the status?,04,False,,,,,,,
+dev,Where do I see the status?,08,False,,,,,,,
+dev,Where do I see the status?,13 Load test,True,answer,True,True,check-execution-status,True,2471.0,"The status of the load test is shown in the ""Status"" column of the list of executions [S3]. This column displays the run's state, or **pending n** [S3]."
+dev,Where do I see the status?,03 Phone,True,answer,True,True,check-phone-status,True,3070.0,"The status of a phone is displayed on its card in the phone list as a badge [S1]. The card itself also indicates status through its color and signal bars: green indicates active and working, grey indi"
+dev,How do I run it now?,09 Schedule,True,answer,True,True,run-schedule-now,True,2536.0,"To run a schedule now, go to **Top bar → Schedules.** Then, click **Run it now, without waiting** [S2]. It will queue the schedule for right now and the Scheduler will fire it on its next tick, so it "
+dev,How do I run it now?,13 Load test,True,answer,True,True,run-execution,True,2993.0,"To run a load test, go to **Top bar → Executions** ([S3]). Then, click the **Run** button ([S4]). This will open a confirmation listing the job name, the bot (agent), and how many phones are about to "
+dev,How do I run it now?,07 Playback,True,answer,True,True,run-playback,True,2156.0,"To run playback, open a scenario in the designer, then the **playback** action. Alternatively, you can access it from the **🤖 Scenarios** tab on a phone [S1]. The URL for playback is `grossman.bot/pho"
+holdout,איך מפרסמים?,05 Scenario,True,answer,True,True,save-or-publish,True,5319.0,"כדי לפרסם תרחיש, יש לבצע את השלבים הבאים:
+1.  ודא שכל שלושת הבדיקות עוברות: רכיבים ושדות נדרשים, תבניות המשמשות שלבי מתזמן, קוד מותאם אישית מתקמפל.
+2.  לאחר שעוברות כל הבדיקות, התרחיש הופך לפעיל.
+
+לאח"
+holdout,איך מפרסמים?,08 Template,True,answer,True,True,publish-template,True,2995.0,"תבנית מפורסמת נעולה ולא ניתן לערוך או למחוק אותה עד שתבטל את הפרסום [S1]. תבניות מופיעות ב""שלב קלט"" במעצב, אם הן מאושרות ופורסמות [S4]."
+holdout,איך מריצים?,07 Playback,True,answer,True,True,run-playback,True,1807.0,"כדי להפעיל, פתחו תרחיש במעצב, ואז את הפעולה **השמעה**. או מהלשונית **🤖 תרחישים** בטלפון. [S1]"
+holdout,איך מריצים?,09 Schedule,True,answer,True,True,run-schedule-now,True,6413.0,"כדי להריץ תזמון, יש לבצע את השלבים הבאים:
+
+1.  עבור אל **סרגל העליון → תזמון** [S3].
+2.  צור תזמון ובחר שלושה דברים: **הטלפון** ממנו הוא ירוץ, **התרחיש** להפעלה (חייב להיות שייך לטלפון זה) ו-**התזמון*"
+holdout,איך מריצים?,13 Load test,True,answer,True,True,run-execution,True,3526.0,"ההרצה של בדיקת עומס היא הרצה מקבילית על פני מכשירי יעד רבים. כל מכשיר יעד פותח שיחה עם אותו בוט (סוכן) באותו רגע, כך ש-20 מכשירים פירושם 20 אנשים מדברים עם אותו בוט בו זמנית [S1]. מומלץ להעלות את מספר"
+holdout,מה אומר הסטטוס הזה?,05,False,,,,,,,
+holdout,מה אומר הסטטוס הזה?,04,False,,,,,,,
+holdout,מה אומר הסטטוס הזה?,08,False,,,,,,,
+holdout,מה אומר הסטטוס הזה?,13,False,,,,,,,
+holdout,מה אומר הסטטוס הזה?,03 Phone,True,answer,True,True,check-phone-status,True,4249.0,"הסטטוס מציין את מצב החיבור של הטלפון.
+*   **Active** - הטלפון מחובר ועובד [S1].
+*   **Disconnected** - סשן הוואטסאפ נפל, ושום דבר לא ירוץ [S1].
+*   בזמן ניתוק, הכרטיס עמום והסרגל הופך לאפור, והסטטוס מ"
+holdout,איך מנתקים?,03 Phone,True,answer,True,True,disconnect-phone,True,3080.0,"כדי לנתק טלפון, לחץ על הקרטיס שלו [S1]. זה יפתח את פרטי הטלפון [S1].
+
+אם הטלפון מראה ""מנותק"", השתמש ב-**Reconnect** בקרטיס שלו [S4]."
+holdout,איך מנתקים?,20 Rented phone,True,answer,True,True,end-rental,True,2547.0,השכרת הטלפון תחזור לבריכה ותימחק הכל שנוצר עליו כאשר הזמן יסתיים [S2].
+holdout,איפה רואים את התוצאות?,11,False,,,,,,,
+holdout,איפה רואים את התוצאות?,13,False,,,,,,,
+holdout,איפה רואים את התוצאות?,07,False,,,,,,,
+holdout,איך מבטלים?,20 Rented phone,True,answer,True,True,end-rental,True,3744.0,"ניתן לסיים את ההשכרה על ידי לחיצה על **End** בשורה שלך, או על ידי כך שהשעון יסיים את הספירה לאחור. בכל מקרה, אותו הדבר קורה והאישור אומר זאת בפשטות: ""הכל בטלפון (בוטים (סוכנים), שיחות, תרחישים, SMS) י"
+holdout,איך מבטלים?,25,False,,,,,,,
+holdout,איך מבטלים?,05,False,,,,,,,
+holdout,איך בודקים שזה מחובר?,03 Phone,True,answer,True,True,check-phone-status,True,3557.0,"כדי לבדוק אם הוא מחובר, בדוק את סמל האותיות 📶 בסרגל הסטטוס של הכרטיס. ארבעה סמלים ירוקים מציינים שהטלפון פעיל ועובד. סמל ריק עם ✕ אדום מציין שהטלפון מנותק [S4]."
+holdout,איך בודקים שזה מחובר?,20 Rented phone,True,answer,True,True,check-handset-online,True,3570.0,"ניתן לבדוק שזה מחובר באמצעות סמל סוללה המצביע על כך שהטלפון מחובר [S1]. הסוללה משתנה ככל שזמן ההשכרה שלך אוזל [S1]. בנוסף, העמודה *מאומת* מציינת את החיבור של הפלטפורמה לטלפון [S3]."
+holdout,איך בודקים שזה מחובר?,04 Bot (agent),True,answer,True,True,check-contact-status,True,3585.0,"כדי לבדוק אם זה מחובר, הבוט (סוכן) יופיע בטבלה בלשונית זו [S4]. לאחר שקושרים אותו, בוטים (סוכנים) מופיעים בטבלה באותה לשונית."
+holdout,איך יוצרים אחד חדש?,05 Scenario,True,answer,True,True,new-scenario,True,4079.0,"כדי ליצור אחד חדש, עבור לשורת הכלים העליונה → טלפונים → לשונית 🤖 תרחישים [S1]. הלשונית הזו מציגה את כל התרחישים בכל הטלפונים שבבעלותך [S1].
+
+אם שם התרחיש כבר קיים בטלפון, תוכל לבחור ""Override"" כדי להח"
+holdout,איך יוצרים אחד חדש?,04,False,,,,,,,
+holdout,איך יוצרים אחד חדש?,09 Schedule,True,answer,True,True,new-schedule,True,6023.0,"כדי ליצור אחד חדש, בצע את השלבים הבאים:
+1. עבור ל[grossman.bot/scheduling/new](https://grossman.bot/scheduling/new).
+2. בחר שלושה דברים:
+    1. את הטלפון שממנו הוא ירוץ.
+    2. את התרחיש שיש להריץ — ה"
+holdout,איך יוצרים אחד חדש?,08 Template,True,answer,True,True,new-template,True,3454.0,"כדי ליצור תבנית חדשה, כתוב את התבנית עם חריצי ה-`{{1}}` ו-`{{2}}` שלה [S3]. לאחר מכן, המערכת בודקת את מצבה עם הספק תוך כ-שנתיים דקות, ותבנית שאושרה מפורסמת באותו רגע [S2]."
+holdout,איך יוצרים אחד חדש?,13 Load test,True,answer,True,True,new-execution,False,3321.0,"כדי ליצור מבחן עומס חדש, פתחו את ה-wizard בארבעה שלבים בכתובת [https://grossman.bot/executions/new](https://grossman.bot/executions/new) על ידי לחיצה על **＋ New** [S3]. ניתן להגיע לכאן דרך ה-top bar →"
+holdout,How do I publish it?,05 Scenario,True,answer,True,True,save-or-publish,True,3729.0,"To publish a scenario, it must pass three checks: components and their required fields, the templates used by scheduler steps, and custom code compiles [S1]. When a check fails, you get a list of issu"
+holdout,How do I publish it?,08 Template,True,answer,True,True,publish-template,True,3051.0,"Templates are published automatically within roughly two minutes of creation [S1]. The system checks the template's status with the provider, and if approved, it is published at the same moment and sh"
+holdout,How do I search?,04 Bot (agent),True,answer,True,True,find-contact,True,3411.0,"You can search by name or number [S2]. To get there, go to **Top bar → Phones → click a phone → 👥 Bots (Agents) tab** [S2]. The URL is `grossman.bot/phones/<phone>/contacts` [S2]."
+holdout,How do I search?,21 SMS,True,answer,True,True,search-sms,True,1643.0,"To search, use the search function which covers both the sender and the message text [S2, S3]."
+holdout,How do I search?,24 Mail,True,answer,True,True,search-mail,True,1805.0,"You can search the mail by sender, subject, or text [S1]."
+holdout,How do I disconnect it?,03 Phone,True,answer,True,True,disconnect-phone,True,3679.0,"If a phone shows **disconnected**, use **Reconnect** on its card [S1]. A Cloud API phone has no session to lose, so it does not drop the way a linked phone does [S1].
+
+Disconnecting is not instant — t"
+holdout,How do I disconnect it?,20 Rented phone,True,answer,True,True,end-rental,True,3030.0,"To disconnect a rented phone, end it on your row, or let the clock run out [S1]. Everything on the phone (bots (agents), calls, scenarios, SMS) will be deleted [S1]. You cannot delete a rented phone ["
+holdout,Where are the results?,11,False,,,,,,,
+holdout,Where are the results?,13,False,,,,,,,
+holdout,Where are the results?,07,False,,,,,,,

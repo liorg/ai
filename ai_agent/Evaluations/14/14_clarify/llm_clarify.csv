@@ -1,0 +1,456 @@
+﻿split,set,expect,q,ambiguous,ok,parts,צפוי,ms
+dev,t71,answer,איפה רואים את כל התרחישים שכבר בניתי?,True,False,"05 Scenario, 13 Load test, 10 Live call",05,2488
+dev,t71,answer,אני במסך הראשי. איך מגיעים לרשימת התרחישים?,True,False,"05 Scenario, 01 Overview, 10 Live call",05,3197
+dev,t71,answer,כבר בניתי תרחיש אתמול. מאיפה נכנסים אליו שוב?,True,False,"05 Scenario, 07 Playback, 10 Live call",05,2813
+dev,t71,answer,איפה היה הכפתור של הוספת תרחיש?,True,False,"05 Scenario, 03 Phone, 08 Template",05,2260
+dev,t71,answer,אני רוצה עוד תרחיש ליד זה שכבר יש לי. איפה לוחצים?,True,False,"05 Scenario, 03 Phone, 04 Bot (agent)",05,2259
+dev,t71,answer,איך משנים את השם של תרחיש קיים?,True,False,"05 Scenario, 08 Template",05,1808
+dev,t71,answer,איך יוצרים עותק של תרחיש כדי לנסות עליו שינויים?,True,False,"05 Scenario, 07 Playback, 08 Template",05,2277
+dev,t71,answer,שיניתי טקסט בתרחיש. מה צריך לעשות כדי לשמור אותו?,True,False,"05 Scenario, 06 Scenario steps",05,1826
+dev,t71,answer,מחקתי שלב בטעות. יש דרך להחזיר אותו?,True,False,"05 Scenario, 06 Scenario steps, 07 Playback",05,2093
+dev,t71,answer,איך מוחקים תרחיש שלם?,True,False,"05 Scenario, 08 Template",05,1805
+dev,t71,answer,פתחתי תרחיש ריק. איפה מוסיפים את השלב הראשון?,True,False,"05 Scenario, 06 Scenario steps","05,06",1666
+dev,t71,answer,איך קובעים מאיזה שלב הבוט יתחיל?,True,False,"04 Bot (agent), 05 Scenario, 09 Schedule","05,06",2272
+dev,t71,answer,יצרתי שני שלבים. איך מחברים ביניהם?,True,False,"05 Scenario, 06 Scenario steps","05,06",1646
+dev,t71,answer,איך מכניסים הודעה נוספת בין שני שלבים שכבר מחוברים?,True,False,"05 Scenario, 06 Scenario steps, 07 Playback","05,06",2245
+dev,t71,answer,איך מנתקים שני שלבים בלי למחוק אף אחד מהם?,True,False,"14 Settings, 02 Signing in",06,1668
+dev,t71,answer,איפה משנים את הודעת הפתיחה שהלקוח מקבל?,True,False,"08 Template, 05 Scenario, 14 Settings","05,06",1935
+dev,t71,answer,אני רוצה שהבוט ישלח תמונה. איזה סוג פעולה לבחור?,True,False,"04 Bot (agent), 05 Scenario, 06 Scenario steps",06,1937
+dev,t71,answer,איך שולחים ללקוח קובץ PDF מתוך התרחיש?,True,False,"05 Scenario, 06 Scenario steps, 08 Template","06,08",1937
+dev,t71,answer,איך מציגים ללקוח כמה תשובות לבחירה?,True,False,"05 Scenario, 08 Template, 04 Bot (agent)",06,1940
+dev,t71,answer,איך נותנים ללקוח להקליד תשובה במילים שלו?,True,False,"05 Scenario, 06 Scenario steps, 12 Chat",06,2295
+dev,t71,answer,איך מגדירים שבחירה במכירות תוביל לשלב אחד ובחירה בשירות לשלב אחר?,True,False,"05 Scenario, 06 Scenario steps",06,1339
+dev,t71,answer,מה עושים אם הלקוח מקליד משהו שלא מופיע בתפריט?,True,False,"05 Scenario, 04 Bot (agent), 12 Chat","06,16",2145
+dev,t71,answer,איך מחזירים את הלקוח לתפריט הראשי מתוך שלב פנימי?,True,False,"05 Scenario, 06 Scenario steps, 10 Live call",06,2195
+dev,t71,answer,איך גורמים לבוט לקבל גם 'כן' וגם 'בטח' כאותה תשובה?,True,False,"04 Bot (agent), 05 Scenario, 12 Chat",06,1841
+dev,t71,answer,איך ממשיכים לשלב הבא רק אם הלקוח הזין מספר?,True,False,"05 Scenario, 06 Scenario steps",06,1821
+dev,t71,answer,הבוט שאל איך קוראים ללקוח. איפה שומרים את התשובה?,True,False,"04 Bot (agent), 05 Scenario, 12 Chat",06,1998
+dev,t71,answer,שמרתי את השם. איך מכניסים אותו להודעה הבאה?,True,False,"05 Scenario, 06 Scenario steps, 08 Template",06,1953
+dev,t71,answer,איך בודקים אם כבר שמור ללקוח שם לפני ששואלים שוב?,True,False,"05 Scenario, 04 Bot (agent), 08 Template",06,1952
+dev,t71,answer,איך מעדכנים ערך שכבר שמור במשתנה?,True,False,"05 Scenario, 06 Scenario steps, 08 Template, 13 Load test",06,2231
+dev,t71,answer,מה ההבדל בין נתון ששייך לאיש הקשר לנתון של השיחה הנוכחית?,True,False,"04 Bot (agent), 05 Scenario, 12 Chat",06,1823
+dev,t71,answer,בניתי תרחיש. איך מחברים אותו למספר הוואטסאפ שלי?,True,False,"05 Scenario, 03 Phone, 04 Bot (agent)","05,09",1780
+dev,t71,answer,יש לי שני מספרים. איפה רואים איזה תרחיש מחובר לכל אחד?,True,False,"05 Scenario, 03 Phone, 13 Load test",05,1936
+dev,t71,answer,איך מחליפים את התרחיש שפועל על מספר שכבר מחובר?,True,False,"05 Scenario, 03 Phone, 04 Bot (agent)",09,1938
+dev,t71,answer,איך מגדירים שהמילה 'מחיר' תפעיל תרחיש מסוים?,True,False,"05 Scenario, 06 Scenario steps, 04 Bot (agent)","05,19,17",1938
+dev,t71,answer,איך עוצרים זמנית תרחיש פעיל כדי לערוך אותו?,True,False,"05 Scenario, 07 Playback, 09 Schedule",05,1965
+dev,t71,answer,איך גורמים לבוט לחכות לתשובה לפני שהוא שולח עוד הודעה?,True,False,"04 Bot (agent), 05 Scenario, 06 Scenario steps",06,1934
+dev,t71,answer,אני רוצה שההודעה השנייה תישלח עשר שניות אחרי הראשונה. איפה מגדירים את זה?,True,False,"05 Scenario, 09 Schedule, 06 Scenario steps",06,1979
+dev,t71,answer,איך שולחים תזכורת רק אם הלקוח עדיין לא ענה?,True,False,"05 Scenario, 06 Scenario steps, 09 Schedule",06,1980
+dev,t71,answer,איך שולחים הודעה שונה למי שפונה מחוץ לשעות הפעילות?,True,False,"05 Scenario, 08 Template, 04 Bot (agent)","06,09",1957
+dev,t71,answer,איך מסיימים את התרחיש מיד אחרי הודעת התודה?,True,False,"05 Scenario, 07 Playback, 11 Finished call",06,2202
+dev,t71,answer,איך אפשר לנסות את התרחיש בעצמי לפני שלקוחות יקבלו אותו?,True,False,"05 Scenario, 07 Playback, 13 Load test","07,16,05",1798
+dev,t71,answer,הבוט שולח את ההודעה הראשונה ועוצר. איפה כדאי לבדוק?,True,False,"04 Bot (agent), 05 Scenario, 10 Live call","11,06,16",2202
+dev,t71,answer,בחרתי 'שירות' וקיבלתי את ההודעה של 'מכירות'. מה לבדוק בתרחיש?,True,False,"05 Scenario, 04 Bot (agent), 08 Template",06,1958
+dev,t71,answer,עדכנתי את הודעת הפתיחה אבל בטלפון מופיע הטקסט הישן. מה לבדוק?,True,False,"03 Phone, 05 Scenario, 08 Template","05,16",1952
+dev,t71,answer,איפה אפשר לראות באיזה שלב נעצרה שיחה של לקוח מסוים?,True,False,"11 Finished call, 10 Live call, 05 Scenario","10,11",2602
+dev,t71,answer,איפו אני מוסיף עוד שלב לבוט?,True,False,"04 Bot (agent), 05 Scenario, 06 Scenario steps","05,06",1947
+dev,t71,answer,איך אני עושה שהבוט ישלח תפריט עוד פעם?,True,False,"04 Bot (agent), 05 Scenario, 12 Chat",06,1990
+dev,t71,answer,יש מצב להעתיק תרחיש קומפלט?,True,False,"05 Scenario, 08 Template",05,1341
+dev,t71,answer,איך מחבר ת'תרחיש לוואטסאפ?,True,False,"05 Scenario, 03 Phone, 04 Bot (agent)","05,09",1952
+dev,t71,answer,הלקוח רושם תשובה והבוט ישר ממשיך כאילו כלום. איך עוצרים שיחכה?,True,False,"04 Bot (agent), 05 Scenario, 12 Chat",06,2152
+dev,t71,answer,יש לי שני תרחישים באותו שם. איך מבדילים ביניהם?,True,False,"05 Scenario, 03 Phone",05,1818
+dev,t71,answer,מה זה תרחיש,True,False,"05 Scenario, 01 Overview, 06 Scenario steps","05,17,01",2197
+dev,t71,answer,מה זה תזמון,True,False,"09 Schedule, 01 Overview, 05 Scenario","09,17",2220
+dev,t71,answer,האם אני יכול לבדוק ביצועים על הבוט הנבדק,True,False,"04 Bot (agent), 13 Load test, 07 Playback","13,16,05",1926
+dev,t71,answer,איך בודקים את הבוט תחת עומס של הרבה משתמשים?,True,False,"13 Load test, 07 Playback, 05 Scenario","13,16",1948
+dev,t71,answer,מה זה פרופיל בוט ולמה הוא חשוב?,True,False,"04 Bot (agent), 05 Scenario, 08 Template",04,1791
+dev,t71,no_info,אחרי כמה ימים נמחקת אוטומטית היסטוריית השיחות לפי מדיניות שמירת הנתונים?,True,False,"01 Overview, 11 Finished call, 14 Settings, 25 Plan and billing",,2545
+dev,t71,no_info,מה אחוז הזמינות החודשי שמובטח בחוזה ה־SLA של ScenarioBot?,True,False,"25 Plan and billing, 01 Overview",,1720
+dev,t71,no_info,כל כמה שעות מתבצע גיבוי אוטומטי של נתוני החשבון?,True,False,"09 Schedule, 05 Scenario, 14 Settings, 25 Plan and billing",,2094
+dev,t71,answer,איך בודקים ביצועים,True,False,"05 Scenario, 07 Playback, 13 Load test, 01 Overview","13,16",2317
+dev,t71,answer,איזה חבילה אני יכול להשתמש בביצועים,True,False,"05 Scenario, 13 Load test, 08 Template","25,13",1630
+dev,t71,answer,כמה עולה להשתמש בפיצר של ביצועים,True,False,"25 Plan and billing, 01 Overview, 13 Load test",25,1849
+dev,t71,answer,מה זה פרופיל בוט,True,False,"04 Bot (agent), 05 Scenario, 08 Template",04,1778
+dev,t71,answer,מה זה תחום עיסוק של בוט,True,False,"04 Bot (agent), 01 Overview, 05 Scenario",04,2311
+dev,t71,answer,איפה יוצרים תרחיש חדש,True,False,"05 Scenario, 08 Template",05,1181
+dev,t71,answer,איך אני משלם את היתרה,True,False,"25 Plan and billing, 02 Signing in, 14 Settings",25,1929
+dev,t71,answer,איך שוכרים טלפון,True,False,"20 Rented phone, 21 SMS, 24 Mail, 25 Plan and billing",20,2547
+dev,t71,answer,איך מוסיפים בוט,True,False,"04 Bot (agent), 05 Scenario, 12 Chat",04,1954
+dev,t71,answer,למה אי אפשר לפרסם את התרחיש,True,False,"05 Scenario, 09 Schedule, 07 Playback","05,16",2081
+dev,t71,answer,איפה משנים את השפה,True,False,"22 Languages, 14 Settings","22,14",1461
+dev,t71,answer,איך מפעילים אימות דו־שלבי,True,False,"14 Settings, 02 Signing in","14,16",1509
+dev,v3_he,answer,איך מריצים תזמון עכשיו?,True,False,"09 Schedule, 05 Scenario, 13 Load test","09,16",2093
+dev,v3_en,answer,How do I run a schedule immediately?,True,False,"09 Schedule, 05 Scenario, 07 Playback","09,16",1937
+dev,v3_he,answer,אפשר להתחבר בלי להזין סיסמה?,True,False,"02 Signing in, 14 Settings, 03 Phone",02,1958
+dev,v3_en,answer,Can I sign in without entering a password?,True,False,"02 Signing in, 14 Settings",02,1652
+dev,v3_he,answer,איך מאפסים סיסמה ששכחתי?,True,False,"02 Signing in, 14 Settings, 25 Plan and billing",02,2088
+dev,v3_en,answer,How do I reset a forgotten password?,True,False,"02 Signing in, 14 Settings, 05 Scenario",02,2107
+dev,v3_he,answer,מה ההבדל בין טלפון מקושר ל-Cloud API?,True,False,"03 Phone, 18 API Explorer, 19 API reference",03,2021
+dev,v3_en,answer,What is the difference between a linked phone and Cloud API?,True,False,"03 Phone, 18 API Explorer, 19 API reference",03,2020
+dev,v3_he,answer,למה כפתור הוספת טלפון מושבת?,True,False,"03 Phone, 04 Bot (agent), 05 Scenario","03,16",1928
+dev,v3_en,answer,Why is the Add Phone button greyed out?,True,False,"03 Phone, 04 Bot (agent), 05 Scenario","03,16",1626
+dev,v3_he,answer,איך מייצאים תרחיש לקובץ?,True,False,"05 Scenario, 07 Playback, 08 Template",05,2093
+dev,v3_en,answer,How can I export a scenario to a file?,False,True,,05,937
+dev,v3_he,answer,מה קורה אם אני דורס תרחיש מפורסם בזמן ייבוא?,True,False,"05 Scenario, 07 Playback, 13 Load test","05,16",2091
+dev,v3_en,answer,What happens if I override a published scenario during import?,True,False,"05 Scenario, 07 Playback, 13 Load test","05,16",2096
+dev,v3_he,answer,מה ההבדל בין שמירה לפרסום של תרחיש?,True,False,"05 Scenario, 08 Template",05,1641
+dev,v3_en,answer,What is the difference between saving and publishing a scenario?,False,True,,05,1086
+dev,v3_he,answer,איפה בודקים אם שיחה מתוזמנת התבצעה אתמול בלילה?,True,False,"09 Schedule, 11 Finished call, 10 Live call","09,16",2890
+dev,v3_en,answer,Where can I check whether a scheduled call ran last night?,True,False,"09 Schedule, 11 Finished call","09,16",2202
+dev,v3_he,answer,איזה endpoint ב-API מריץ תזמון קיים מיד?,True,False,"18 API Explorer, 19 API reference, 09 Schedule","09,19",2495
+dev,v3_en,answer,Which API endpoint runs an existing schedule immediately?,False,True,,"09,19",937
+dev,v3_he,answer,מה עושה מערכת ScenarioBot?,True,False,"01 Overview, 02 Signing in, 03 Phone, 04 Bot (agent)",01,2495
+dev,v3_en,answer,What does ScenarioBot do?,True,False,"01 Overview, 02 Signing in, 03 Phone, 04 Bot (agent)",01,2656
+dev,v3_he,answer,מהם השימושים המרכזיים במערכת?,True,False,"01 Overview, 05 Scenario, 08 Template, 25 Plan and billing","01,RE",2635
+dev,v3_en,answer,What are the main uses of ScenarioBot?,True,False,"01 Overview, 05 Scenario, 04 Bot (agent), 08 Template","01,RE",2633
+dev,v3_he,answer,עם אילו ישויות עובדים במערכת?,True,False,"01 Overview, 05 Scenario, 04 Bot (agent)",01,1872
+dev,v3_en,answer,What entities do I work with in ScenarioBot?,True,False,"04 Bot (agent), 05 Scenario, 06 Scenario steps",01,1618
+dev,v3_he,answer,איך מתחברים באמצעות GitHub?,True,False,"02 Signing in, 04 Bot (agent), 14 Settings, 18 API Explorer",02,2266
+dev,v3_en,answer,How do I sign in using GitHub?,False,True,,02,462
+dev,v3_he,answer,איך פותחים חשבון חדש?,True,False,"02 Signing in, 05 Scenario, 25 Plan and billing",02,1956
+dev,v3_en,answer,How do I register a new account?,True,False,"02 Signing in, 14 Settings, 25 Plan and billing",02,1781
+dev,v3_he,answer,איך מתנתקים מהחשבון?,True,False,"02 Signing in, 14 Settings, 25 Plan and billing, 23 Opted-out number",02,2245
+dev,v3_en,answer,How do I sign out?,True,False,"02 Signing in, 14 Settings, 05 Scenario",02,1951
+dev,v3_he,answer,איך קוראים את הנתונים בכרטיס טלפון?,True,False,"03 Phone, 11 Finished call, 24 Mail",03,1843
+dev,v3_en,answer,How do I interpret a phone card?,True,False,"05 Scenario, 08 Template, 11 Finished call",03,1860
+dev,v3_he,answer,למה כרטיס הטלפון שלי אפור?,True,False,"03 Phone, 20 Rented phone, 24 Mail",03,1795
+dev,v3_en,answer,Why is my phone card dimmed?,True,False,"03 Phone, 04 Bot (agent), 12 Chat, 20 Rented phone",03,2126
+dev,v3_he,answer,איך מוסיפים טלפון?,True,False,"03 Phone, 04 Bot (agent), 20 Rented phone, 24 Mail",03,2105
+dev,v3_en,answer,How do I add a phone?,True,False,"03 Phone, 04 Bot (agent), 20 Rented phone, 24 Mail",03,2104
+dev,v3_he,answer,איך מחברים טלפון אחרי הזנת הפרטים?,True,False,"03 Phone, 04 Bot (agent), 20 Rented phone, 21 SMS",03,2089
+dev,v3_en,answer,How do I connect a phone after entering its details?,True,False,"03 Phone, 04 Bot (agent), 12 Chat, 20 Rented phone",03,2316
+dev,v3_he,answer,איך מחברים מחדש טלפון?,True,False,"03 Phone, 20 Rented phone, 21 SMS",03,1819
+dev,v3_en,answer,How do I reconnect a phone?,True,False,"03 Phone, 20 Rented phone, 21 SMS, 13 Load test",03,2243
+dev,v3_he,answer,מה נמחק כשמוחקים טלפון?,True,False,"03 Phone, 20 Rented phone, 21 SMS, 23 Opted-out number",03,2447
+dev,v3_en,answer,What is removed when I delete a phone?,True,False,"03 Phone, 20 Rented phone, 24 Mail",03,2010
+dev,v3_he,answer,למה הוספת בוט דורשת יותר ממילוי טופס?,True,False,"04 Bot (agent), 05 Scenario, 25 Plan and billing",04,1947
+dev,v3_en,answer,Why is adding an agent more than filling in a form?,True,False,"04 Bot (agent), 05 Scenario, 01 Overview",04,2187
+dev,v3_he,answer,אילו פרטים מזינים לבוט חדש?,True,False,"04 Bot (agent), 05 Scenario, 08 Template",04,1783
+dev,v3_en,answer,What details do I enter for a new agent?,True,False,"04 Bot (agent), 05 Scenario, 12 Chat",04,2142
+dev,v3_he,answer,איך עובד שלב PING?,True,False,"04 Bot (agent), 05 Scenario, 13 Load test","04,19",1939
+dev,v3_en,answer,How does the PING stage work?,True,False,"04 Bot (agent), 05 Scenario, 06 Scenario steps","04,19",1942
+dev,v3_he,answer,איך בוחרים את תשובת הבוט בהגדרה?,True,False,"04 Bot (agent), 05 Scenario, 14 Settings","04,19",1941
+dev,v3_en,answer,How do I select the agent's reply during setup?,True,False,"04 Bot (agent), 05 Scenario, 12 Chat","04,19",1990
+dev,v3_he,answer,מה קורה בשלב PONG?,True,False,"04 Bot (agent), 05 Scenario",04,1649
+dev,v3_en,answer,What happens in the PONG stage?,True,False,"04 Bot (agent), 05 Scenario, 06 Scenario steps",04,1940
+dev,v3_he,answer,מה המשמעות של בוט לא פעיל?,True,False,"04 Bot (agent), 01 Overview, 12 Chat",04,2211
+dev,v3_en,answer,What does an inactive agent mean?,True,False,"04 Bot (agent), 05 Scenario, 13 Load test",04,1783
+dev,v3_he,answer,מה המשמעות של התעלמות מבוט?,True,False,"04 Bot (agent), 05 Scenario, 12 Chat",04,1983
+dev,v3_en,answer,What does ignoring an agent mean?,True,False,"04 Bot (agent), 05 Scenario, 12 Chat, 23 Opted-out number",04,2605
+dev,v3_he,answer,מהן שלוש העמודות במסך התרחישים?,True,False,"05 Scenario, 06 Scenario steps, 03 Phone",05,1781
+dev,v3_en,answer,What are the three columns on the scenarios screen?,True,False,"05 Scenario, 06 Scenario steps, 07 Playback",05,1943
+dev,v3_he,answer,איך מוצאים תרחיש קיים?,True,False,"05 Scenario, 07 Playback, 10 Live call",05,2338
+dev,v3_en,answer,How do I find an existing scenario?,False,True,,05,1097
+dev,v3_he,answer,איך עובד עורך התרחישים?,True,False,"05 Scenario, 01 Overview, 06 Scenario steps",05,2029
+dev,v3_en,answer,How does the scenario designer work?,True,False,"05 Scenario, 06 Scenario steps, 01 Overview",05,2030
+dev,v3_he,answer,איך מנווטים בתרחיש ארוך?,True,False,"05 Scenario, 06 Scenario steps, 07 Playback",05,1626
+dev,v3_en,answer,How do I navigate a long scenario?,True,False,"05 Scenario, 06 Scenario steps, 07 Playback, 10 Live call",05,2780
+dev,v3_he,answer,איך מוסיפים רכיב בלי לגרור אותו?,True,False,"06 Scenario steps, 05 Scenario",05,1177
+dev,v3_en,answer,How do I add a component without dragging?,True,False,"06 Scenario steps, 05 Scenario",05,1477
+dev,v3_he,answer,איך מתאימים תבניות בזמן ייבוא?,True,False,"08 Template, 05 Scenario",05,1637
+dev,v3_en,answer,How are templates matched during import?,True,False,"08 Template, 05 Scenario",05,1637
+dev,v3_he,answer,מה ההבדל בין EXPECT ל-SEND?,True,False,"06 Scenario steps, 05 Scenario, 01 Overview",06,2018
+dev,v3_en,answer,What is the difference between EXPECT and SEND?,True,False,"06 Scenario steps, 05 Scenario, 04 Bot (agent)",06,1945
+dev,v3_he,answer,איך תרחיש יכול לקבל מייל?,True,False,"05 Scenario, 04 Bot (agent), 24 Mail",06,1926
+dev,v3_en,answer,How can a scenario receive email?,True,False,"05 Scenario, 06 Scenario steps, 24 Mail",06,1922
+dev,v3_he,answer,אילו מצבי התאמה קיימים?,True,False,"05 Scenario, 06 Scenario steps, 08 Template",06,1473
+dev,v3_en,answer,What matching modes are available?,True,False,"05 Scenario, 06 Scenario steps, 08 Template",06,1753
+dev,v3_he,answer,איך מייצרים תבנית התאמה?,True,False,"08 Template, 05 Scenario",06,1307
+dev,v3_en,answer,How can I generate a matching pattern?,True,False,"05 Scenario, 08 Template, 18 API Explorer",06,2100
+dev,v3_he,answer,אפשר להגדיר זמן המתנה לרכיב בודד?,True,False,"05 Scenario, 06 Scenario steps, 09 Schedule",06,2102
+dev,v3_en,answer,Can I set a timeout for an individual step?,False,True,,06,1399
+dev,v3_he,answer,מהם שני מצבי הקלט?,True,False,"05 Scenario, 06 Scenario steps, 03 Phone",06,2056
+dev,v3_en,answer,What are the two input modes?,True,False,"05 Scenario, 06 Scenario steps, 13 Load test",06,2057
+dev,v3_he,answer,מה קורה כשהתשובה לא מתאימה?,True,False,"05 Scenario, 06 Scenario steps, 07 Playback, 08 Template",06,2659
+dev,v3_en,answer,What happens when a reply does not match?,True,False,"05 Scenario, 04 Bot (agent), 06 Scenario steps, 23 Opted-out number",06,2403
+dev,v3_he,answer,איך רכיב קוד SEND מייצר תשובה?,True,False,"06 Scenario steps, 05 Scenario, 18 API Explorer",06,2146
+dev,v3_en,answer,How does a SEND code card generate a reply?,True,False,"06 Scenario steps, 05 Scenario, 04 Bot (agent)",06,1930
+dev,v3_he,answer,איך רכיב קוד EXPECT בודק תשובה?,True,False,"06 Scenario steps, 05 Scenario",06,1333
+dev,v3_en,answer,How does an EXPECT code card judge a reply?,True,False,"06 Scenario steps, 05 Scenario, 13 Load test",06,2244
+dev,v3_he,answer,מהו Playback בעורך התרחישים?,False,True,,"07,17",1557
+dev,v3_en,answer,What is playback in the scenario designer?,False,True,,"07,17",1552
+dev,v3_he,answer,למה כדאי להשתמש ב-Playback?,True,False,"07 Playback, 01 Overview, 05 Scenario",07,2015
+dev,v3_en,answer,Why should I use playback?,True,False,"07 Playback, 05 Scenario, 10 Live call",07,2009
+dev,v3_he,answer,האם Playback באמת שולח הודעות?,True,False,"07 Playback, 01 Overview, 14 Settings",07,1986
+dev,v3_en,answer,Does playback actually send messages?,True,False,"07 Playback, 05 Scenario, 04 Bot (agent)",07,1762
+dev,v3_he,answer,איך חוזרים לעריכה אחרי Playback?,True,False,"07 Playback, 05 Scenario, 11 Finished call",07,2299
+dev,v3_en,answer,How do I return to editing after playback?,True,False,"07 Playback, 05 Scenario, 11 Finished call",07,2297
+dev,v3_he,answer,מהי תבנית הודעה?,True,False,"08 Template, 05 Scenario",08,1022
+dev,v3_en,answer,What is a message template?,False,True,,08,757
+dev,v3_he,answer,למה צריך תבניות הודעה?,True,False,"08 Template, 05 Scenario",08,1785
+dev,v3_en,answer,Why are message templates needed?,True,False,"08 Template, 05 Scenario",08,1782
+dev,v3_he,answer,איך עובד אישור תבניות?,True,False,"08 Template, 05 Scenario",08,1803
+dev,v3_en,answer,How does template approval work?,True,False,"08 Template, 05 Scenario",08,1789
+dev,v3_he,answer,האם תבניות משותפות בין טלפוני Cloud API?,True,False,"08 Template, 18 API Explorer, 19 API reference",08,2723
+dev,v3_en,answer,Are templates shared between Cloud API phones?,True,False,"08 Template, 05 Scenario, 03 Phone",08,2361
+dev,v3_he,answer,איך שולחים תבנית לבדיקה?,True,False,"08 Template, 05 Scenario",08,1615
+dev,v3_en,answer,How do I test-send a template?,True,False,"08 Template, 05 Scenario, 07 Playback",08,1910
+dev,v3_he,answer,איך משתמשים בתבנית בתוך תרחיש?,True,False,"05 Scenario, 08 Template",08,2116
+dev,v3_en,answer,How do I use a template inside a scenario?,False,True,,08,1402
+dev,v3_he,answer,מהו תזמון?,True,False,"09 Schedule, 01 Overview, 05 Scenario",09,2832
+dev,v3_en,answer,What is a schedule?,True,False,"09 Schedule, 05 Scenario",09,2140
+dev,v3_he,answer,איך יוצרים שיחה מתוזמנת?,True,False,"05 Scenario, 09 Schedule",09,1833
+dev,v3_en,answer,How do I create a scheduled call?,False,True,,09,938
+dev,v3_he,answer,מה יכול למנוע התחלת שיחה מתוזמנת?,True,False,"09 Schedule, 05 Scenario, 04 Bot (agent)",09,2121
+dev,v3_en,answer,What can prevent a scheduled call from starting?,True,False,"09 Schedule, 05 Scenario, 10 Live call",09,2208
+dev,v3_he,answer,האם הרצת תזמון עכשיו מתבצעת ממש מיידית?,True,False,"09 Schedule, 05 Scenario, 13 Load test",09,1963
+dev,v3_en,answer,Is running a schedule now truly instantaneous?,True,False,"09 Schedule, 05 Scenario, 13 Load test",09,2122
+dev,v3_he,answer,אפשר להריץ תזמון שכבר נמצא במצב firing?,True,False,"09 Schedule, 05 Scenario",09,1521
+dev,v3_en,answer,Can I run a schedule that is already firing?,True,False,"09 Schedule, 05 Scenario",09,1678
+dev,v3_he,answer,איזה מידע מופיע בחלונית השיחה החיה?,True,False,"10 Live call, 12 Chat, 11 Finished call",10,2138
+dev,v3_en,answer,What information appears in the live call panel?,True,False,"10 Live call, 11 Finished call",10,1803
+dev,v3_he,answer,מה עושים שני הכפתורים בחלונית השיחה?,True,False,"05 Scenario, 06 Scenario steps, 12 Chat",10,1984
+dev,v3_en,answer,What do the two live call buttons do?,True,False,"10 Live call, 05 Scenario, 06 Scenario steps",10,2030
+dev,v3_he,answer,למה מופיעה אזהרה על כמה שיחות פעילות?,True,False,"05 Scenario, 10 Live call, 11 Finished call",10,2117
+dev,v3_en,answer,Why do I see a warning about multiple active calls?,True,False,"03 Phone, 10 Live call, 11 Finished call, 13 Load test",10,2697
+dev,v3_he,answer,למה אין חלונית שיחה חיה?,True,False,"10 Live call, 12 Chat, 05 Scenario",10,1918
+dev,v3_en,answer,Why is there no live call panel?,True,False,"10 Live call, 05 Scenario, 13 Load test",10,1712
+dev,v3_he,answer,איפה מוצאים שיחות שהסתיימו?,True,False,"11 Finished call, 10 Live call",11,1963
+dev,v3_en,answer,Where do I find completed calls?,True,False,"11 Finished call, 10 Live call",11,1963
+dev,v3_he,answer,איך קוראים את תרשים זרימת השיחה?,True,False,"05 Scenario, 11 Finished call, 10 Live call",11,2113
+dev,v3_en,answer,How do I read the call flow diagram?,True,False,"05 Scenario, 10 Live call, 11 Finished call, 08 Template",11,2401
+dev,v3_he,answer,מה מוצג בלשונית Events?,True,False,"05 Scenario, 01 Overview, 10 Live call, 11 Finished call",11,2792
+dev,v3_en,answer,What is shown in the Events tab?,True,False,"05 Scenario, 06 Scenario steps, 10 Live call, 11 Finished call",11,2545
+dev,v3_he,answer,איך משתמשים יחד באירועים ובתרשים הזרימה?,True,False,"05 Scenario, 06 Scenario steps, 03 Phone",11,1769
+dev,v3_en,answer,How do I use events and the flow diagram together?,True,False,"05 Scenario, 06 Scenario steps, 03 Phone",11,1463
+dev,v3_he,answer,איך עובדת רשימת השיחות?,True,False,"05 Scenario, 04 Bot (agent), 12 Chat, 01 Overview",12,2186
+dev,v3_en,answer,How does the conversation list work?,True,False,"05 Scenario, 12 Chat, 11 Finished call, 10 Live call",12,2590
+dev,v3_he,answer,מה עושה כפתור Connect בצ׳אט?,True,False,"03 Phone, 04 Bot (agent), 12 Chat",12,1633
+dev,v3_en,answer,What does the Connect button in chat do?,True,False,"12 Chat, 04 Bot (agent), 05 Scenario, 10 Live call",12,2503
+dev,v3_he,answer,מהו חלון ההודעות של 24 שעות?,True,False,"08 Template, 05 Scenario, 12 Chat",12,1833
+dev,v3_en,answer,What is the 24-hour messaging window?,True,False,"05 Scenario, 09 Schedule, 13 Load test, 10 Live call",12,2665
+dev,v3_he,answer,איך שולחים תבנית מתוך הצ׳אט?,True,False,"08 Template, 05 Scenario, 12 Chat",12,2142
+dev,v3_en,answer,How do I send a template from chat?,True,False,"08 Template, 12 Chat",12,1514
+dev,v3_he,answer,איך מדמים לחיצה על כפתור בצ׳אט?,True,False,"05 Scenario, 06 Scenario steps, 12 Chat",12,2300
+dev,v3_en,answer,How do I simulate a button press in chat?,False,True,,12,779
+dev,v3_he,answer,מהן הרצות מקביליות?,True,False,"13 Load test, 05 Scenario","13,19",1651
+dev,v3_en,answer,What are parallel executions?,True,False,"13 Load test, 05 Scenario, 06 Scenario steps","13,19",2097
+dev,v3_he,answer,אילו ישויות נוצרות בהרצה מקבילית?,True,False,"13 Load test, 05 Scenario",13,1809
+dev,v3_en,answer,What objects are created by an execution?,True,False,"13 Load test, 05 Scenario, 06 Scenario steps",13,1943
+dev,v3_he,answer,איך יוצרים הרצה מקבילית?,True,False,"05 Scenario, 13 Load test, 06 Scenario steps",13,2096
+dev,v3_en,answer,How do I create a parallel execution?,True,False,"13 Load test, 05 Scenario",13,1338
+dev,v3_he,answer,איך בוחרים טלפוני יעד להרצה?,True,False,"03 Phone, 04 Bot (agent), 05 Scenario",13,2097
+dev,v3_en,answer,How do I select target phones for an execution?,True,False,"03 Phone, 13 Load test",13,1628
+dev,v3_he,answer,איך בוחרים מקור להרצה?,True,False,"05 Scenario, 09 Schedule, 13 Load test",13,1961
+dev,v3_en,answer,How do I select the source for an execution?,True,False,"13 Load test, 05 Scenario, 09 Schedule",13,1982
+dev,v3_he,answer,מה המשמעות של Pending בהרצה?,True,False,"05 Scenario, 10 Live call, 11 Finished call, 13 Load test",13,2877
+dev,v3_en,answer,What does pending mean for an execution?,True,False,"13 Load test, 11 Finished call, 10 Live call",13,2403
+dev,v3_he,answer,איך מפעילים הרצה?,True,False,"05 Scenario, 07 Playback, 13 Load test",13,1777
+dev,v3_en,answer,How do I run an execution?,True,False,"13 Load test, 05 Scenario, 07 Playback",13,1624
+dev,v3_he,answer,איך מאמתים את מספר הטלפון שלי?,True,False,"03 Phone, 04 Bot (agent), 23 Opted-out number",14,1622
+dev,v3_en,answer,How do I verify my phone number?,True,False,"02 Signing in, 14 Settings, 03 Phone, 23 Opted-out number",14,2266
+dev,v3_he,answer,מה קורה לאימות כשמשנים מספר?,True,False,"05 Scenario, 08 Template, 03 Phone",14,1780
+dev,v3_en,answer,What happens to verification when I change my number?,True,False,"03 Phone, 14 Settings, 23 Opted-out number",14,1939
+dev,v3_he,answer,איך מנהלים דומיינים מורשים?,True,False,"08 Template, 05 Scenario, 25 Plan and billing",14,2099
+dev,v3_en,answer,How do I manage trusted domains?,True,False,"08 Template, 14 Settings, 18 API Explorer",14,2283
+dev,v3_he,answer,איך מגדירים התראות במייל?,True,False,"14 Settings, 24 Mail",14,1472
+dev,v3_en,answer,How do I configure email notifications?,True,False,"14 Settings, 24 Mail",14,1471
+dev,v3_he,answer,איך עוברים למצב כהה?,True,False,"14 Settings, 05 Scenario, 10 Live call",14,2028
+dev,v3_en,answer,How do I switch to dark mode?,True,False,"14 Settings, 02 Signing in, 18 API Explorer, 22 Languages",14,2299
+dev,v3_he,answer,למה כדאי להשתמש במספר טלפון נקי?,True,False,"03 Phone, 23 Opted-out number, 24 Mail",15,1783
+dev,v3_en,answer,Why should I use a clean phone number?,True,False,"03 Phone, 23 Opted-out number, 20 Rented phone, 21 SMS",15,2321
+dev,v3_he,answer,האם צריך להשאיר את הטלפון המקושר מחובר לאינטרנט?,True,False,"03 Phone, 04 Bot (agent), 10 Live call, 11 Finished call",15,2385
+dev,v3_en,answer,Should I keep the linked phone online?,True,False,"03 Phone, 20 Rented phone, 24 Mail",15,1829
+dev,v3_he,answer,איך מקבלים עזרה בהגדרת המערכת?,True,False,"01 Overview, 02 Signing in, 14 Settings, 05 Scenario","14,15",2205
+dev,v3_en,answer,How do I get help with my setup?,True,False,"02 Signing in, 05 Scenario, 14 Settings, 25 Plan and billing","14,15",1957
+dev,v3_he,answer,"הוספתי בוט ושום דבר לא עובד, מה לבדוק?",True,False,"04 Bot (agent), 05 Scenario, 03 Phone",16,1769
+dev,v3_en,answer,I added an agent but nothing works. What should I check?,True,False,"04 Bot (agent), 05 Scenario, 12 Chat",16,2130
+dev,v3_he,answer,למה שיחה לא מתחילה עבור הבוט שלי?,True,False,"04 Bot (agent), 05 Scenario, 12 Chat",16,1972
+dev,v3_en,answer,Why won't a call start for my agent?,True,False,"04 Bot (agent), 10 Live call, 11 Finished call",16,2080
+dev,v3_he,answer,למה הטלפון מופיע כמנותק?,True,False,"03 Phone, 13 Load test, 20 Rented phone, 21 SMS",16,2260
+dev,v3_en,answer,Why does my phone show disconnected?,True,False,"03 Phone, 12 Chat, 20 Rented phone, 21 SMS",16,2507
+dev,v3_he,answer,למה השיחה פגה למרות שהנמען ענה?,True,False,"05 Scenario, 11 Finished call, 10 Live call, 12 Chat",16,2773
+dev,v3_en,answer,Why did my call expire even though the recipient replied?,True,False,"05 Scenario, 10 Live call, 11 Finished call, 04 Bot (agent)",16,2709
+dev,v3_he,answer,למה עוזר יצירת התבניות לא מייצר ביטוי?,True,False,"08 Template, 05 Scenario",16,1179
+dev,v3_en,answer,Why won't the pattern assistant generate a pattern?,True,False,"05 Scenario, 08 Template, 04 Bot (agent)",16,1468
+dev,v3_he,answer,למה חסר שם בהודעה שנשלחה?,True,False,"08 Template, 05 Scenario, 12 Chat",16,1671
+dev,v3_en,answer,Why is a name missing from my sent message?,True,False,"08 Template, 05 Scenario, 11 Finished call",16,2188
+dev,v3_he,answer,למה רכיב הקוד לא שמר שום ערך?,True,False,"06 Scenario steps, 05 Scenario, 18 API Explorer",16,2144
+dev,v3_en,answer,Why did my code step store nothing?,True,False,"06 Scenario steps, 05 Scenario, 13 Load test",16,1786
+dev,v3_he,answer,למה עריכת תרחיש שינתה דוחות ישנים?,True,False,"05 Scenario, 01 Overview, 08 Template",16,2172
+dev,v3_en,answer,Why did editing a scenario change my old reports?,False,True,,16,936
+dev,v3_he,answer,למה אי אפשר לפרסם תרחיש?,True,False,"05 Scenario, 08 Template, 09 Schedule",16,1951
+dev,v3_en,answer,Why is publishing blocked?,True,False,"05 Scenario, 08 Template, 13 Load test, 25 Plan and billing",16,2531
+dev,v3_he,answer,למה כפתור השמירה מושבת?,True,False,"05 Scenario, 08 Template, 13 Load test",16,2102
+dev,v3_en,answer,Why is the Save button disabled?,True,False,"05 Scenario, 07 Playback, 13 Load test, 06 Scenario steps",16,2533
+dev,v3_he,answer,למה התבנית שלי ממתינה לאישור כל כך הרבה זמן?,True,False,"08 Template, 05 Scenario",16,1643
+dev,v3_en,answer,Why has my template been pending for so long?,False,True,,16,920
+dev,v3_he,answer,למה התבנית שלי לא מופיעה בעורך?,True,False,"08 Template, 05 Scenario",16,1793
+dev,v3_en,answer,Why is my template missing from the designer?,True,False,"08 Template, 05 Scenario",16,1814
+dev,v3_he,answer,למה השמירה נכשלת בגלל דומיין לא מורשה?,True,False,"05 Scenario, 08 Template, 13 Load test, 25 Plan and billing",16,2076
+dev,v3_en,answer,Why does saving fail with not in trusted domains?,True,False,"05 Scenario, 07 Playback, 13 Load test, 14 Settings",16,2072
+dev,v3_he,answer,למה ההרצה שלי תקועה במצב Pending?,True,False,"05 Scenario, 13 Load test, 10 Live call",16,1876
+dev,v3_en,answer,Why is my execution stuck on pending?,True,False,"13 Load test, 05 Scenario, 10 Live call, 11 Finished call",16,2542
+dev,v3_he,answer,למה תזמון פעיל אף פעם לא מופעל?,True,False,"09 Schedule, 05 Scenario, 13 Load test",16,2089
+dev,v3_en,answer,Why does an active schedule never fire?,True,False,"09 Schedule, 05 Scenario",16,1203
+dev,v3_he,answer,מה ההבדל בין טיוטה לתרחיש שניתן להריץ?,True,False,"05 Scenario, 08 Template, 01 Overview","05,17",1843
+dev,v3_en,answer,What is the difference between a draft and a runnable scenario?,True,False,"05 Scenario, 06 Scenario steps, 07 Playback","05,17",1599
+dev,v3_he,answer,מהו API Explorer?,False,True,,18,1093
+dev,v3_en,answer,What is the API Explorer?,False,True,,18,1097
+dev,v3_he,answer,איך שולחים בקשה מתוך API Explorer?,True,False,"18 API Explorer, 19 API reference",18,2275
+dev,v3_en,answer,How do I send a request from API Explorer?,False,True,,18,1074
+dev,v3_he,answer,איך בודקים תשובה של API?,True,False,"18 API Explorer, 19 API reference",18,1832
+dev,v3_en,answer,How do I inspect an API response?,True,False,"18 API Explorer, 19 API reference",18,1851
+dev,v3_he,answer,איך מעתיקים בקשת API כפקודת curl?,True,False,"18 API Explorer, 19 API reference, 05 Scenario",18,2342
+dev,v3_en,answer,How do I copy an API request as curl?,True,False,"18 API Explorer, 19 API reference, 05 Scenario",18,2343
+dev,v3_he,answer,האם בקשות ב-API Explorer יכולות לשנות מידע אמיתי?,True,False,"18 API Explorer, 19 API reference",18,1864
+dev,v3_en,answer,Can API Explorer requests change real data?,True,False,"18 API Explorer, 19 API reference, 05 Scenario",18,2341
+dev,v3_he,answer,איך עובד אימות מול ה-API?,True,False,"18 API Explorer, 19 API reference, 01 Overview",19,2849
+dev,v3_en,answer,How does API authentication work?,True,False,"18 API Explorer, 19 API reference",19,1689
+dev,v3_he,answer,איזה API בודק אם אפשר להוסיף טלפון?,True,False,"18 API Explorer, 19 API reference, 03 Phone",19,1985
+dev,v3_en,answer,Which API checks whether I can add a phone?,True,False,"18 API Explorer, 19 API reference, 03 Phone, 04 Bot (agent)",19,2723
+dev,v3_he,answer,איזה API מחזיר את המשתמש הנוכחי?,True,False,"18 API Explorer, 19 API reference",19,2138
+dev,v3_en,answer,Which API returns the current user?,False,True,,19,1097
+dev,v3_he,answer,איך שולחים הודעת טקסט דרך ה-API?,True,False,"18 API Explorer, 19 API reference, 21 SMS",19,2599
+dev,v3_en,answer,How do I send a text message through the API?,False,True,,19,1073
+dev,v3_he,answer,איזה endpoint מחזיר אנשי קשר פעילים בטלפון?,True,False,"19 API reference, 03 Phone, 04 Bot (agent)",19,2252
+dev,v3_en,answer,Which endpoint lists active contacts for a phone?,False,True,,19,1066
+dev,v3_he,answer,איך שולפים עמוד הודעות משיחה דרך ה-API?,True,False,"18 API Explorer, 19 API reference, 01 Overview",19,2720
+dev,v3_en,answer,How do I retrieve a page of conversation messages via API?,False,True,,19,1084
+dev,v3_he,answer,איך מפרסמים תרחיש דרך ה-API?,True,False,"05 Scenario, 18 API Explorer, 19 API reference",19,2488
+dev,v3_en,answer,How do I publish a scenario through the API?,False,True,,19,783
+dev,v3_he,answer,איך יוצרים תזמון דרך ה-API?,True,False,"18 API Explorer, 19 API reference, 09 Schedule",19,2193
+dev,v3_en,answer,How do I create a schedule via API?,False,True,,19,1096
+dev,v3_he,answer,מהו טלפון מושכר?,True,False,"20 Rented phone, 21 SMS, 24 Mail, 25 Plan and billing",20,2588
+dev,v3_en,answer,What is a rented phone?,True,False,"20 Rented phone, 21 SMS, 24 Mail, 25 Plan and billing",20,2436
+dev,v3_he,answer,איך שוכרים טלפון?,True,False,"20 Rented phone, 21 SMS, 24 Mail",20,1992
+dev,v3_en,answer,How do I rent a phone?,True,False,"20 Rented phone, 21 SMS, 24 Mail, 25 Plan and billing",20,2438
+dev,v3_he,answer,איך מזהים טלפון מושכר ברשימת הטלפונים?,True,False,"03 Phone, 20 Rented phone, 21 SMS",20,1991
+dev,v3_en,answer,How can I identify a rented phone in the phone list?,False,True,,20,782
+dev,v3_he,answer,אילו התראות מקבלים לפני סיום השכירות?,True,False,"05 Scenario, 11 Finished call, 14 Settings, 25 Plan and billing",20,2318
+dev,v3_en,answer,What warnings do I get before rental expiry?,True,False,"20 Rented phone, 25 Plan and billing",20,1874
+dev,v3_he,answer,האם אקבל הודעת SMS לגבי השכירות?,True,False,"25 Plan and billing, 21 SMS, 14 Settings",20,1760
+dev,v3_en,answer,Will I receive a text message about my rental?,True,False,"20 Rented phone, 21 SMS, 25 Plan and billing, 14 Settings",20,2716
+dev,v3_he,answer,איך מסיימים שכירות טלפון?,True,False,"20 Rented phone, 25 Plan and billing, 21 SMS",20,1971
+dev,v3_en,answer,How do I end a rental?,True,False,"20 Rented phone, 25 Plan and billing",20,1677
+dev,v3_he,answer,מהי תכונת SMS בטלפונים מושכרים?,True,False,"21 SMS, 20 Rented phone",21,1520
+dev,v3_en,answer,What is the SMS feature on rented phones?,True,False,"20 Rented phone, 21 SMS",21,1521
+dev,v3_he,answer,איפה רואים שיחות SMS?,True,False,"21 SMS, 10 Live call, 11 Finished call",21,2060
+dev,v3_en,answer,Where can I see SMS conversations?,True,False,"21 SMS, 11 Finished call, 10 Live call, 12 Chat",21,3192
+dev,v3_he,answer,איך קוראים שיחת SMS?,True,False,"21 SMS, 22 Languages, 23 Opted-out number",21,1928
+dev,v3_en,answer,How do I read an SMS conversation?,True,False,"21 SMS, 11 Finished call, 12 Chat",21,2198
+dev,v3_he,answer,מה לבדוק כאשר SMS לא מגיע?,True,False,"21 SMS, 23 Opted-out number, 14 Settings",21,1770
+dev,v3_en,answer,What should I check when an SMS doesn't arrive?,True,False,"21 SMS, 14 Settings, 23 Opted-out number",21,1926
+dev,v3_he,answer,מה ההבדל בין הגדרות שפה ומדינה?,True,False,"22 Languages, 14 Settings",22,1290
+dev,v3_en,answer,What is the difference between language and country settings?,True,False,"22 Languages, 14 Settings",22,1153
+dev,v3_he,answer,איך משנים את שפת הממשק?,True,False,"22 Languages, 14 Settings",22,1774
+dev,v3_en,answer,How do I change the interface language?,True,False,"22 Languages, 14 Settings",22,1775
+dev,v3_he,answer,איך מוגדרות מדינות בשדה מספר הטלפון?,True,False,"22 Languages, 23 Opted-out number",22,1801
+dev,v3_en,answer,How are countries handled in the phone number field?,True,False,"22 Languages, 03 Phone, 20 Rented phone, 21 SMS",22,2734
+dev,v3_he,answer,על מה משפיעה הגדרת שפת האם של הנמען?,True,False,"22 Languages, 05 Scenario, 08 Template",22,2082
+dev,v3_en,answer,What does the recipient's mother tongue setting affect?,True,False,"05 Scenario, 08 Template, 22 Languages",22,1925
+dev,v3_he,answer,מה המשמעות של סימון בוט כ-Unwanted?,True,False,"23 Opted-out number, 04 Bot (agent)","16,23",1632
+dev,v3_en,answer,What does unwanted mean for an agent?,True,False,"23 Opted-out number, 04 Bot (agent)","16,23",1493
+dev,v3_he,answer,מה כוללת ההודעה הראשונה לגבי הסרה?,True,False,"08 Template, 05 Scenario, 23 Opted-out number",23,1963
+dev,v3_en,answer,What is included in the first message regarding unsubscribe?,True,False,"08 Template, 23 Opted-out number, 05 Scenario",23,1966
+dev,v3_he,answer,מה ההבדל בין STOP לקישור ההסרה?,True,False,"05 Scenario, 08 Template, 23 Opted-out number",23,2121
+dev,v3_en,answer,What is the difference between STOP and the unsubscribe link?,True,False,"08 Template, 23 Opted-out number, 05 Scenario",23,2121
+dev,v3_he,answer,האם בקשת הסרה חלה בכל המערכת?,True,False,"05 Scenario, 08 Template, 23 Opted-out number",23,2121
+dev,v3_en,answer,Does an unsubscribe apply across the system?,True,False,"05 Scenario, 08 Template, 23 Opted-out number, 25 Plan and billing",23,2404
+dev,v3_he,answer,איך מבטלים סטטוס Unwanted?,False,True,,23,936
+dev,v3_en,answer,How can unwanted status be reversed?,True,False,"23 Opted-out number, 05 Scenario, 10 Live call",23,1895
+dev,v3_he,answer,איפה מוצאים את כתובת המייל של הטלפון?,True,False,"24 Mail, 03 Phone, 20 Rented phone",24,1985
+dev,v3_en,answer,Where do I find a phone's email address?,True,False,"24 Mail, 20 Rented phone, 21 SMS",24,1987
+dev,v3_he,answer,למה משמשת כתובת המייל של הטלפון?,True,False,"24 Mail, 03 Phone, 25 Plan and billing","06,24",1762
+dev,v3_en,answer,What is the phone email feature used for?,True,False,"04 Bot (agent), 24 Mail, 03 Phone","06,24",1763
+dev,v3_he,answer,איפה קוראים מיילים נכנסים?,True,False,"24 Mail, 11 Finished call, 10 Live call",24,2263
+dev,v3_en,answer,Where can I read incoming mail?,True,False,"24 Mail, 10 Live call, 11 Finished call",24,2261
+dev,v3_he,answer,מה המשמעות של הסטטוסים של המיילים?,True,False,"24 Mail, 01 Overview, 11 Finished call",24,2270
+dev,v3_en,answer,What do the mail statuses mean?,True,False,"24 Mail, 01 Overview, 25 Plan and billing",24,2174
+dev,v3_he,answer,איך משתמשים במייל נכנס בתרחיש?,True,False,"05 Scenario, 06 Scenario steps, 24 Mail",24,1801
+dev,v3_en,answer,How do I use incoming mail in a scenario?,False,True,,24,934
+dev,v3_he,answer,מה קורה למיילים כשהשכירות מסתיימת?,True,False,"24 Mail, 25 Plan and billing, 20 Rented phone","16,24",2136
+dev,v3_en,answer,What happens to mail when a rental ends?,True,False,"20 Rented phone, 24 Mail, 25 Plan and billing","16,24",2134
+dev,v3_he,answer,אילו משאבים מוגבלים לפי המסלול שלי?,True,False,"25 Plan and billing, 05 Scenario, 13 Load test",25,1937
+dev,v3_en,answer,What resources does my plan limit?,True,False,"25 Plan and billing, 01 Overview, 14 Settings",25,1989
+dev,v3_he,answer,איך מחושב חיוב שכירות טלפון לפי שעה?,True,False,"25 Plan and billing, 20 Rented phone, 21 SMS",25,1969
+dev,v3_en,answer,How is hourly phone rental charged?,True,False,"20 Rented phone, 25 Plan and billing, 21 SMS",25,1969
+dev,v3_he,answer,מה קורה כשמגיעים למגבלת המסלול?,True,False,"05 Scenario, 09 Schedule, 25 Plan and billing, 23 Opted-out number",25,2571
+dev,v3_en,answer,What happens when I reach my plan limit?,True,False,"25 Plan and billing, 01 Overview, 14 Settings",25,2299
+dev,v3_he,answer,איך משנים מסלול?,True,False,"05 Scenario, 09 Schedule, 03 Phone",25,1964
+dev,v3_en,answer,How do I change my plan?,True,False,"25 Plan and billing, 14 Settings",25,1312
+dev,v3_he,answer,איך משלמים את החשבון?,True,False,"25 Plan and billing, 02 Signing in, 14 Settings",25,1964
+dev,v3_en,answer,How do I pay my bill?,True,False,"25 Plan and billing, 02 Signing in, 14 Settings",25,2269
+dev,v3_he,answer,איפה פותחים את אפשרות Playback?,True,False,"07 Playback, 05 Scenario",07,1497
+dev,v3_en,answer,Where do I open the playback feature?,True,False,"07 Playback, 05 Scenario, 10 Live call",07,2183
+dev,v3_he,answer,אילו מגבלות חשוב להכיר לגבי SMS בטלפונים מושכרים?,True,False,"20 Rented phone, 21 SMS, 25 Plan and billing",21,2134
+dev,v3_en,answer,What limitations should I know about SMS on rented phones?,False,True,,21,783
+dev,v3_he,answer,מה המשמעות של שיחה במצב Aborted?,True,False,"05 Scenario, 11 Finished call, 10 Live call",17,2272
+dev,v3_en,answer,What does an aborted call mean?,True,False,"05 Scenario, 11 Finished call, 10 Live call, 04 Bot (agent)",17,2724
+dev,v3_he,answer,איך בודקים תרחיש לפני שמפעילים אותו מול נמען?,True,False,"05 Scenario, 07 Playback, 01 Overview",05,2217
+dev,v3_en,answer,How can I test a scenario before sending it out?,False,True,,05,945
+holdout,holdout_he,answer,האם פתיחת Playback שולחת הודעות אמיתיות או מפעילה את הקוד המותאם שבתסריט?,True,False,"07 Playback, 05 Scenario, 04 Bot (agent)",07,1944
+holdout,holdout_he,answer,"תזמון נראה פעיל, אבל ביומן מופיע TWO_FACTOR_REQUIRED. מה צריך לעשות?",True,False,"09 Schedule, 14 Settings, 10 Live call",09,2036
+holdout,holdout_he,answer,החלפתי את התסריט בתזמון. מאיפה נקבע כעת הסוכן שאליו הוא יפנה?,True,False,"09 Schedule, 05 Scenario, 04 Bot (agent)",09,2133
+holdout,holdout_he,answer,לחצתי Play בתזמון והוא לא התחיל באותה אלפית שנייה. האם זה בהכרח כשל?,True,False,"09 Schedule, 07 Playback, 05 Scenario",09,2133
+holdout,holdout_he,answer,אפשר ללחוץ שוב Play כשהתזמון כבר במצב firing?,True,False,"07 Playback, 05 Scenario",09,1653
+holdout,holdout_he,answer,איפה אראה שתזמון לא רץ כי הטלפון מנותק או שלסוכן כבר יש שיחה פעילה?,True,False,"09 Schedule, 03 Phone, 04 Bot (agent), 10 Live call",09,2327
+holdout,holdout_he,answer,למה הפאנל של השיחה החיה מפסיק להתעדכן כשאני עובר ללשונית אחרת בדפדפן?,True,False,"10 Live call, 12 Chat",10,1761
+holdout,holdout_he,answer,"אם אני עוצר שיחה באמצעות End call, היא תסומן ככישלון?",True,False,"05 Scenario, 11 Finished call, 03 Phone",10,2054
+holdout,holdout_he,answer,הפאנל מציג כמה שיחות פעילות לאותו סוכן. מה אומר המדריך לעשות?,True,False,"04 Bot (agent), 05 Scenario, 10 Live call, 12 Chat",10,2707
+holdout,holdout_he,answer,ערכתי תסריט אחרי הרצה. האם התרשים בדוח הישן יציג את הגרסה החדשה?,True,False,"05 Scenario, 07 Playback, 11 Finished call",11,1885
+holdout,holdout_he,answer,בדוח של שיחה שהסתיימה יש שלבים בצבע דהוי. מה המשמעות שלהם?,True,False,"11 Finished call, 05 Scenario, 08 Template",11,1886
+holdout,holdout_he,answer,המספרים במסנני היסטוריית השיחות מתייחסים רק לעמוד הנוכחי?,True,False,"05 Scenario, 11 Finished call, 13 Load test",11,2045
+holdout,holdout_he,answer,שלחתי הודעה ללקוח. האם זה מאריך מחדש את חלון 24 השעות?,True,False,"05 Scenario, 08 Template, 03 Phone",12,1636
+holdout,holdout_he,answer,חלון 24 השעות סגור. האם לחיצה על שליחת טקסט חופשי מתנהגת אותו דבר ב־Cloud API וב־Baileys?,True,False,"18 API Explorer, 19 API reference, 05 Scenario",12,2055
+holdout,holdout_he,answer,מילאתי רק חלק מהפרמטרים של תבנית בצ׳אט. למה כפתור השליחה עדיין מושבת?,True,False,"08 Template, 05 Scenario, 12 Chat",12,2009
+holdout,holdout_he,answer,מה מסמלת הטילדה ~ לפני שם ברשימת השיחות?,True,False,"05 Scenario, 12 Chat, 04 Bot (agent)",12,2009
+holdout,holdout_he,answer,"כמה הודעות ישנות נטענות בכל פעם שגוללים למעלה, ומה אומר סימן + במונה?",True,False,"05 Scenario, 11 Finished call, 13 Load test, 25 Plan and billing",12,2810
+holdout,holdout_he,answer,בחרתי שפת ממשק בהגדרות ורק חלון ההגדרות השתנה. איך מחילים אותה על שאר היישום?,True,False,"14 Settings, 22 Languages, 05 Scenario",14,1965
+holdout,holdout_he,answer,מה תוקף קוד האימות וכמה ניסיונות יש לכל קוד?,True,False,"02 Signing in, 14 Settings, 25 Plan and billing",14,1990
+holdout,holdout_he,answer,"שמרתי את אותו מספר נייד בפורמט אחר, עם קידומת בינלאומית. האם האימות מתאפס?",True,False,"03 Phone, 23 Opted-out number, 21 SMS",14,1807
+holdout,holdout_he,answer,"הפעלתי התראות בדוא״ל, אבל איני מקבל הודעות על הרצות מוצלחות. איזו הגדרה כדאי לבדוק?",True,False,"14 Settings, 05 Scenario, 13 Load test",14,1647
+holdout,holdout_he,answer,העברתי למצב כהה במחשב. האם גם הטלפון יעבור למצב כהה דרך החשבון?,True,False,"04 Bot (agent), 14 Settings, 22 Languages",14,1924
+holdout,holdout_he,answer,קונסולת ה־API מציגה status 0. זה קוד HTTP שהשרת החזיר?,True,False,"18 API Explorer, 19 API reference",18,1723
+holdout,holdout_he,answer,"אם אלחץ Send על DELETE בקונסולת ה־API, זו רק הדמיה עם אישור נוסף?",True,False,"18 API Explorer, 19 API reference, 05 Scenario",18,2191
+holdout,holdout_he,no_info,מה אחוז הזמינות החודשי שמובטח בחוזה ה־SLA של ScenarioBot?,True,False,"25 Plan and billing, 01 Overview",,1719
+holdout,holdout_he,no_info,כל כמה שעות מתבצע גיבוי אוטומטי של נתוני החשבון?,True,False,"09 Schedule, 05 Scenario, 14 Settings, 25 Plan and billing",,2278
+holdout,holdout_he,no_info,"באיזה אלגוריתם מוצפנות הודעות שנשמרות במסד הנתונים, ובאיזה אורך מפתח?",True,False,"01 Overview, 14 Settings, 18 API Explorer",,2229
+holdout,holdout_he,no_info,באיזו מדינה ובאיזה מרכז נתונים נשמרים נתוני החשבון שלי?,True,False,"25 Plan and billing, 14 Settings, 22 Languages",,1920
+holdout,holdout_he,no_info,אחרי כמה ימים נמחקת אוטומטית היסטוריית השיחות לפי מדיניות שמירת הנתונים?,True,False,"01 Overview, 11 Finished call, 14 Settings, 25 Plan and billing",,2559
+holdout,holdout_he,no_info,מה סכום הפיצוי הכספי המדויק שמגיע לי אם השירות מושבת לשעתיים?,True,False,"25 Plan and billing, 01 Overview",,1728
+holdout,holdout_en,answer,"I have started deleting a phone, but Add Phone is still blocked. When will its slot become available?",True,False,"03 Phone, 20 Rented phone, 21 SMS",03,2332
+holdout,holdout_en,answer,"The phone deletion banner says it is stuck. Does the system retry, or do I need to start over?",True,False,"03 Phone, 05 Scenario, 13 Load test",03,2271
+holdout,holdout_en,answer,"Where can I find the time an agent changed state, rather than guessing from its last message?",True,False,"04 Bot (agent), 11 Finished call, 10 Live call",04,2424
+holdout,holdout_en,answer,I accidentally moved a step in the designer. Which keyboard shortcuts undo and redo my changes?,False,True,,05,782
+holdout,holdout_en,answer,"If I move a scenario file to a different phone, will its original agent assignment and published state come with it?",False,True,,05,943
+holdout,holdout_en,answer,Several scenarios could react to the same incoming message. Which setting determines which one wins?,True,False,"05 Scenario, 06 Scenario steps, 14 Settings",05,1952
+holdout,holdout_en,answer,Can I pause before the first message without adding a dummy step?,True,False,"05 Scenario, 06 Scenario steps, 07 Playback",06,2096
+holdout,holdout_en,answer,A value was saved several steps ago. Should my code read lastMessage.Value or variables to retrieve it?,True,False,"05 Scenario, 06 Scenario steps, 11 Finished call",06,2345
+holdout,holdout_en,answer,"I approved example.com, but a code card calling api.example.com still fails validation. Why?",True,False,"08 Template, 18 API Explorer, 19 API reference, 05 Scenario",06,2616
+holdout,holdout_en,answer,Is it safe to paste a service API key into a scenario code card that will be copied to several phones?,True,False,"05 Scenario, 06 Scenario steps, 18 API Explorer, 19 API reference",06,2616
+holdout,holdout_en,answer,What input does the code checker use when testing an EXPECT code card?,False,True,,06,789
+holdout,holdout_en,answer,"A new phone already has check_contact, but the sample templates have not appeared. Is that expected?",True,False,"08 Template, 05 Scenario, 03 Phone, 04 Bot (agent)",08,2056
+holdout,holdout_en,answer,An approved message template went back to pending after I edited its text. Is that expected?,False,True,,"08,19",952
+holdout,holdout_en,answer,"When loading older messages, why do I need a message ID as well as a timestamp in the paging cursor?",False,True,,19,949
+holdout,holdout_en,answer,How can I get the latest message for every agent on a phone without making one request per agent?,True,False,"03 Phone, 04 Bot (agent), 13 Load test",19,2215
+holdout,holdout_en,answer,Old conversation rows have no direction field. Which parameter helps the messages API identify which side sent them?,True,False,"19 API reference, 18 API Explorer, 05 Scenario, 11 Finished call",19,2709
+holdout,holdout_en,answer,Which route lets my browser download message media without exposing the agent address?,True,False,"04 Bot (agent), 05 Scenario, 12 Chat, 18 API Explorer",19,2617
+holdout,holdout_en,answer,"In a scenario list spanning my phones, how can I show the phone label and colour for each scenario?",True,False,"05 Scenario, 03 Phone, 13 Load test",19,1935
+holdout,holdout_en,answer,"After renaming a registered template, the next provider import created another row. What identifies the template across the two copies?",True,False,"08 Template, 05 Scenario, 13 Load test","08,19",1934
+holdout,holdout_en,answer,"For execution target search, how does an empty query behave compared with a numeric query?",False,True,,19,945
+holdout,holdout_en,answer,"If one interface label has no translation, does the entire screen switch to English?",True,False,"22 Languages, 05 Scenario, 10 Live call",22,2346
+holdout,holdout_en,answer,"Before I sign in, how does the site choose which language to offer alongside English?",True,False,"22 Languages, 02 Signing in",22,1664
+holdout,holdout_en,answer,A verification email arrives a few minutes before the scenario reaches its Receive mail card. Can the card still use it?,True,False,"05 Scenario, 06 Scenario steps, 24 Mail",24,1937
+holdout,holdout_en,answer,"An email is visible in the Mail tab but nothing was captured. How can I find whether sender, subject or value matching failed?",True,False,"24 Mail, 05 Scenario, 04 Bot (agent)",24,1935
+holdout,holdout_en,answer,"If I downgrade below my current number of phones, are my existing phones deleted?",True,False,"03 Phone, 20 Rented phone, 25 Plan and billing",25,2176
+holdout,holdout_en,answer,I upgraded for only three days and then downgraded. Is the monthly plan charge prorated?,True,False,"25 Plan and billing, 05 Scenario",25,1819
+holdout,holdout_en,answer,"When I make a payment that covers only part of my balance, which billing month is paid first?",True,False,"25 Plan and billing, 05 Scenario, 13 Load test",25,1792
+holdout,holdout_en,answer,My scenario stops although more steps are visible below it. Can an arrow deliberately end the flow without deleting those steps?,True,False,"05 Scenario, 06 Scenario steps, 07 Playback",06,1944
+holdout,holdout_en,answer,"Does Match case affect the email sender and subject filters, or just the extracted value?",True,False,"05 Scenario, 06 Scenario steps, 08 Template",24,1943
+holdout,holdout_en,answer,The initial sample_purchase_feedback template arrived rejected with INCORRECT_CATEGORY. Did provisioning fail?,True,False,"08 Template, 05 Scenario, 01 Overview",08,2026
+dev,ambig,clarify,איך מוסיפים חדש?,True,True,"05 Scenario, 08 Template, 03 Phone","04,05,08,09,13",1782
+dev,ambig,clarify,איפה רואים את הסטטוס?,True,True,"05 Scenario, 10 Live call, 11 Finished call, 13 Load test","03,04,05,08,13",2383
+dev,ambig,clarify,איך מסננים את הרשימה?,True,False,"05 Scenario, 08 Template, 13 Load test","08,09,21",1764
+dev,ambig,clarify,איך מחפשים?,True,False,"05 Scenario, 02 Signing in, 03 Phone, 12 Chat","04,21,24",2141
+dev,ambig,clarify,איך מוחקים?,True,True,"05 Scenario, 08 Template, 13 Load test, 25 Plan and billing","03,04,05,08",2046
+dev,ambig,clarify,למה זה אפור?,True,False,"05 Scenario, 08 Template, 13 Load test, 01 Overview","03,04,05,20",2292
+dev,ambig,clarify,איך מפעילים את זה עכשיו?,True,False,"01 Overview, 02 Signing in, 03 Phone, 04 Bot (agent)","07,09,13",2168
+dev,ambig,clarify,איך עורכים?,True,False,"05 Scenario, 08 Template, 06 Scenario steps, 03 Phone","04,05,14",2229
+dev,ambig,clarify,How do I add a new one?,True,True,"05 Scenario, 04 Bot (agent), 08 Template","04,05,08,09,13",1622
+dev,ambig,clarify,How do I delete it?,True,True,"05 Scenario, 08 Template, 03 Phone, 13 Load test","03,04,05,08",2067
+dev,ambig,clarify,Where do I see the status?,True,True,"01 Overview, 05 Scenario, 10 Live call, 13 Load test","03,04,05,08,13",2249
+dev,ambig,clarify,How do I run it now?,True,True,"05 Scenario, 07 Playback, 10 Live call, 13 Load test","07,09,13",2160
+holdout,ambig,clarify,איך מפרסמים?,True,True,"05 Scenario, 08 Template, 13 Load test, 25 Plan and billing","05,08",1914
+holdout,ambig,clarify,איך מריצים?,True,True,"05 Scenario, 07 Playback, 13 Load test","07,09,13",1463
+holdout,ambig,clarify,מה אומר הסטטוס הזה?,True,False,"01 Overview, 05 Scenario, 10 Live call, 11 Finished call","03,04,05,08,13",2791
+holdout,ambig,clarify,איך מנתקים?,True,False,"03 Phone, 04 Bot (agent), 12 Chat, 23 Opted-out number","03,20",2251
+holdout,ambig,clarify,איפה רואים את התוצאות?,True,True,"05 Scenario, 10 Live call, 11 Finished call, 13 Load test","07,11,13",2227
+holdout,ambig,clarify,איך מבטלים?,True,False,"05 Scenario, 08 Template, 23 Opted-out number","05,20,25",1630
+holdout,ambig,clarify,איך בודקים שזה מחובר?,True,True,"03 Phone, 04 Bot (agent), 10 Live call, 11 Finished call","03,04,20",1869
+holdout,ambig,clarify,איך יוצרים אחד חדש?,True,True,"05 Scenario, 08 Template, 01 Overview","04,05,08,09,13",1681
+holdout,ambig,clarify,How do I publish it?,True,True,"05 Scenario, 08 Template, 13 Load test, 09 Schedule","05,08",1738
+holdout,ambig,clarify,How do I search?,True,False,"05 Scenario, 02 Signing in, 18 API Explorer, 13 Load test","04,21,24",1636
+holdout,ambig,clarify,How do I disconnect it?,True,True,"03 Phone, 04 Bot (agent), 05 Scenario, 20 Rented phone","03,20",1157
+holdout,ambig,clarify,Where are the results?,True,True,"05 Scenario, 07 Playback, 11 Finished call, 13 Load test","07,11,13",983
