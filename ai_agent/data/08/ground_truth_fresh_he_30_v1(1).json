@@ -1,0 +1,476 @@
+[
+  {
+    "id": "HE001",
+    "chapter": "07-playback",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "מתי Playback שולח הודעות אמיתיות, ואיך בודקים רכיב קוד מותאם?"
+    },
+    "relevant": {
+      "record::07-playback#two-things-wear-the-same-name": 1,
+      "07-playback.md::1::0": 3,
+      "record::07-playback#simulation-reading-a-scenario-as-a-chat": 1,
+      "07-playback.md::2::0": 3,
+      "record::07-playback#starting-one": 1,
+      "07-playback.md::6::0": 3,
+      "07-playback.md::6::1": 3,
+      "record::05-scenarios#testing-before-it-goes-out": 1,
+      "05-scenarios.md::16::0": 3
+    },
+    "expected": {
+      "he": "פתיחת Playback בוחרת מצב לפי השיוך בתרחיש. ב־Simulation ההודעות מוצגות כתצוגה מקדימה ללא שליחה או יצירת שיחה. ב־Recording השליחה מתחילה אחרי Start Recording כשנבחרת תבנית פתיחה. עם None — start empty נוצרת שיחה בלי הודעת פתיחה. לבדיקת קוד מותאם משתמשים ב־Check code."
+    }
+  },
+  {
+    "id": "HE002",
+    "chapter": "09-schedules",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "he": "תזמון נראה פעיל, אבל ביומן מופיע TWO_FACTOR_REQUIRED. מה צריך לעשות?"
+    },
+    "relevant": {
+      "09-schedules.md::2::0": 3,
+      "record::09-schedules#creating-one": 1
+    },
+    "expected": {
+      "he": "יש לאמת את מספר הנייד דרך Settings → Two-step verification, בנתיב /settings/2fa. תזמון לא ירוץ עד לאימות."
+    }
+  },
+  {
+    "id": "HE003",
+    "chapter": "09-schedules",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "החלפתי את התסריט בתזמון. מאיפה נקבע כעת הסוכן שאליו הוא יפנה?"
+    },
+    "relevant": {
+      "09-schedules.md::2::0": 3,
+      "record::09-schedules#creating-one": 1
+    },
+    "expected": {
+      "he": "הסוכן נלקח מהתסריט ונדרס בכל החלפה של התסריט בתזמון; אין בחירה נפרדת של הסוכן בתזמון."
+    }
+  },
+  {
+    "id": "HE004",
+    "chapter": "09-schedules",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "לחצתי Play בתזמון והוא לא התחיל באותה אלפית שנייה. האם זה בהכרח כשל?"
+    },
+    "relevant": {
+      "09-schedules.md::6::0": 3
+    },
+    "expected": {
+      "he": "לא. Play מכניס את התזמון לתור לעכשיו, וה־Scheduler מפעיל אותו בטיק הבא; עיכוב קצר הוא תקין."
+    }
+  },
+  {
+    "id": "HE005",
+    "chapter": "09-schedules",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "אפשר ללחוץ שוב Play כשהתזמון כבר במצב firing?"
+    },
+    "relevant": {
+      "09-schedules.md::6::0": 3
+    },
+    "expected": {
+      "he": "לא. הפעולה מסורבת עד שהתזמון מסיים את ההפעלה הנוכחית."
+    }
+  },
+  {
+    "id": "HE006",
+    "chapter": "09-schedules",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איפה אראה שתזמון לא רץ כי הטלפון מנותק או שלסוכן כבר יש שיחה פעילה?"
+    },
+    "relevant": {
+      "09-schedules.md::9::0": 3,
+      "record::09-schedules#what-can-stop-a-scheduled-call": 1
+    },
+    "expected": {
+      "he": "ביומן של התזמון. גורמים אלה מופיעים ביומן ולא כהתראה."
+    }
+  },
+  {
+    "id": "HE007",
+    "chapter": "10-watching-a-call",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "כתבתי ב־WhatsApp במכשיר הבדיקה. איך מרעננים את הצ׳אט במסך ההקלטה?"
+    },
+    "relevant": {
+      "record::10-watching-a-call#two-keyboards-one-conversation": 1,
+      "10-watching-a-call.md::1::0": 3,
+      "record::10-watching-a-call#ending-it-early": 1,
+      "10-watching-a-call.md::3::0": 3
+    },
+    "expected": {
+      "he": "לחץ על ↻ במסך ההקלטה כדי לטעון מחדש את השיחה. אפשר לכתוב ב־WhatsApp במכשיר הבדיקה או בתיבת הצ׳אט של מסך ההקלטה."
+    }
+  },
+  {
+    "id": "HE008",
+    "chapter": "10-watching-a-call",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "מה קורה לשיחה כשאני לוחץ End, ואיפה אפשר לקרוא אותה אחר כך?"
+    },
+    "relevant": {
+      "record::10-watching-a-call#ending-it-early": 1,
+      "10-watching-a-call.md::3::0": 3,
+      "record::11-reading-a-call#getting-there-the-button": 1,
+      "11-reading-a-call.md::1::0": 3,
+      "11-reading-a-call.md::1::1": 3
+    },
+    "expected": {
+      "he": "לחיצה על End מסיימת את השיחה מיד. השיחה נשמרת בהיסטוריה ואפשר לקרוא אותה אחרי הסיום."
+    }
+  },
+  {
+    "id": "HE009",
+    "chapter": "16-troubleshooting",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "he": "מה ההנחיה במדריך לפתרון תקלות אם מתקבלת אזהרה על כמה שיחות פעילות לאותו בוט?"
+    },
+    "relevant": {
+      "record::16-troubleshooting#the-panel-warns-that-multiple-calls-are-active": 1,
+      "16-troubleshooting.md::28::0": 3
+    },
+    "expected": {
+      "he": "אם מוצגת האזהרה, דווח למפעילי המערכת. לפי פרק פתרון התקלות אמורה להיות רק שיחה פעילה אחת לכל בוט."
+    }
+  },
+  {
+    "id": "HE010",
+    "chapter": "11-reading-a-call",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "ערכתי תסריט אחרי הרצה. האם התרשים בדוח הישן יציג את הגרסה החדשה?"
+    },
+    "relevant": {
+      "11-reading-a-call.md::3::0": 3,
+      "record::11-reading-a-call#the-flow-chart": 1
+    },
+    "expected": {
+      "he": "לא. הדוח מציג את התסריט כפי שהיה בזמן ההרצה, מתוך snapshot שנשמר לכל שיחה."
+    }
+  },
+  {
+    "id": "HE011",
+    "chapter": "11-reading-a-call",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "בדוח של שיחה שהסתיימה יש שלבים בצבע דהוי. מה המשמעות שלהם?"
+    },
+    "relevant": {
+      "record::11-reading-a-call#the-flow-chart": 1,
+      "11-reading-a-call.md::3::0": 3,
+      "11-reading-a-call.md::3::1": 3,
+      "11-reading-a-call.md::3::2": 3,
+      "record::11-reading-a-call#the-events-tab": 1,
+      "11-reading-a-call.md::5::0": 3,
+      "11-reading-a-call.md::5::1": 3
+    },
+    "expected": {
+      "he": "אחרי הכשל הראשון, תרשים ה־Flow מציג את כל הצעדים הבאים כדהויים. כדי לברר מה קרה בפועל פתח את Events ובדוק אילו אירועים נרשמו עבור הצעד."
+    }
+  },
+  {
+    "id": "HE012",
+    "chapter": "11-reading-a-call",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "המספרים במסנני היסטוריית השיחות מתייחסים רק לעמוד הנוכחי?"
+    },
+    "relevant": {
+      "11-reading-a-call.md::2::0": 3,
+      "record::11-reading-a-call#the-list": 1
+    },
+    "expected": {
+      "he": "לא. הסינון והדפדוף נעשים בשרת, והספירות מתייחסות לכל ההיסטוריה."
+    }
+  },
+  {
+    "id": "HE013",
+    "chapter": "12-chat-view",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "שלחתי הודעה ללקוח. האם זה מאריך מחדש את חלון 24 השעות?"
+    },
+    "relevant": {
+      "12-chat-view.md::5::0": 3,
+      "record::12-chat-view#the-24-hour-window": 1
+    },
+    "expected": {
+      "he": "לא. החלון נמדד מההודעה האחרונה שהתקבלה מהלקוח; רק הודעה חדשה ממנו מאריכה אותו."
+    }
+  },
+  {
+    "id": "HE014",
+    "chapter": "12-chat-view",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "חלון 24 השעות סגור. האם לחיצה על שליחת טקסט חופשי מתנהגת אותו דבר ב־Cloud API וב־Baileys?"
+    },
+    "relevant": {
+      "12-chat-view.md::6::0": 3
+    },
+    "expected": {
+      "he": "לא. הבאנר הוא אזהרה ולא נעילה. ב־Cloud API ההודעה נדחית ושגיאה מוצגת מעל שדה הקלט; ב־Baileys ההודעה עוברת ללא ההגבלה הזאת."
+    }
+  },
+  {
+    "id": "HE015",
+    "chapter": "12-chat-view",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "he": "מילאתי רק חלק מהפרמטרים של תבנית בצ׳אט. למה כפתור השליחה עדיין מושבת?"
+    },
+    "relevant": {
+      "12-chat-view.md::7::0": 3,
+      "record::12-chat-view#sending-a-template": 1
+    },
+    "expected": {
+      "he": "לכל פרמטר חייב להיות ערך; השליחה מושבתת ומוצגת אזהרה עד שכולם מולאו."
+    }
+  },
+  {
+    "id": "HE016",
+    "chapter": "12-chat-view",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "מה מסמלת הטילדה ~ לפני שם ברשימת השיחות?"
+    },
+    "relevant": {
+      "12-chat-view.md::3::0": 3,
+      "record::12-chat-view#the-conversation-list": 1
+    },
+    "expected": {
+      "he": "הסוכן עדיין לא סונכרן ולא קושר; השם הגיע מ־WhatsApp או מהמספר."
+    }
+  },
+  {
+    "id": "HE017",
+    "chapter": "12-chat-view",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "כמה הודעות ישנות נטענות בכל פעם שגוללים למעלה, ומה אומר סימן + במונה?"
+    },
+    "relevant": {
+      "12-chat-view.md::9::0": 3,
+      "record::12-chat-view#reading-the-conversation": 1
+    },
+    "expected": {
+      "he": "נטענות 30 הודעות בכל פעם. סימן + אומר שיש עוד הודעות מעל אלה שכבר נטענו."
+    }
+  },
+  {
+    "id": "HE018",
+    "chapter": "14-settings",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "בחרתי שפת ממשק בהגדרות ורק חלון ההגדרות השתנה. איך מחילים אותה על שאר היישום?"
+    },
+    "relevant": {
+      "14-settings.md::1::0": 3,
+      "record::14-settings#personal-details": 1
+    },
+    "expected": {
+      "he": "תצוגת השפה בחלון ההגדרות משתנה מיד לתצוגה מקדימה; שאר היישום משתנה לאחר לחיצה על Save."
+    }
+  },
+  {
+    "id": "HE019",
+    "chapter": "14-settings",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "מה תוקף קוד האימות וכמה ניסיונות יש לכל קוד?"
+    },
+    "relevant": {
+      "14-settings.md::4::0": 3
+    },
+    "expected": {
+      "he": "תוקף הקוד 7 דקות, ומותרים חמישה ניסיונות לכל קוד; לאחר מכן צריך קוד חדש באמצעות Resend."
+    }
+  },
+  {
+    "id": "HE020",
+    "chapter": "14-settings",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "שמרתי את אותו מספר נייד בפורמט אחר, עם קידומת בינלאומית. האם האימות מתאפס?"
+    },
+    "relevant": {
+      "14-settings.md::6::0": 3
+    },
+    "expected": {
+      "he": "לא. שינוי פורמט של אותו מספר אינו מאפס אימות; שמירת מספר אחר כן מאפסת אותו."
+    }
+  },
+  {
+    "id": "HE021",
+    "chapter": "14-settings",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "he": "הפעלתי התראות בדוא״ל, אבל איני מקבל הודעות על הרצות מוצלחות. איזו הגדרה כדאי לבדוק?"
+    },
+    "relevant": {
+      "14-settings.md::9::0": 3,
+      "14-settings.md::16::0": 3
+    },
+    "expected": {
+      "he": "בדוק את Errors only. האפשרות מופעלת כברירת מחדל כשהודעות דוא״ל פעילות, ומסננת הצלחות רגילות. כדי לקבל גם הודעות הצלחה כבה אותה. התראות System נשלחות בכל מקרה."
+    }
+  },
+  {
+    "id": "HE022",
+    "chapter": "14-settings",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "העברתי למצב כהה במחשב. האם גם הטלפון יעבור למצב כהה דרך החשבון?"
+    },
+    "relevant": {
+      "14-settings.md::11::0": 3,
+      "record::14-settings#light-and-dark-mode": 1
+    },
+    "expected": {
+      "he": "לא. הבחירה נשמרת בדפדפן המסוים, ולא ברמת החשבון."
+    }
+  },
+  {
+    "id": "HE023",
+    "chapter": "18-api-explorer",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "קונסולת ה־API מציגה status 0. זה קוד HTTP שהשרת החזיר?"
+    },
+    "relevant": {
+      "18-api-explorer.md::4::0": 3,
+      "record::18-api-explorer#reading-the-result": 1
+    },
+    "expected": {
+      "he": "לא. זה מציין שהדפדפן לא הצליח לבצע את הבקשה ושהיא לא הגיעה לשרת; בדרך כלל מדובר ברשת או ב־CORS."
+    }
+  },
+  {
+    "id": "HE024",
+    "chapter": "18-api-explorer",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "אם אלחץ Send על DELETE בקונסולת ה־API, זו רק הדמיה עם אישור נוסף?"
+    },
+    "relevant": {
+      "18-api-explorer.md::6::0": 3,
+      "record::18-api-explorer#careful": 1
+    },
+    "expected": {
+      "he": "לא. אלה בקשות אמיתיות לנתונים אמיתיים, ללא sandbox או dry-run; מחיקת טלפון בקונסולה מתבצעת בלי חלון אישור."
+    }
+  },
+  {
+    "id": "HE025",
+    "chapter": "",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "מה אחוז הזמינות החודשי שמובטח בחוזה ה־SLA של ScenarioBot?"
+    },
+    "relevant": {},
+    "expected": {
+      "he": "המדריך שסופק אינו מציין אחוז זמינות חודשי מובטח בחוזה SLA, ולכן אין די מידע לענות."
+    }
+  },
+  {
+    "id": "HE026",
+    "chapter": "",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "כל כמה שעות מתבצע גיבוי אוטומטי של נתוני החשבון?"
+    },
+    "relevant": {},
+    "expected": {
+      "he": "המדריך שסופק אינו מציין תדירות גיבוי אוטומטי, ולכן אין די מידע לענות."
+    }
+  },
+  {
+    "id": "HE027",
+    "chapter": "",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "באיזה אלגוריתם מוצפנות הודעות שנשמרות במסד הנתונים, ובאיזה אורך מפתח?"
+    },
+    "relevant": {},
+    "expected": {
+      "he": "המדריך שסופק אינו מציין אלגוריתם ההצפנה ואורך המפתח לאחסון הודעות, ולכן אין די מידע לענות."
+    }
+  },
+  {
+    "id": "HE028",
+    "chapter": "",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "באיזו מדינה ובאיזה מרכז נתונים נשמרים נתוני החשבון שלי?"
+    },
+    "relevant": {},
+    "expected": {
+      "he": "המדריך שסופק אינו מציין מיקום גאוגרפי ומרכז נתונים של אחסון החשבון, ולכן אין די מידע לענות."
+    }
+  },
+  {
+    "id": "HE029",
+    "chapter": "",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "אחרי כמה ימים נמחקת אוטומטית היסטוריית השיחות לפי מדיניות שמירת הנתונים?"
+    },
+    "relevant": {},
+    "expected": {
+      "he": "המדריך שסופק אינו מציין מספר ימים למדיניות מחיקה אוטומטית של היסטוריית השיחות, ולכן אין די מידע לענות."
+    }
+  },
+  {
+    "id": "HE030",
+    "chapter": "",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "מה סכום הפיצוי הכספי המדויק שמגיע לי אם השירות מושבת לשעתיים?"
+    },
+    "relevant": {},
+    "expected": {
+      "he": "המדריך שסופק אינו מציין סכום פיצוי כספי מובטח על השבתה, ולכן אין די מידע לענות."
+    }
+  }
+]

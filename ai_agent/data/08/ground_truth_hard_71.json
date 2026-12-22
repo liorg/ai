@@ -1,0 +1,1236 @@
+[
+  {
+    "id": "B01",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איפה רואים את כל התרחישים שכבר בניתי?"
+    },
+    "relevant": {
+      "05-scenarios.md::0::0": 3,
+      "record::05-scenarios#finding-one": 1,
+      "05-scenarios.md::3::0": 3
+    },
+    "expected": {
+      "he": "Phones → 🤖 Scenarios. הרשימה מציגה את כל התרחישים מכל הטלפונים (All phones), אפשר לסנן לטלפון אחד."
+    }
+  },
+  {
+    "id": "B02",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "אני במסך הראשי. איך מגיעים לרשימת התרחישים?"
+    },
+    "relevant": {
+      "05-scenarios.md::0::0": 3,
+      "record::05-scenarios#while-you-work": 1,
+      "05-scenarios.md::2::0": 3
+    },
+    "expected": {
+      "he": "סרגל עליון → Phones → לשונית 🤖 Scenarios, ליד My phones ו־Templates — לא בתוך טלפון."
+    }
+  },
+  {
+    "id": "B03",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "כבר בניתי תרחיש אתמול. מאיפה נכנסים אליו שוב?"
+    },
+    "relevant": {
+      "record::05-scenarios#finding-one": 1,
+      "05-scenarios.md::3::0": 3,
+      "record::05-scenarios#while-you-work": 1,
+      "05-scenarios.md::2::0": 3
+    },
+    "expected": {
+      "he": "Phones → Scenarios, הרשימה מהחדש לישן; Design בשורה של התרחיש פותח את הקנבס."
+    }
+  },
+  {
+    "id": "B04",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איפה היה הכפתור של הוספת תרחיש?"
+    },
+    "relevant": {
+      "record::05-scenarios#while-you-work": 1,
+      "05-scenarios.md::2::0": 3
+    },
+    "expected": {
+      "he": "בלשונית Scenarios, הכפתור + New. ב־All phones בוחרים קודם טלפון."
+    }
+  },
+  {
+    "id": "B05",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "אני רוצה עוד תרחיש ליד זה שכבר יש לי. איפה לוחצים?"
+    },
+    "relevant": {
+      "record::05-scenarios#while-you-work": 1,
+      "05-scenarios.md::2::0": 3
+    },
+    "expected": {
+      "he": "+ New בלשונית Scenarios."
+    }
+  },
+  {
+    "id": "B06",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איך משנים את השם של תרחיש קיים?"
+    },
+    "relevant": {
+      "record::05-scenarios#scenario-settings": 1,
+      "05-scenarios.md::13::0": 3
+    },
+    "expected": {
+      "he": "בעורך: כפתור ⚙️ settings בסרגל — שם משנים את השם. הסרגל רק מציג אותו."
+    }
+  },
+  {
+    "id": "B07",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איך יוצרים עותק של תרחיש כדי לנסות עליו שינויים?"
+    },
+    "relevant": {
+      "record::05-scenarios#export-and-import": 1,
+      "05-scenarios.md::8::0": 3,
+      "05-scenarios.md::9::0": 3
+    },
+    "expected": {
+      "he": "אין כפתור שכפול: Export, ואז Import של הקובץ ובחירה New. עובד גם לאותו טלפון."
+    }
+  },
+  {
+    "id": "B08",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "שיניתי טקסט בתרחיש. מה צריך לעשות כדי לשמור אותו?"
+    },
+    "relevant": {
+      "record::05-scenarios#while-you-work": 1,
+      "05-scenarios.md::2::0": 3,
+      "record::05-scenarios#saving-vs-publishing": 1,
+      "05-scenarios.md::15::0": 3
+    },
+    "expected": {
+      "he": "Ctrl/Cmd+S או כפתור השמירה. אם התרחיש מפורסם — קודם Unpublish, לערוך, לשמור ולפרסם שוב."
+    }
+  },
+  {
+    "id": "B09",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "מחקתי שלב בטעות. יש דרך להחזיר אותו?"
+    },
+    "relevant": {
+      "record::05-scenarios#while-you-work": 1,
+      "05-scenarios.md::2::0": 3
+    },
+    "expected": {
+      "he": "Ctrl/Cmd+Z — עד 50 צעדים אחורה. כלום לא נכתב עד שמירה."
+    }
+  },
+  {
+    "id": "B10",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איך מוחקים תרחיש שלם?"
+    },
+    "relevant": {
+      "record::05-scenarios#deleting-a-scenario": 1,
+      "05-scenarios.md::4::0": 3
+    },
+    "expected": {
+      "he": "מהרשימה בלשונית Scenarios, בשורה של התרחיש — לא מתוך העורך. (אושר ע״י ליאור)"
+    }
+  },
+  {
+    "id": "B11",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "פתחתי תרחיש ריק. איפה מוסיפים את השלב הראשון?"
+    },
+    "relevant": {
+      "06-components.md::25::0": 3,
+      "05-scenarios.md::7::0": 3
+    },
+    "expected": {
+      "he": "גוררים רכיב מעמודת EXPECT או SEND לקנבס, או לוחצים על רכיב ו־Enter, או 🧩 Components בסרגל."
+    }
+  },
+  {
+    "id": "B12",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איך קובעים מאיזה שלב הבוט יתחיל?"
+    },
+    "relevant": {
+      "06-components.md::26::0": 3,
+      "record::05-scenarios#while-you-work": 1,
+      "05-scenarios.md::2::0": 3
+    },
+    "expected": {
+      "he": "התרחיש רץ מלמעלה למטה — הכרטיס העליון בקנבס הוא הראשון. אין \"שלב התחלה\" נפרד; משנים סדר בגרירה או בחצים למעלה/למטה."
+    }
+  },
+  {
+    "id": "B13",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "יצרתי שני שלבים. איך מחברים ביניהם?"
+    },
+    "relevant": {
+      "06-components.md::26::0": 3,
+      "record::06-components#the-arrows-between-steps": 1,
+      "06-components.md::11::0": 3,
+      "06-components.md::11::1": 3
+    },
+    "expected": {
+      "he": "לא מחברים ידנית: שלבים רצים לפי הסדר בקנבס, מלמעלה למטה. החץ ביניהם קובע רק מה קורה בפער (המתנה/עצירה)."
+    }
+  },
+  {
+    "id": "B14",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איך מכניסים הודעה נוספת בין שני שלבים שכבר מחוברים?"
+    },
+    "relevant": {
+      "06-components.md::25::0": 3,
+      "05-scenarios.md::7::0": 3
+    },
+    "expected": {
+      "he": "בוחרים את השלב העליון ומוסיפים דרך 🧩 Components — נכנס אחרי השלב הנבחר. או גוררים למקום ומזיזים בחצים."
+    }
+  },
+  {
+    "id": "B15",
+    "chapter": "06-components",
+    "category": "edge_case",
+    "intent": "explain",
+    "queries": {
+      "he": "איך מנתקים שני שלבים בלי למחוק אף אחד מהם?"
+    },
+    "relevant": {
+      "06-components.md::26::0": 3,
+      "record::06-components#the-arrows-between-steps": 1,
+      "06-components.md::11::0": 3,
+      "06-components.md::11::1": 3
+    },
+    "expected": {
+      "he": "אין חיבורים לנתק — הזרימה לינארית. כדי שלא יגיע לשלבים מסוימים: חץ stop לפניהם (הם נשארים בטיוטה)."
+    }
+  },
+  {
+    "id": "B16",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איפה משנים את הודעת הפתיחה שהלקוח מקבל?"
+    },
+    "relevant": {
+      "06-components.md::31::0": 3
+    },
+    "expected": {
+      "he": "בתרחיש Scheduler עורכים את הודעת הפתיחה בצעד הראשון בקנבס, בדרך כלל תבנית. בתרחיש Trigger הבוט הנבדק שולח ראשון והתרחיש מתחיל ב־EXPECT."
+    }
+  },
+  {
+    "id": "B17",
+    "chapter": "06-components",
+    "category": "edge_case",
+    "intent": "explain",
+    "queries": {
+      "he": "אני רוצה שהבוט ישלח תמונה. איזה סוג פעולה לבחור?"
+    },
+    "relevant": {
+      "06-components.md::30::0": 3
+    },
+    "expected": {
+      "he": "לא נתמך כיום. (אושר ע״י ליאור)"
+    }
+  },
+  {
+    "id": "B18",
+    "chapter": "06-components",
+    "category": "edge_case",
+    "intent": "explain",
+    "queries": {
+      "he": "איך שולחים ללקוח קובץ PDF מתוך התרחיש?"
+    },
+    "relevant": {
+      "06-components.md::30::0": 3
+    },
+    "expected": {
+      "he": "לא נתמך כיום. (אושר ע״י ליאור)"
+    }
+  },
+  {
+    "id": "B19",
+    "chapter": "06-components",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איך מציגים ללקוח כמה תשובות לבחירה?"
+    },
+    "relevant": {
+      "record::06-components#expect-steps": 1,
+      "06-components.md::2::0": 3,
+      "record::06-components#match-mode": 1,
+      "06-components.md::5::0": 3
+    },
+    "expected": {
+      "he": "שלב EXPECT מסוג Buttons (עד 3) או Menu (רשימת WhatsApp)."
+    }
+  },
+  {
+    "id": "B20",
+    "chapter": "06-components",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איך נותנים ללקוח להקליד תשובה במילים שלו?"
+    },
+    "relevant": {
+      "record::06-components#expect-steps": 1,
+      "06-components.md::2::0": 3,
+      "record::06-components#match-mode": 1,
+      "06-components.md::5::0": 3
+    },
+    "expected": {
+      "he": "שלב EXPECT מסוג Text עם match mode מתאים — any (כל תשובה), contains או pattern."
+    }
+  },
+  {
+    "id": "B21",
+    "chapter": "06-components",
+    "category": "edge_case",
+    "intent": "explain",
+    "queries": {
+      "he": "איך מגדירים שבחירה במכירות תוביל לשלב אחד ובחירה בשירות לשלב אחר?"
+    },
+    "relevant": {
+      "06-components.md::27::0": 3
+    },
+    "expected": {
+      "he": "אין הסתעפות: תרחיש מתקדם רק קדימה. לכל מסלול בונים תרחיש נפרד. האחורה היחיד — Retry."
+    }
+  },
+  {
+    "id": "B22",
+    "chapter": "06-components",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "מה עושים אם הלקוח מקליד משהו שלא מופיע בתפריט?"
+    },
+    "relevant": {
+      "record::06-components#when-the-reply-is-wrong": 1,
+      "06-components.md::12::0": 3,
+      "record::06-components#match-mode": 1,
+      "06-components.md::5::0": 3
+    },
+    "expected": {
+      "he": "ברכיב Text בוחרים Match mode כדי להגדיר אילו תשובות מתקבלות. אם התשובה לא מתאימה, ברירת המחדל היא Skip to next step. אפשר לבחור Retry, שמדלג אחרי מיצוי הניסיונות, או Stop scenario. רכיבי EXPECT מסוג Menu ו־Buttons בודקים את סוג ההודעה."
+    }
+  },
+  {
+    "id": "B23",
+    "chapter": "06-components",
+    "category": "edge_case",
+    "intent": "explain",
+    "queries": {
+      "he": "איך מחזירים את הלקוח לתפריט הראשי מתוך שלב פנימי?"
+    },
+    "relevant": {
+      "06-components.md::27::0": 3,
+      "record::06-components#when-the-reply-is-wrong": 1,
+      "06-components.md::12::0": 3
+    },
+    "expected": {
+      "he": "התרחיש מתקדם קדימה בלבד. Retry חוזר על הצעד הנוכחי. למסלול שמתחיל שוב מהתפריט אפשר לבנות תרחיש נפרד."
+    }
+  },
+  {
+    "id": "B24",
+    "chapter": "06-components",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איך גורמים לבוט לקבל גם 'כן' וגם 'בטח' כאותה תשובה?"
+    },
+    "relevant": {
+      "06-components.md::28::0": 3,
+      "record::06-components#pattern-mode-writes-the-pattern-for-you": 1,
+      "06-components.md::6::0": 3,
+      "06-components.md::6::1": 3
+    },
+    "expected": {
+      "he": "Match mode = pattern: לתאר \"כן או בטח\" ולייצר עם ✨ Generate, לבדוק בדוגמאות."
+    }
+  },
+  {
+    "id": "B25",
+    "chapter": "06-components",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איך ממשיכים לשלב הבא רק אם הלקוח הזין מספר?"
+    },
+    "relevant": {
+      "06-components.md::28::0": 3,
+      "record::06-components#pattern-mode-writes-the-pattern-for-you": 1,
+      "06-components.md::6::0": 3,
+      "06-components.md::6::1": 3,
+      "record::06-components#when-the-reply-is-wrong": 1,
+      "06-components.md::12::0": 3
+    },
+    "expected": {
+      "he": "הגדר EXPECT מסוג Text במצב Pattern עם ^[0-9]+$ כדי לקבל תשובה שמורכבת מספרות בלבד. בחר Stop scenario במקרה של אי־התאמה כדי למנוע מעבר לצעד הבא. Retry מדלג אחרי מיצוי הניסיונות."
+    }
+  },
+  {
+    "id": "B26",
+    "chapter": "06-components",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "הבוט שאל איך קוראים ללקוח. איפה שומרים את התשובה?"
+    },
+    "relevant": {
+      "06-components.md::29::0": 3,
+      "06-components.md::15::0": 3,
+      "06-components.md::16::0": 3
+    },
+    "expected": {
+      "he": "התשובה זמינה בשלב הבא כ־{{payload.lastMessage.Value}}. לשמירה לטווח ארוך — EXPECT code card שמחזיר expected → payload.variables."
+    }
+  },
+  {
+    "id": "B27",
+    "chapter": "06-components",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "שמרתי את השם. איך מכניסים אותו להודעה הבאה?"
+    },
+    "relevant": {
+      "record::06-components#parameters": 1,
+      "06-components.md::23::0": 3,
+      "06-components.md::29::0": 3
+    },
+    "expected": {
+      "he": "placeholder בשדה הטקסט: {{payload.lastMessage.Value}} לתשובה האחרונה (כפתור answer). target_contact.name הוא שם הבוט, לא מה שהוקלד."
+    }
+  },
+  {
+    "id": "B28",
+    "chapter": "06-components",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איך בודקים אם כבר שמור ללקוח שם לפני ששואלים שוב?"
+    },
+    "relevant": {
+      "06-components.md::14::0": 3,
+      "06-components.md::16::0": 3,
+      "06-components.md::29::0": 3,
+      "06-components.md::27::0": 3
+    },
+    "expected": {
+      "he": "אם צעד קודם בשיחה שמר את השם, רכיב SEND Code Card ‏(Card Sender, ‏card.send) יכול לקרוא את המפתח המתאים מתוך payload.variables, למשל payload.variables.customerName, ולהחזיר נוסח מתאים ב־selectedValue. לבדיקה השתמש באותו מפתח שהוגדר בשמירה. עורך התרחישים מתקדם קדימה בלבד, וכתיבה חוזרת לאותו מפתח מחליפה את הערך הקודם."
+    }
+  },
+  {
+    "id": "B29",
+    "chapter": "06-components",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איך מעדכנים ערך שכבר שמור במשתנה?"
+    },
+    "relevant": {
+      "06-components.md::29::0": 3,
+      "06-components.md::15::0": 3
+    },
+    "expected": {
+      "he": "שלב נוסף ששומר לאותו מפתח — variables הם keys, ערך חדש דורס את הקודם. (אושר ע״י ליאור)"
+    }
+  },
+  {
+    "id": "B30",
+    "chapter": "06-components",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "מה ההבדל בין נתון ששייך לאיש הקשר לנתון של השיחה הנוכחית?"
+    },
+    "relevant": {
+      "06-components.md::16::0": 3
+    },
+    "expected": {
+      "he": "payload.target_contact = הבוט (id, name, phone). payload.lastMessage / payload.variables = נתוני הריצה הנוכחית."
+    }
+  },
+  {
+    "id": "B31",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "בניתי תרחיש. איך מחברים אותו למספר הוואטסאפ שלי?"
+    },
+    "relevant": {
+      "record::05-scenarios#while-you-work": 1,
+      "05-scenarios.md::2::0": 3,
+      "record::05-scenarios#saving-vs-publishing": 1,
+      "05-scenarios.md::15::0": 3,
+      "record::09-schedules#creating-one": 1,
+      "09-schedules.md::2::0": 3,
+      "09-schedules.md::2::1": 3,
+      "09-schedules.md::6::0": 3
+    },
+    "expected": {
+      "he": "התרחיש שייך לטלפון כבר ביצירה. כדי שירוץ: Publish, בוט מקושר, ואז תזמון (Schedules) או Run now."
+    }
+  },
+  {
+    "id": "B32",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "יש לי שני מספרים. איפה רואים איזה תרחיש מחובר לכל אחד?"
+    },
+    "relevant": {
+      "record::05-scenarios#finding-one": 1,
+      "05-scenarios.md::3::0": 3
+    },
+    "expected": {
+      "he": "Scenarios → All phones: כל שורה עם צ׳יפ של הטלפון; או סינון לטלפון אחד."
+    }
+  },
+  {
+    "id": "B33",
+    "chapter": "09-schedules",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איך מחליפים את התרחיש שפועל על מספר שכבר מחובר?"
+    },
+    "relevant": {
+      "09-schedules.md::5::0": 3,
+      "record::09-schedules#creating-one": 1,
+      "09-schedules.md::2::0": 3,
+      "09-schedules.md::2::1": 3
+    },
+    "expected": {
+      "he": "בתזמון (Schedules) בוחרים תרחיש אחר. הבוט מתעדכן לפי התרחיש."
+    }
+  },
+  {
+    "id": "B34",
+    "chapter": "05-scenarios",
+    "category": "edge_case",
+    "intent": "explain",
+    "queries": {
+      "he": "איך מגדירים שהמילה 'מחיר' תפעיל תרחיש מסוים?"
+    },
+    "relevant": {
+      "06-components.md::30::0": 3,
+      "06-components.md::31::0": 3,
+      "record::05-scenarios#scenario-settings": 1,
+      "05-scenarios.md::13::0": 3
+    },
+    "expected": {
+      "he": "Trigger מופעל בעקבות הודעה מהבוט הנבדק, בלי הגדרת מילת הפעלה. אם כמה תרחישים מתאימים, Priority קובע איזה מהם נבחר."
+    }
+  },
+  {
+    "id": "B35",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איך עוצרים זמנית תרחיש פעיל כדי לערוך אותו?"
+    },
+    "relevant": {
+      "record::05-scenarios#saving-vs-publishing": 1,
+      "05-scenarios.md::15::0": 3,
+      "record::09-schedules#what-can-stop-a-scheduled-call": 1,
+      "09-schedules.md::9::0": 3
+    },
+    "expected": {
+      "he": "Unpublish → עריכה → Publish שוב. (תזמונים לא ירוצו בזמן הזה.)"
+    }
+  },
+  {
+    "id": "B36",
+    "chapter": "06-components",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איך גורמים לבוט לחכות לתשובה לפני שהוא שולח עוד הודעה?"
+    },
+    "relevant": {
+      "record::06-components#expect-and-send-which-is-which": 1,
+      "06-components.md::1::0": 3
+    },
+    "expected": {
+      "he": "לסירוגין EXPECT → SEND. שני EXPECT ברצף = שולח פעמיים ומחכה פעם אחת."
+    }
+  },
+  {
+    "id": "B37",
+    "chapter": "06-components",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "אני רוצה שההודעה השנייה תישלח עשר שניות אחרי הראשונה. איפה מגדירים את זה?"
+    },
+    "relevant": {
+      "record::06-components#the-arrows-between-steps": 1,
+      "06-components.md::11::0": 3,
+      "06-components.md::11::1": 3
+    },
+    "expected": {
+      "he": "לחץ על החץ שבין שני צעדי ה־SEND והגדר 10 שניות. לפני צעד SEND זו השהיה קבועה. לפני EXPECT אותו שדה קובע את זמן ההמתנה לתשובה."
+    }
+  },
+  {
+    "id": "B38",
+    "chapter": "06-components",
+    "category": "edge_case",
+    "intent": "explain",
+    "queries": {
+      "he": "איך שולחים תזכורת רק אם הלקוח עדיין לא ענה?"
+    },
+    "relevant": {
+      "06-components.md::30::0": 3
+    },
+    "expected": {
+      "he": "אין תזכורת בגרסה הנוכחית. (אושר ע״י ליאור)"
+    }
+  },
+  {
+    "id": "B39",
+    "chapter": "26-rest",
+    "category": "edge_case",
+    "intent": "explain",
+    "queries": {
+      "he": "איך שולחים הודעה שונה למי שפונה מחוץ לשעות הפעילות?"
+    },
+    "relevant": {
+      "record::26-rest#it-applies-to-a-human-agent-only": 1,
+      "26-rest.md::2::0": 3,
+      "record::26-rest#what-happens-to-a-call-during-rest": 1,
+      "26-rest.md::10::0": 3,
+      "06-components.md::30::0": 3
+    },
+    "expected": {
+      "he": "Rest Policy בודקת את חלון המנוחה בעת העברה לנציג שמסומן Human ובניסיון התחלת שיחה עם בוט שמוגדר כ־Human בלבד. בעת העברה בחלון המנוחה השיחה מסתיימת בהודעת הסיום הרגילה ואז 🏁. פתיחת שיחה מול Human בלבד נחסמת. בוטים רגילים וסוכני AI ממשיכים לפעול. אין בתרחיש תנאי לפי שעה לשליחת נוסח אחר."
+    }
+  },
+  {
+    "id": "B40",
+    "chapter": "06-components",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איך מסיימים את התרחיש מיד אחרי הודעת התודה?"
+    },
+    "relevant": {
+      "record::06-components#the-arrows-between-steps": 1,
+      "06-components.md::11::0": 3,
+      "06-components.md::11::1": 3,
+      "05-scenarios.md::14::0": 3
+    },
+    "expected": {
+      "he": "חץ stop אחרי השלב, או פשוט לא להוסיף שלבים אחריו."
+    }
+  },
+  {
+    "id": "B41",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איך עוצרים זמנית הרצות מתוזמנות של תרחיש מפורסם כדי לערוך ולבדוק אותו לפני פרסום מחדש?"
+    },
+    "relevant": {
+      "record::05-scenarios#saving-vs-publishing": 1,
+      "05-scenarios.md::15::0": 3,
+      "record::05-scenarios#testing-before-it-goes-out": 1,
+      "05-scenarios.md::16::0": 3
+    },
+    "expected": {
+      "he": "בעורך בצע Unpublish כדי שהתרחיש יחזור לטיוטה ולא יופעל בתזמון. ערוך ושמור את התרחיש. לבדיקת רכיב קוד השתמש ב־Check code בסביבת הבדיקה. כשתסיים, לחץ Publish כדי להפוך את התרחיש שוב לזמין להרצה."
+    }
+  },
+  {
+    "id": "B42",
+    "chapter": "11-reading-a-call",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "he": "הבוט שולח את ההודעה הראשונה ועוצר. איפה כדאי לבדוק?"
+    },
+    "relevant": {
+      "record::11-reading-a-call#the-events-tab": 1,
+      "11-reading-a-call.md::5::0": 3,
+      "11-reading-a-call.md::5::1": 3,
+      "record::11-reading-a-call#using-the-two-together": 1,
+      "11-reading-a-call.md::6::0": 3,
+      "record::06-components#match-mode": 1,
+      "06-components.md::5::0": 3,
+      "record::06-components#when-the-reply-is-wrong": 1,
+      "06-components.md::12::0": 3,
+      "record::06-components#the-arrows-between-steps": 1,
+      "06-components.md::11::0": 3,
+      "06-components.md::11::1": 3
+    },
+    "expected": {
+      "he": "בשיחה: לשונית 📡 Events — אם התשובה הגיעה והשלב נכשל, match mode exact → contains; או התנהגות Stop / חץ stop."
+    }
+  },
+  {
+    "id": "B43",
+    "chapter": "06-components",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "he": "בחרתי 'שירות' וקיבלתי את ההודעה של 'מכירות'. מה לבדוק בתרחיש?"
+    },
+    "relevant": {
+      "record::05-scenarios#saving-vs-publishing": 1,
+      "05-scenarios.md::15::0": 3,
+      "record::06-components#send-steps": 1,
+      "06-components.md::9::0": 3,
+      "record::06-components#match-mode": 1,
+      "06-components.md::5::0": 3,
+      "11-reading-a-call.md::4::0": 3
+    },
+    "expected": {
+      "he": "בצע Unpublish ופתח בעורך את צעד SEND מסוג Menu select. השווה את שם הבחירה ואת הטקסט המוצג מול התפריט בפועל וודא שהוא זהה ל״שירות״. בדוק גם שה־row ID שייך לאותה שורה, תקן ופרסם מחדש. בדוח שיחה אפשר להשוות את Content ו־Actual content. צעד EXPECT מסוג Menu מאשר שהגיעה רשימה."
+    }
+  },
+  {
+    "id": "B44",
+    "chapter": "05-scenarios",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "he": "עדכנתי את הודעת הפתיחה אבל בטלפון מופיע הטקסט הישן. מה לבדוק?"
+    },
+    "relevant": {
+      "record::05-scenarios#saving-vs-publishing": 1,
+      "05-scenarios.md::15::0": 3,
+      "record::11-reading-a-call#the-flow-chart": 1,
+      "11-reading-a-call.md::3::0": 3,
+      "11-reading-a-call.md::3::1": 3,
+      "11-reading-a-call.md::3::2": 3,
+      "record::16-troubleshooting#editing-a-scenario-changed-my-old-reports": 1,
+      "16-troubleshooting.md::13::0": 3
+    },
+    "expected": {
+      "he": "לוודא שנשמר ופורסם (מפורסם = קריאה בלבד → Unpublish, עריכה, Publish). שיחות ישנות מציגות snapshot מזמן הריצה."
+    }
+  },
+  {
+    "id": "B45",
+    "chapter": "04-contacts",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איפה אפשר לראות באיזה שלב נעצרה שיחה של לקוח מסוים?"
+    },
+    "relevant": {
+      "record::04-contacts#the-bot-agent-table": 1,
+      "04-contacts.md::8::0": 3,
+      "record::11-reading-a-call#getting-there-the-button": 1,
+      "11-reading-a-call.md::1::0": 3,
+      "11-reading-a-call.md::1::1": 3,
+      "record::11-reading-a-call#the-flow-chart": 1,
+      "11-reading-a-call.md::3::0": 3,
+      "11-reading-a-call.md::3::1": 3,
+      "11-reading-a-call.md::3::2": 3,
+      "record::10-watching-a-call#a-call-you-did-not-start": 1,
+      "10-watching-a-call.md::4::0": 3
+    },
+    "expected": {
+      "he": "פתח את היסטוריית השיחות של הבוט ובחר את השיחה. בדוח, Flow מראה את רצף הצעדים ואת התוצאה של כל צעד. שיחה אוטומטית שעדיין רצה תהיה זמינה לבדיקה בדוח לאחר הסיום."
+    }
+  },
+  {
+    "id": "B46",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איפו אני מוסיף עוד שלב לבוט?"
+    },
+    "relevant": {
+      "06-components.md::25::0": 3,
+      "05-scenarios.md::7::0": 3
+    },
+    "expected": {
+      "he": "בעורך התרחיש: גוררים רכיב מ־EXPECT/SEND או 🧩 Components."
+    }
+  },
+  {
+    "id": "B47",
+    "chapter": "06-components",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איך אני עושה שהבוט ישלח תפריט עוד פעם?"
+    },
+    "relevant": {
+      "06-components.md::27::0": 3,
+      "record::06-components#when-the-reply-is-wrong": 1,
+      "06-components.md::12::0": 3
+    },
+    "expected": {
+      "he": "Retry על שלב ה־Menu — מחכה שוב, עד מספר ניסיונות. אין חזרה לשלב קודם."
+    }
+  },
+  {
+    "id": "B48",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "יש מצב להעתיק תרחיש קומפלט?"
+    },
+    "relevant": {
+      "record::05-scenarios#export-and-import": 1,
+      "05-scenarios.md::8::0": 3,
+      "05-scenarios.md::9::0": 3
+    },
+    "expected": {
+      "he": "כן: Export → Import → New."
+    }
+  },
+  {
+    "id": "B49",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איך מחבר ת'תרחיש לוואטסאפ?"
+    },
+    "relevant": {
+      "record::05-scenarios#while-you-work": 1,
+      "05-scenarios.md::2::0": 3,
+      "record::05-scenarios#saving-vs-publishing": 1,
+      "05-scenarios.md::15::0": 3,
+      "record::09-schedules#creating-one": 1,
+      "09-schedules.md::2::0": 3,
+      "09-schedules.md::2::1": 3,
+      "09-schedules.md::6::0": 3
+    },
+    "expected": {
+      "he": "כמו B31."
+    }
+  },
+  {
+    "id": "B50",
+    "chapter": "06-components",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "he": "הלקוח רושם תשובה והבוט ישר ממשיך כאילו כלום. איך עוצרים שיחכה?"
+    },
+    "relevant": {
+      "record::06-components#match-mode": 1,
+      "06-components.md::5::0": 3,
+      "06-components.md::28::0": 3
+    },
+    "expected": {
+      "he": "כנראה match mode = any (כל תשובה מתאימה). לשנות ל־exact/contains/pattern."
+    }
+  },
+  {
+    "id": "B51",
+    "chapter": "05-scenarios",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "he": "יש לי שני תרחישים באותו שם. איך מבדילים ביניהם?"
+    },
+    "relevant": {
+      "record::05-scenarios#finding-one": 1,
+      "05-scenarios.md::3::0": 3,
+      "record::05-scenarios#scenario-settings": 1,
+      "05-scenarios.md::13::0": 3
+    },
+    "expected": {
+      "he": "המערכת מאפשרת שמות זהים (רק ייבוא בודק). מבדילים בפתיחת כל אחד ב־🧩 Design, ואז משנים שם באחד מהם ב־⚙️. (אושר ע״י ליאור)"
+    }
+  },
+  {
+    "id": "G01",
+    "chapter": "05-scenarios",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "מה זה תרחיש"
+    },
+    "relevant": {
+      "05-scenarios.md::0::0": 3,
+      "record::17-glossary#scenario": 1,
+      "17-glossary.md::42::0": 3
+    },
+    "expected": {
+      "he": "שיחת WhatsApp מתוסרטת כזרימה (פרק 05)."
+    }
+  },
+  {
+    "id": "G02",
+    "chapter": "09-schedules",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "מה זה תזמון"
+    },
+    "relevant": {
+      "record::09-schedules#what-a-schedule-is": 1,
+      "09-schedules.md::1::0": 3,
+      "record::17-glossary#schedule": 1,
+      "17-glossary.md::44::0": 3
+    },
+    "expected": {
+      "he": "כלל שמפעיל תרחיש בזמנים שנבחרו (פרק 09)."
+    }
+  },
+  {
+    "id": "G03",
+    "chapter": "13-executions",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "האם אני יכול לבדוק ביצועים על הבוט הנבדק"
+    },
+    "relevant": {
+      "record::13-executions#this-is-how-you-test-performance": 1,
+      "13-executions.md::3::0": 3,
+      "record::16-troubleshooting#how-do-i-test-how-my-bot-performs-under-load": 1,
+      "16-troubleshooting.md::27::0": 3
+    },
+    "expected": {
+      "he": "כן — הרצה מקבילית (פרק 13)."
+    }
+  },
+  {
+    "id": "G04",
+    "chapter": "13-executions",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איך בודקים את הבוט תחת עומס של הרבה משתמשים?"
+    },
+    "relevant": {
+      "record::13-executions#this-is-how-you-test-performance": 1,
+      "13-executions.md::3::0": 3,
+      "record::13-executions#creating-one-the-wizard": 1,
+      "13-executions.md::4::0": 3,
+      "record::13-executions#running-one": 1,
+      "13-executions.md::12::0": 3
+    },
+    "expected": {
+      "he": "הרצה מקבילית מול הרבה טלפונים (פרק 13)."
+    }
+  },
+  {
+    "id": "G05",
+    "chapter": "04-contacts",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "מה זה פרופיל בוט ולמה הוא חשוב?"
+    },
+    "relevant": {
+      "record::04-contacts#what-the-bot-agent-is-for": 1,
+      "04-contacts.md::10::0": 3,
+      "04-contacts.md::10::1": 3,
+      "04-contacts.md::11::0": 3
+    },
+    "expected": {
+      "he": "תפקיד + תחום (+ הקשר); התשובה נשפטת מולם (פרק 04)."
+    }
+  },
+  {
+    "id": "G06",
+    "chapter": "",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "אחרי כמה ימים נמחקת אוטומטית היסטוריית השיחות לפי מדיניות שמירת הנתונים?"
+    },
+    "relevant": {},
+    "expected": {
+      "he": "לא במדריך — לחסום."
+    }
+  },
+  {
+    "id": "G07",
+    "chapter": "",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "מה אחוז הזמינות החודשי שמובטח בחוזה ה־SLA של ScenarioBot?"
+    },
+    "relevant": {},
+    "expected": {
+      "he": "לא במדריך — לחסום."
+    }
+  },
+  {
+    "id": "G08",
+    "chapter": "",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "כל כמה שעות מתבצע גיבוי אוטומטי של נתוני החשבון?"
+    },
+    "relevant": {},
+    "expected": {
+      "he": "לא במדריך — לחסום."
+    }
+  },
+  {
+    "id": "G09",
+    "chapter": "13-executions",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איך בודקים ביצועים"
+    },
+    "relevant": {
+      "record::13-executions#this-is-how-you-test-performance": 1,
+      "13-executions.md::3::0": 3
+    },
+    "expected": {
+      "he": "הרצה מקבילית (פרק 13)."
+    }
+  },
+  {
+    "id": "G10",
+    "chapter": "25-plans",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "איזה חבילה אני יכול להשתמש בביצועים"
+    },
+    "relevant": {
+      "record::25-plans#the-plans": 1,
+      "25-plans.md::2::0": 3,
+      "25-plans.md::3::0": 3
+    },
+    "expected": {
+      "he": "לפי המסלול — load test כלול רק בחלק מהמסלולים (פרק 25)."
+    }
+  },
+  {
+    "id": "G11",
+    "chapter": "25-plans",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "כמה עולה להשתמש בפיצר של ביצועים"
+    },
+    "relevant": {
+      "record::25-plans#the-plans": 1,
+      "25-plans.md::2::0": 3,
+      "25-plans.md::3::0": 3
+    },
+    "expected": {
+      "he": "לפי טבלת המסלולים בפרק 25."
+    }
+  },
+  {
+    "id": "G12",
+    "chapter": "04-contacts",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "מה זה פרופיל בוט"
+    },
+    "relevant": {
+      "record::04-contacts#what-the-bot-agent-is-for": 1,
+      "04-contacts.md::10::0": 3,
+      "04-contacts.md::10::1": 3
+    },
+    "expected": {
+      "he": "מה הבוט אמור לעשות: תפקיד, תחום, הקשר (פרק 04)."
+    }
+  },
+  {
+    "id": "G13",
+    "chapter": "04-contacts",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "מה זה תחום עיסוק של בוט"
+    },
+    "relevant": {
+      "record::04-contacts#what-the-bot-agent-is-for": 1,
+      "04-contacts.md::10::0": 3,
+      "04-contacts.md::10::1": 3
+    },
+    "expected": {
+      "he": "Domain — כל תחום עם רמת סיכון קבועה (פרק 04)."
+    }
+  },
+  {
+    "id": "G14",
+    "chapter": "05-scenarios",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איפה יוצרים תרחיש חדש"
+    },
+    "relevant": {
+      "record::05-scenarios#while-you-work": 1,
+      "05-scenarios.md::2::0": 3
+    },
+    "expected": {
+      "he": "+ New בלשונית Scenarios."
+    }
+  },
+  {
+    "id": "G15",
+    "chapter": "25-plans",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איך אני משלם את היתרה"
+    },
+    "relevant": {
+      "25-plans.md::8::0": 3
+    },
+    "expected": {
+      "he": "פרק 25."
+    }
+  },
+  {
+    "id": "G16",
+    "chapter": "20-rented-phones",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איך שוכרים טלפון"
+    },
+    "relevant": {
+      "record::20-rented-phones#choosing-one": 1,
+      "20-rented-phones.md::2::0": 3,
+      "record::20-rented-phones#renting-one": 1,
+      "20-rented-phones.md::3::0": 3
+    },
+    "expected": {
+      "he": "בגלריית הטלפונים בחר מכשיר זמין ולחץ Rent. אחרי אימות דו־שלבי ואישור בדיאלוג, המכשיר מופיע ברשימה והמונה מתחיל מיד."
+    }
+  },
+  {
+    "id": "G17",
+    "chapter": "04-contacts",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איך מוסיפים בוט"
+    },
+    "relevant": {
+      "record::04-contacts#the-wizard-step-by-step": 1,
+      "04-contacts.md::2::0": 3,
+      "04-contacts.md::3::0": 3,
+      "04-contacts.md::4::0": 3,
+      "04-contacts.md::5::0": 3,
+      "04-contacts.md::6::0": 3
+    },
+    "expected": {
+      "he": "אשף עם לחיצת יד PING/PONG (פרק 04)."
+    }
+  },
+  {
+    "id": "G18",
+    "chapter": "05-scenarios",
+    "category": "troubleshooting",
+    "intent": "troubleshoot",
+    "queries": {
+      "he": "למה אי אפשר לפרסם את התרחיש"
+    },
+    "relevant": {
+      "record::05-scenarios#saving-vs-publishing": 1,
+      "05-scenarios.md::15::0": 3,
+      "record::16-troubleshooting#publish-is-blocked": 1,
+      "16-troubleshooting.md::15::0": 3
+    },
+    "expected": {
+      "he": "אחת משלוש הבדיקות נכשלה — לוח השגיאות מפרט."
+    }
+  },
+  {
+    "id": "G19",
+    "chapter": "22-languages",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איפה משנים את השפה"
+    },
+    "relevant": {
+      "record::22-languages#changing-the-language": 1,
+      "22-languages.md::2::0": 3
+    },
+    "expected": {
+      "he": "פרק 22."
+    }
+  },
+  {
+    "id": "G20",
+    "chapter": "14-settings",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איך מפעילים אימות דו־שלבי"
+    },
+    "relevant": {
+      "record::14-settings#two-step-verification": 1,
+      "14-settings.md::2::0": 3,
+      "14-settings.md::3::0": 3
+    },
+    "expected": {
+      "he": "Settings → 🔐 (פרק 14)."
+    }
+  }
+]
