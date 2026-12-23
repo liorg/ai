@@ -1,14 +1,14 @@
 {
  "version": "2026-12-23",
  "note": "All assistant test questions in one file. relevant: chunk ids (file::section::part, record::, operation::), grade 3/2/1, grade>=2 is a hit. sections: [chapter, heading] gold for audit-derived sets, resolved to chunks at runtime. expect: answer | no_info | clarify. Ambiguous: options = chapter -> expected action after the choice. Screen: the same short question on a given screen; screen_chapters = expected chapters.",
- "count": 424,
+ "count": 427,
  "sets": {
   "Ground Truth v3": 150,
   "Hard": 71,
   "Fresh EN": 30,
   "Fresh HE": 30,
   "Prepaid Rental Credit": 7,
-  "Rest Policy": 12,
+  "Rest Policy": 15,
   "Phone Health Check": 7,
   "Templates, Settings and Plans": 11,
   "Playback and Live Calls": 8,
@@ -2753,14 +2753,13 @@
     "20-rented-phones.md::4::0": 3,
     "record::20-rented-phones#your-rental-credit": 1,
     "20-rented-phones.md::5::0": 3,
-    "record::20-rented-phones#shabbat-and-yom-tov-no-charge": 1,
-    "20-rented-phones.md::6::0": 2,
-    "20-rented-phones.md::7::0": 3,
+    "record::26-rest#it-also-stops-the-rental-meter": 1,
+    "26-rest.md::8::0": 3,
     "25-plans.md::3::0": 3
    },
    "expected": {
-    "he": "כל דקה שהתחילה עולה תעריף לשעה חלקי 60. הסכום יורד מ־Rental credit ששולמה מראש, והחיוב החודשי כולל את המסלול בלבד. חלון מנוחה מזכה ודקות החסד לאחר מיצוי היתרה אינם מחויבים. שינוי תעריף חל מהדקה שבה נכנס לתוקף.",
-    "en": "Each started minute costs the hourly rate divided by 60 and is deducted from prepaid rental credit. The monthly bill includes the plan only. Qualifying rest windows and the out-of-credit grace period are free. Rate changes apply from their effective minute."
+    "he": "כל דקה שהתחילה עולה תעריף לשעה חלקי 60, מיתרת ההשכרה ששולמה מראש. ההטבה חלה בחלונות שבת ויום טוב שהופעלו במדיניות החשבון, לפי לוח העיר. ימי Weekend לבדם מחויבים, ודקות החסד לאחר מיצוי היתרה אינן מחויבות. שינוי תעריף חל מהדקה שבה נכנס לתוקף.",
+    "en": "Each started minute costs the hourly rate divided by 60, deducted from prepaid rental credit. The bonus applies to enabled Shabbat and Yom Tov windows in the account policy, using the city calendar. Weekend days alone are charged. Out-of-credit grace minutes are free. Rate changes apply from their effective minute."
    }
   },
   {
@@ -3677,7 +3676,7 @@
     "record::26-rest#it-applies-to-a-human-agent-only": 1,
     "26-rest.md::2::0": 3,
     "record::26-rest#what-happens-to-a-call-during-rest": 1,
-    "26-rest.md::10::0": 3,
+    "26-rest.md::11::0": 3,
     "06-components.md::30::0": 3
    },
    "expected": {
@@ -5695,26 +5694,18 @@
    "category": "answer",
    "intent": null,
    "queries": {
-    "he": "מה ההבדל בין Shabbat & holidays לבין Weekend?",
-    "en": "How does Shabbat & holidays differ from Weekend?"
+    "he": "אפשר לשלב Weekend עם Shabbat & Yom Tov?",
+    "en": "Can I combine Weekend with Shabbat & Yom Tov?"
    },
    "relevant": {
-    "record::26-rest#choosing-the-mode": 1,
-    "record::26-rest#weekend-days": 1
+    "record::26-rest#choosing-when-the-bot-rests": 1,
+    "26-rest.md::3::0": 3,
+    "record::26-rest#weekend-days": 1,
+    "26-rest.md::6::0": 3
    },
-   "sections": [
-    [
-     "26-rest",
-     "Choosing the mode"
-    ],
-    [
-     "26-rest",
-     "Weekend days"
-    ]
-   ],
    "expected": {
-    "he": "בוחרים מצב אחד. Shabbat & holidays פועל מהדלקת נרות עד הבדלה לפי המקום שנבחר, כולל יום טוב. Weekend פועל בימים המסומנים למשך יממה שלמה באזור הזמן של הבוט.",
-    "en": "Choose one mode. Shabbat & holidays runs from candle lighting to havdalah for the chosen location, including Yom Tov. Weekend covers the selected full calendar days in the bot’s time zone."
+    "he": "כן. בוחרים ימי Weekend ומפעילים Shabbat & Yom Tov בנפרד. כשמשלבים, נציג אנושי במנוחה ביום Weekend שסומן או בתוך חלון שבת או יום טוב לפי לוח העיר. בלי סימון בשתי ההגדרות אין מנוחה.",
+    "en": "Yes. Choose Weekend days and enable Shabbat & Yom Tov independently. When combined, human-agent rest applies during any selected weekend day or a calendar Shabbat or Yom Tov window for the chosen city. With neither enabled there is no rest."
    }
   },
   {
@@ -5756,17 +5747,14 @@
     "en": "Why is a city missing from the Shabbat times list, and what should I do if the calendar is not loaded?"
    },
    "relevant": {
-    "record::26-rest#shabbat-times-come-from-a-loaded-calendar": 1
+    "record::26-rest#shabbat-times-come-from-a-loaded-calendar": 1,
+    "26-rest.md::5::0": 3,
+    "record::26-rest#weekend-days": 1,
+    "26-rest.md::6::0": 3
    },
-   "sections": [
-    [
-     "26-rest",
-     "Shabbat times come from a loaded calendar"
-    ]
-   ],
    "expected": {
-    "he": "הרשימה כוללת ערים שלוח הזמנים שלהן נטען. אם הלוח למיקום שנבחר אינו טעון, המדיניות מוגדרת אך אין חלונות מנוחה לאכיפה. יש לדווח לצוות התפעול.",
-    "en": "The list includes only cities with loaded calendars. If the selected location’s calendar is missing, the mode is set but has no windows to enforce. Report it to operations."
+    "he": "הרשימה מציגה ערים שלוח הזמנים שלהן נטען. אם הלוח חסר אין חלונות שבת ויום טוב לאכיפה, ויש לדווח לצוות התפעול. ימי Weekend שסומנו פועלים לפי אזור הזמן גם בלי הלוח.",
+    "en": "The list shows cities with loaded calendars. If the calendar is missing, no Shabbat or Yom Tov windows can be enforced; report it to operations. Selected Weekend days still work in the configured time zone without the calendar."
    }
   },
   {
@@ -5782,17 +5770,12 @@
     "en": "How do I see when the next Shabbat or holiday ends for the selected city?"
    },
    "relevant": {
-    "record::26-rest#shabbat-times-come-from-a-loaded-calendar": 1
+    "record::26-rest#shabbat-times-come-from-a-loaded-calendar": 1,
+    "26-rest.md::5::0": 3
    },
-   "sections": [
-    [
-     "26-rest",
-     "Shabbat times come from a loaded calendar"
-    ]
-   ],
    "expected": {
-    "he": "במצב Shabbat & holidays, בתיבה שמתחת למיקום מופיעים שם החלון הבא, זמני ההתחלה והסיום באזור הזמן שלו, ועד מתי הלוח טעון.",
-    "en": "In Shabbat & holidays mode, the box below the location shows the next window’s name, its start and end in that location’s time zone, and how far ahead the calendar is loaded."
+    "he": "כאשר Shabbat & Yom Tov מופעל, התיבה שמתחת למיקום מציגה את החלון הבא, את זמני ההתחלה והסיום באזור הזמן של העיר ואת תאריך הכיסוי של הלוח.",
+    "en": "When Shabbat & Yom Tov is enabled, the box below the location shows the next window, its start and end in the city’s time zone, and how far the loaded calendar extends."
    }
   },
   {
@@ -5834,17 +5817,12 @@
     "en": "What does an amber rest icon in the top bar mean?"
    },
    "relevant": {
-    "record::26-rest#the-icon-in-the-top-bar": 1
+    "record::26-rest#the-icon-in-the-top-bar": 1,
+    "26-rest.md::9::0": 3
    },
-   "sections": [
-    [
-     "26-rest",
-     "The icon in the top bar"
-    ]
-   ],
    "expected": {
-    "he": "מדיניות החשבון נמצאת כעת בחלון מנוחה. העברת הסמן על הסמל מציגה את זמן הסיום.",
-    "en": "The account’s policy is currently in a rest window. The icon tooltip shows when it ends."
+    "he": "ענבר מציין חלון מנוחה פעיל. נר מציין שבת או יום טוב, וסמל השינה מציין יום Weekend. בהעברת הסמן מופיע זמן הסיום.",
+    "en": "Amber indicates an active rest window. A candle means Shabbat or Yom Tov, and the sleep icon means a weekend day. The tooltip shows the end time."
    }
   },
   {
@@ -5860,14 +5838,9 @@
     "en": "How is a call recorded if it tries to transfer to a human agent during Shabbat rest?"
    },
    "relevant": {
-    "record::26-rest#what-happens-to-a-call-during-rest": 1
+    "record::26-rest#what-happens-to-a-call-during-rest": 1,
+    "26-rest.md::11::0": 3
    },
-   "sections": [
-    [
-     "26-rest",
-     "What happens to a call during rest"
-    ]
-   ],
    "expected": {
     "he": "השיחה מסתיימת במסלול הסיום הרגיל, עם הודעת סיום ואז 🏁. הדוח אינו מסמן זאת ככשל.",
     "en": "The call ends normally, with the end-of-call message followed by 🏁. It is not recorded as a failure."
@@ -5886,14 +5859,9 @@
     "en": "What happens if a rest window starts after a call has already transferred to a human agent?"
    },
    "relevant": {
-    "record::26-rest#what-happens-to-a-call-during-rest": 1
+    "record::26-rest#what-happens-to-a-call-during-rest": 1,
+    "26-rest.md::11::0": 3
    },
-   "sections": [
-    [
-     "26-rest",
-     "What happens to a call during rest"
-    ]
-   ],
    "expected": {
     "he": "אחרי ההעברה לנציג אנושי נבדקת המדיניות לפני כל צעד. אם חלון המנוחה נפתח, השיחה נעצרת לפני שנשלחת ההודעה הבאה.",
     "en": "After a human handoff, the policy is checked before every step. If rest begins, the call ends before the next message is sent."
@@ -5912,14 +5880,9 @@
     "en": "Is a call row created when starting a call with a human-only bot during rest?"
    },
    "relevant": {
-    "record::26-rest#what-happens-to-a-call-during-rest": 1
+    "record::26-rest#what-happens-to-a-call-during-rest": 1,
+    "26-rest.md::11::0": 3
    },
-   "sections": [
-    [
-     "26-rest",
-     "What happens to a call during rest"
-    ]
-   ],
    "expected": {
     "he": "הניסיון נחסם בלי ליצור רשומת שיחה. בוט שמוגדר גם כסוכן AI או כבוט רגיל יכול להתחיל שיחה, והבדיקה תחול בעת העברה לנציג אנושי.",
     "en": "The attempt is refused and no call row is created. A bot that is also an AI agent or a plain bot can start a call, and rest is checked at the human handoff."
@@ -5938,14 +5901,9 @@
     "en": "How do I set custom rest hours for one bot and later restore the account default?"
    },
    "relevant": {
-    "record::26-rest#per-bot-when-one-bot-is-different": 1
+    "record::26-rest#per-bot-when-one-bot-is-different": 1,
+    "26-rest.md::12::0": 3
    },
-   "sections": [
-    [
-     "26-rest",
-     "Per bot, when one bot is different"
-    ]
-   ],
    "expected": {
     "he": "פתח Edit של הבוט ואז Rest ובחר Own setting for this bot. כדי לחזור למדיניות החשבון בחר Follow my default.",
     "en": "Open the bot’s Edit dialog, go to Rest, and choose Own setting for this bot. To return to the account policy, select Follow my default."
@@ -7395,21 +7353,13 @@
    },
    "relevant": {
     "record::26-rest#it-also-stops-the-rental-meter": 1,
-    "record::20-rented-phones#shabbat-and-yom-tov-no-charge": 1
+    "26-rest.md::8::0": 3,
+    "record::20-rented-phones#shabbat-and-yom-tov-no-charge": 1,
+    "20-rented-phones.md::7::0": 3
    },
-   "sections": [
-    [
-     "26-rest",
-     "It also stops the rental meter"
-    ],
-    [
-     "20-rented-phones",
-     "Shabbat and Yom Tov: no charge"
-    ]
-   ],
    "expected": {
-    "he": "השכירות והטלפון ממשיכים לפעול. החיוב מושהה מהדלקת נרות עד הבדלה לפי לוח העיר, כולל יום טוב, ומתחדש בסוף החלון.",
-    "en": "The rental and phone keep running. Billing pauses from candle lighting to havdalah according to the city’s calendar, including Yom Tov, and resumes when the window ends."
+    "he": "כש־Shabbat & Yom Tov מופעל במדיניות החשבון ונבחרה עיר, מונה החיוב נעצר מהדלקת נרות עד הבדלה, כולל יום טוב. השכירות והטלפון ממשיכים לפעול והחיוב מתחדש בסוף החלון.",
+    "en": "With Shabbat & Yom Tov enabled in the account policy and a city selected, billing pauses from candle lighting to havdalah, including Yom Tov. The rental and phone keep running, and billing resumes at the end of the window."
    }
   },
   {
@@ -7421,21 +7371,18 @@
    "category": "answer",
    "intent": null,
    "queries": {
-    "he": "אילו ימי Weekend נותנים 48 שעות שכירות ללא חיוב?",
-    "en": "Which Weekend selection gives 48 hours of rental at no charge?"
+    "he": "אם סימנתי שישי ושבת ב־Weekend, האם הטלפון השכור מקבל 48 שעות ללא חיוב?",
+    "en": "Does selecting Friday and Saturday as Weekend days give me 48 free rental hours?"
    },
    "relevant": {
-    "record::26-rest#it-also-stops-the-rental-meter": 1
+    "record::26-rest#it-also-stops-the-rental-meter": 1,
+    "26-rest.md::8::0": 3,
+    "record::20-rented-phones#shabbat-and-yom-tov-no-charge": 1,
+    "20-rented-phones.md::7::0": 3
    },
-   "sections": [
-    [
-     "26-rest",
-     "It also stops the rental meter"
-    ]
-   ],
    "expected": {
-    "he": "צריך לבחור שישי וגם שבת. החיוב מושהה משישי ב־00:00 עד ראשון ב־00:00 לפי אזור הזמן. צירוף ימים אחר או None אינם מזכים בהפסקת חיוב.",
-    "en": "Select both Friday and Saturday. Billing pauses from Friday at 00:00 through Sunday at 00:00 in the policy’s time zone. Other combinations and None do not pause rental billing."
+    "he": "לא. ימי Weekend לבדם מחויבים גם כשמסמנים שישי ושבת. הטבת ההשכרה דורשת הפעלת Shabbat & Yom Tov במדיניות החשבון ובחירת עיר. היא חלה רק בחלונות שבת ויום טוב לפי לוח העיר.",
+    "en": "No. Weekend days alone are charged, even when Friday and Saturday are selected. Enable Shabbat & Yom Tov in the account policy and choose a city. Only that city’s calendar Shabbat and Yom Tov windows qualify."
    }
   },
   {
@@ -7558,27 +7505,14 @@
     "en": "Why are billed minutes fewer than the elapsed rental minutes, and where can I check them?"
    },
    "relevant": {
-    "record::20-rented-phones#shabbat-and-yom-tov-no-charge": 1,
+    "record::26-rest#it-also-stops-the-rental-meter": 1,
+    "26-rest.md::8::0": 3,
     "record::20-rented-phones#stop-a-rental": 1,
-    "record::25-plans#common-questions": 1
+    "20-rented-phones.md::7::0": 3
    },
-   "sections": [
-    [
-     "20-rented-phones",
-     "Shabbat and Yom Tov: no charge"
-    ],
-    [
-     "20-rented-phones",
-     "Stop a rental"
-    ],
-    [
-     "25-plans",
-     "Common questions"
-    ]
-   ],
    "expected": {
-    "he": "חלון שבת או יום טוב מזכה — מדיניות Shabbat, או Weekend עם שישי ושבת — עוצר את החיוב בזמן שהשכירות ממשיכה. הדקות שחויבו והזמן החינמי מופיעים בדיאלוג העצירה, בהתראת סיום השכירות ובהודעת ה־SMS.",
-    "en": "A qualifying Shabbat or Yom Tov window — Shabbat policy, or a Weekend of Friday and Saturday — pauses billing while the rental keeps running. Billed and free time are shown in the stop dialog, the rental-ended notification and the SMS."
+    "he": "חלון שבת או יום טוב שמזכה לפי מדיניות החשבון משהה את החיוב בזמן שהטלפון ממשיך לפעול. בדיאלוג Stop rental מופיעים הזמן שחויב והזמן החינמי.",
+    "en": "A Shabbat or Yom Tov window that qualifies under the account policy pauses billing while the phone keeps running. The Stop rental dialog shows billed and free time."
    },
    "note": "rewritten 23.12 for prepaid rental credit"
   },
@@ -8831,6 +8765,71 @@
     "06"
    ],
    "action": null
+  },
+  {
+   "id": "R13",
+   "chapter": "26-rest",
+   "queries": {
+    "he": "לבוט יש מדיניות שבת משלו, ובחשבון שבת כבויה. האם ההשכרה מקבלת בונוס?",
+    "en": "My bot has its own Shabbat policy, but Shabbat is off on my account. Does my rental get the bonus?"
+   },
+   "expected": {
+    "he": "לא. בונוס השכירות מחושב לפי מדיניות המנוחה של החשבון. הגדרת שבת בבוט בודד אינה מזכה בהטבה אם Shabbat & Yom Tov כבוי בחשבון.",
+    "en": "No. The rental bonus follows the account rest policy. A bot’s own Shabbat setting does not grant the bonus when Shabbat & Yom Tov is off for the account."
+   },
+   "relevant": {
+    "record::26-rest#it-also-stops-the-rental-meter": 1,
+    "26-rest.md::8::0": 3,
+    "record::26-rest#per-bot-when-one-bot-is-different": 1,
+    "26-rest.md::12::0": 3
+   },
+   "set": "Rest Policy",
+   "split": "holdout",
+   "expect": "answer",
+   "category": "concept",
+   "intent": "explain"
+  },
+  {
+   "id": "R14",
+   "chapter": "26-rest",
+   "queries": {
+    "he": "איפה רואים מה השתנה במדיניות המנוחה ומתי?",
+    "en": "Where can I see what changed in a rest policy and when?"
+   },
+   "expected": {
+    "he": "בתחתית לשונית Rest פתח Change history. הרשימה מציגה מהחדש לישן את הערכים לפני השינוי ואחריו ואת זמן השינוי. לבוט יש היסטוריה בלשונית Rest שלו, כולל שינויי סוג.",
+    "en": "Open Change history at the bottom of Rest. It lists changes newest first, with the before and after values and their time. Each bot has history in its own Rest tab, including type changes."
+   },
+   "relevant": {
+    "record::26-rest#change-history": 1,
+    "26-rest.md::10::0": 3
+   },
+   "set": "Rest Policy",
+   "split": "holdout",
+   "expect": "answer",
+   "category": "concept",
+   "intent": "explain"
+  },
+  {
+   "id": "R15",
+   "chapter": "26-rest",
+   "queries": {
+    "he": "האם שמירה בלי שינוי או החלה על כל הבוטים מוסיפה רשומה להיסטוריה?",
+    "en": "Does saving without changes or applying a policy to all bots add history entries?"
+   },
+   "expected": {
+    "he": "שמירה בלי שינוי וזיהוי אזור מחדש אינם מוסיפים רשומה. החלה על כל הבוטים הקיימים מוסיפה רשומה לכל בוט שמדיניותו הוחלפה.",
+    "en": "Saving without changes and re-detecting the zone add no entry. Applying the policy to existing bots adds an entry to every bot whose policy is overwritten."
+   },
+   "relevant": {
+    "record::26-rest#change-history": 1,
+    "26-rest.md::10::0": 3
+   },
+   "set": "Rest Policy",
+   "split": "holdout",
+   "expect": "answer",
+   "category": "concept",
+   "intent": "explain"
   }
  ]
 }
