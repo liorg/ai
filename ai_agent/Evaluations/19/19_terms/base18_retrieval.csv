@@ -1,0 +1,594 @@
+﻿uid,set,lang,expect,src,blocked,top1,hit1,hit5,recall10,ndcg10,mrr,first_rank,ch5
+ground_truth_v3:Q001:en,Ground Truth v3,en,answer,gt,False,0.9949,False,True,1.0,0.7193011080435674,0.5,2.0,True
+ground_truth_v3:Q001:he,Ground Truth v3,he,answer,gt,False,0.9977,True,True,1.0,0.7402200402242451,1.0,1.0,True
+ground_truth_v3:Q002:en,Ground Truth v3,en,answer,gt,False,0.9849,True,True,1.0,0.9173194127129571,1.0,1.0,True
+ground_truth_v3:Q002:he,Ground Truth v3,he,answer,gt,False,0.6993,True,True,1.0,0.9173194127129571,1.0,1.0,True
+ground_truth_v3:Q003:en,Ground Truth v3,en,answer,gt,False,0.9882,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q003:he,Ground Truth v3,he,answer,gt,False,0.9884,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q004:en,Ground Truth v3,en,answer,gt,False,0.9995,True,True,0.6666666666666666,0.7454748503310519,1.0,1.0,True
+ground_truth_v3:Q004:he,Ground Truth v3,he,answer,gt,False,0.9985,True,True,0.6666666666666666,0.7539690666864055,1.0,1.0,True
+ground_truth_v3:Q005:en,Ground Truth v3,en,answer,gt,False,0.999,False,True,1.0,0.7482484020681008,0.5,2.0,True
+ground_truth_v3:Q005:he,Ground Truth v3,he,answer,gt,False,0.9971,False,True,1.0,0.6398487070660113,0.5,2.0,True
+ground_truth_v3:Q006:en,Ground Truth v3,en,answer,gt,False,0.9976,True,True,1.0,0.9823153295809968,1.0,1.0,True
+ground_truth_v3:Q006:he,Ground Truth v3,he,answer,gt,False,0.998,True,True,1.0,0.9773045483349287,1.0,1.0,True
+ground_truth_v3:Q007:en,Ground Truth v3,en,answer,gt,False,0.9996,True,True,1.0,0.969188731844802,1.0,1.0,True
+ground_truth_v3:Q007:he,Ground Truth v3,he,answer,gt,False,0.9992,True,True,1.0,0.9781964559071682,1.0,1.0,True
+ground_truth_v3:Q008:en,Ground Truth v3,en,answer,gt,False,0.9998,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q008:he,Ground Truth v3,he,answer,gt,False,0.9998,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q009:en,Ground Truth v3,en,answer,gt,False,0.9973,True,True,1.0,0.6943003315508604,1.0,1.0,True
+ground_truth_v3:Q009:he,Ground Truth v3,he,answer,gt,False,0.995,True,True,1.0,0.6629386971188321,1.0,1.0,True
+ground_truth_v3:Q010:en,Ground Truth v3,en,answer,gt,False,0.9971,True,True,0.6666666666666666,0.779309558070532,1.0,1.0,True
+ground_truth_v3:Q010:he,Ground Truth v3,he,answer,gt,False,0.9972,True,True,0.6666666666666666,0.779309558070532,1.0,1.0,True
+ground_truth_v3:Q011:en,Ground Truth v3,en,answer,gt,False,0.9994,True,True,1.0,0.9828422279067397,1.0,1.0,True
+ground_truth_v3:Q011:he,Ground Truth v3,he,answer,gt,False,0.9996,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q012:en,Ground Truth v3,en,answer,gt,False,0.9978,True,True,0.5,0.6131471927654584,1.0,1.0,True
+ground_truth_v3:Q012:he,Ground Truth v3,he,answer,gt,False,0.6002,False,True,0.5,0.38685280723454163,0.5,2.0,True
+ground_truth_v3:Q013:en,Ground Truth v3,en,answer,gt,False,0.9991,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q013:he,Ground Truth v3,he,answer,gt,False,0.8963,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q014:en,Ground Truth v3,en,answer,gt,False,0.9836,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q014:he,Ground Truth v3,he,answer,gt,False,0.8344,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q015:en,Ground Truth v3,en,answer,gt,False,0.9822,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q015:he,Ground Truth v3,he,answer,gt,False,0.977,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q016:en,Ground Truth v3,en,answer,gt,False,0.9707,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q016:he,Ground Truth v3,he,answer,gt,False,0.7718,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q017:en,Ground Truth v3,en,answer,gt,False,0.9649,False,True,1.0,0.6309297535714575,0.5,2.0,True
+ground_truth_v3:Q017:he,Ground Truth v3,he,answer,gt,False,0.9485,False,True,1.0,0.6309297535714575,0.5,2.0,True
+ground_truth_v3:Q018:en,Ground Truth v3,en,answer,gt,False,0.9982,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q018:he,Ground Truth v3,he,answer,gt,False,0.9816,False,True,1.0,0.6309297535714575,0.5,2.0,True
+ground_truth_v3:Q019:en,Ground Truth v3,en,answer,gt,False,0.9853,False,True,1.0,0.4605907825149054,0.25,4.0,True
+ground_truth_v3:Q019:he,Ground Truth v3,he,answer,gt,False,0.9853,False,True,1.0,0.4605907825149054,0.25,4.0,True
+ground_truth_v3:Q020:en,Ground Truth v3,en,answer,gt,False,0.9862,False,True,1.0,0.6309297535714575,0.5,2.0,True
+ground_truth_v3:Q020:he,Ground Truth v3,he,answer,gt,False,0.9826,False,False,1.0,0.3010299956639812,0.1111111111111111,9.0,True
+ground_truth_v3:Q021:en,Ground Truth v3,en,answer,gt,False,0.9921,False,True,0.6666666666666666,0.4456126304985418,0.3333333333333333,3.0,True
+ground_truth_v3:Q021:he,Ground Truth v3,he,answer,gt,False,0.9916,False,True,0.6666666666666666,0.4922827584270586,0.5,2.0,True
+ground_truth_v3:Q022:en,Ground Truth v3,en,answer,gt,False,0.9858,False,True,1.0,0.6309297535714575,0.5,2.0,True
+ground_truth_v3:Q022:he,Ground Truth v3,he,answer,gt,False,0.9995,False,False,1.0,0.31546487678572877,0.125,8.0,True
+ground_truth_v3:Q023:en,Ground Truth v3,en,answer,gt,False,0.9991,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q023:he,Ground Truth v3,he,answer,gt,False,0.9996,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q024:en,Ground Truth v3,en,answer,gt,False,0.9536,False,True,0.5,0.37062100517025215,0.5,2.0,True
+ground_truth_v3:Q024:he,Ground Truth v3,he,answer,gt,False,0.95,False,False,0.5,0.20924336661496698,0.16666666666666666,6.0,True
+ground_truth_v3:Q025:en,Ground Truth v3,en,answer,gt,False,0.709,False,True,1.0,0.47523026467268537,0.5,2.0,True
+ground_truth_v3:Q025:he,Ground Truth v3,he,answer,gt,False,0.7504,True,True,1.0,0.6763610077981964,1.0,1.0,True
+ground_truth_v3:Q026:en,Ground Truth v3,en,answer,gt,False,0.9819,False,True,1.0,0.5437713091520254,0.3333333333333333,3.0,True
+ground_truth_v3:Q026:he,Ground Truth v3,he,answer,gt,False,0.9315,False,False,0.0,0.0,0.0,,True
+ground_truth_v3:Q027:en,Ground Truth v3,en,answer,gt,False,0.9711,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q027:he,Ground Truth v3,he,answer,gt,False,0.9941,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q028:en,Ground Truth v3,en,answer,gt,False,0.9646,False,True,1.0,0.6309297535714575,0.5,2.0,True
+ground_truth_v3:Q028:he,Ground Truth v3,he,answer,gt,False,0.9979,False,True,1.0,0.6309297535714575,0.5,2.0,True
+ground_truth_v3:Q029:en,Ground Truth v3,en,answer,gt,False,0.9759,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q029:he,Ground Truth v3,he,answer,gt,False,0.9939,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q030:he,Ground Truth v3,he,answer,gt,False,0.9996,False,True,0.6666666666666666,0.5667018523050629,0.5,2.0,True
+ground_truth_v3:Q030:en,Ground Truth v3,en,answer,gt,False,0.9996,False,True,1.0,0.7661831476004589,0.5,2.0,True
+ground_truth_v3:Q031:en,Ground Truth v3,en,answer,gt,False,0.9959,False,True,1.0,0.6904370636152268,0.5,2.0,True
+ground_truth_v3:Q031:he,Ground Truth v3,he,answer,gt,False,0.9912,False,True,1.0,0.7002250890704648,0.5,2.0,True
+ground_truth_v3:Q032:en,Ground Truth v3,en,answer,gt,False,0.984,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q032:he,Ground Truth v3,he,answer,gt,False,0.9722,True,True,1.0,0.9173194127129571,1.0,1.0,True
+ground_truth_v3:Q033:en,Ground Truth v3,en,answer,gt,False,0.9993,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q033:he,Ground Truth v3,he,answer,gt,False,0.9989,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q034:en,Ground Truth v3,en,answer,gt,False,0.9952,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q034:he,Ground Truth v3,he,answer,gt,False,0.9965,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q035:en,Ground Truth v3,en,answer,gt,False,0.9987,False,True,1.0,0.6309297535714575,0.5,2.0,True
+ground_truth_v3:Q035:he,Ground Truth v3,he,answer,gt,False,0.997,False,True,1.0,0.6309297535714575,0.5,2.0,True
+ground_truth_v3:Q036:en,Ground Truth v3,en,answer,gt,False,0.9988,True,True,1.0,0.9828422279067397,1.0,1.0,True
+ground_truth_v3:Q036:he,Ground Truth v3,he,answer,gt,False,0.9988,True,True,1.0,0.9828422279067397,1.0,1.0,True
+ground_truth_v3:Q037:en,Ground Truth v3,en,answer,gt,False,0.9979,True,True,1.0,0.9737576937588317,1.0,1.0,True
+ground_truth_v3:Q037:he,Ground Truth v3,he,answer,gt,False,0.9989,False,True,1.0,0.5093550763477284,0.3333333333333333,3.0,True
+ground_truth_v3:Q038:en,Ground Truth v3,en,answer,gt,False,0.9767,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q038:he,Ground Truth v3,he,answer,gt,True,0.2365,False,False,1.0,0.3774511376733151,0.16666666666666666,6.0,True
+ground_truth_v3:Q039:en,Ground Truth v3,en,answer,gt,False,0.9736,False,True,1.0,0.5897053367440438,0.3333333333333333,3.0,True
+ground_truth_v3:Q039:he,Ground Truth v3,he,answer,gt,False,0.9763,False,False,0.0,0.0,0.08333333333333333,12.0,False
+ground_truth_v3:Q040:en,Ground Truth v3,en,answer,gt,False,0.9992,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q040:he,Ground Truth v3,he,answer,gt,False,0.9965,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q041:en,Ground Truth v3,en,answer,gt,False,0.9929,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q041:he,Ground Truth v3,he,answer,gt,False,0.4533,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q042:en,Ground Truth v3,en,answer,gt,False,0.9921,False,False,1.0,0.3774511376733151,0.16666666666666666,6.0,True
+ground_truth_v3:Q042:he,Ground Truth v3,he,answer,gt,False,0.9377,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q043:en,Ground Truth v3,en,answer,gt,False,0.9999,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q043:he,Ground Truth v3,he,answer,gt,False,0.9995,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q044:en,Ground Truth v3,en,answer,gt,False,0.9997,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q044:he,Ground Truth v3,he,answer,gt,False,0.9992,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q045:en,Ground Truth v3,en,answer,gt,False,0.9992,False,True,1.0,0.43129720192588955,0.2,5.0,True
+ground_truth_v3:Q045:he,Ground Truth v3,he,answer,gt,False,0.9993,False,True,0.6666666666666666,0.3055406453334471,0.2,5.0,True
+ground_truth_v3:Q046:en,Ground Truth v3,en,answer,gt,False,0.9816,False,False,0.0,0.015207825074427597,0.09090909090909091,11.0,True
+ground_truth_v3:Q046:he,Ground Truth v3,he,answer,gt,False,0.9885,False,False,0.0,0.0,0.06666666666666667,15.0,True
+ground_truth_v3:Q047:en,Ground Truth v3,en,answer,gt,False,0.9748,False,True,0.4,0.2934558634164557,0.5,2.0,True
+ground_truth_v3:Q047:he,Ground Truth v3,he,answer,gt,False,0.9857,False,True,0.6,0.3359051860599945,0.25,4.0,True
+ground_truth_v3:Q048:en,Ground Truth v3,en,answer,gt,False,0.7853,False,False,0.5,0.20924336661496698,0.16666666666666666,6.0,True
+ground_truth_v3:Q048:he,Ground Truth v3,he,answer,gt,False,0.9005,False,True,1.0,0.5466983915230521,0.3333333333333333,3.0,True
+ground_truth_v3:Q049:en,Ground Truth v3,en,answer,gt,False,0.9784,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q049:he,Ground Truth v3,he,answer,gt,False,0.9784,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q050:en,Ground Truth v3,en,answer,gt,False,0.9951,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q050:he,Ground Truth v3,he,answer,gt,False,0.9953,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q051:en,Ground Truth v3,en,answer,gt,False,0.9962,True,True,0.6666666666666666,0.6596897198702724,1.0,1.0,True
+ground_truth_v3:Q051:he,Ground Truth v3,he,answer,gt,False,0.9961,True,True,0.6666666666666666,0.6525454678132061,1.0,1.0,True
+ground_truth_v3:Q052:en,Ground Truth v3,en,answer,gt,False,0.9996,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q052:he,Ground Truth v3,he,answer,gt,False,0.9992,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q053:en,Ground Truth v3,en,answer,gt,False,0.9991,False,True,1.0,0.6309297535714575,0.5,2.0,True
+ground_truth_v3:Q053:he,Ground Truth v3,he,answer,gt,False,0.9795,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q054:en,Ground Truth v3,en,answer,gt,False,0.9976,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q054:he,Ground Truth v3,he,answer,gt,False,0.9978,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q055:en,Ground Truth v3,en,answer,gt,False,0.9429,False,True,1.0,0.6398487070660113,0.5,2.0,True
+ground_truth_v3:Q055:he,Ground Truth v3,he,answer,gt,False,0.9429,False,True,1.0,0.6398487070660113,0.5,2.0,True
+ground_truth_v3:Q056:en,Ground Truth v3,en,answer,gt,False,0.9884,True,True,0.3333333333333333,0.45610970846684606,1.0,1.0,True
+ground_truth_v3:Q056:he,Ground Truth v3,he,answer,gt,False,0.9884,True,True,0.3333333333333333,0.45610970846684606,1.0,1.0,True
+ground_truth_v3:Q057:en,Ground Truth v3,en,answer,gt,False,0.9971,True,True,0.75,0.6350853992620767,1.0,1.0,True
+ground_truth_v3:Q057:he,Ground Truth v3,he,answer,gt,False,0.9978,True,True,0.75,0.6179695219641219,1.0,1.0,True
+ground_truth_v3:Q058:en,Ground Truth v3,en,answer,gt,False,0.9989,False,True,1.0,0.6309297535714575,0.5,2.0,True
+ground_truth_v3:Q058:he,Ground Truth v3,he,answer,gt,False,0.9972,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q059:en,Ground Truth v3,en,answer,gt,False,0.9984,False,True,1.0,0.43067655807339306,0.25,4.0,True
+ground_truth_v3:Q059:he,Ground Truth v3,he,answer,gt,False,0.9971,False,True,1.0,0.6309297535714575,0.5,2.0,True
+ground_truth_v3:Q060:he,Ground Truth v3,he,answer,gt,False,0.9795,False,False,0.0,0.0,0.0,,False
+ground_truth_v3:Q060:en,Ground Truth v3,en,answer,gt,False,0.9478,False,False,0.0,0.0,0.0,,True
+ground_truth_v3:Q061:he,Ground Truth v3,he,answer,gt,False,0.9952,False,True,1.0,0.5787641110093001,0.5,2.0,True
+ground_truth_v3:Q061:en,Ground Truth v3,en,answer,gt,False,0.9961,False,True,1.0,0.5787641110093001,0.5,2.0,True
+ground_truth_v3:Q062:en,Ground Truth v3,en,answer,gt,False,0.9975,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q062:he,Ground Truth v3,he,answer,gt,False,0.9985,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q063:he,Ground Truth v3,he,answer,gt,False,0.9978,True,True,0.5,0.6403662530558959,1.0,1.0,True
+ground_truth_v3:Q063:en,Ground Truth v3,en,answer,gt,False,0.9988,True,True,1.0,0.8676114819559485,1.0,1.0,True
+ground_truth_v3:Q064:en,Ground Truth v3,en,answer,gt,False,0.9971,False,True,0.6666666666666666,0.5358601761517608,0.5,2.0,True
+ground_truth_v3:Q064:he,Ground Truth v3,he,answer,gt,False,0.752,False,True,0.6666666666666666,0.4346563520792057,0.3333333333333333,3.0,True
+ground_truth_v3:Q065:en,Ground Truth v3,en,answer,gt,False,0.9924,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q065:he,Ground Truth v3,he,answer,gt,False,0.9867,False,True,1.0,0.5413402936435214,0.3333333333333333,3.0,True
+ground_truth_v3:Q066:en,Ground Truth v3,en,answer,gt,False,0.9912,False,True,1.0,0.47774855460816557,0.25,4.0,True
+ground_truth_v3:Q066:he,Ground Truth v3,he,answer,gt,False,0.9888,False,True,1.0,0.4203904051325312,0.2,5.0,True
+ground_truth_v3:Q067:en,Ground Truth v3,en,answer,gt,False,0.9752,True,True,1.0,0.9173194127129571,1.0,1.0,True
+ground_truth_v3:Q067:he,Ground Truth v3,he,answer,gt,False,0.9807,True,True,1.0,0.9173194127129571,1.0,1.0,True
+ground_truth_v3:Q068:en,Ground Truth v3,en,answer,gt,False,0.9957,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q068:he,Ground Truth v3,he,answer,gt,False,0.9627,True,True,1.0,0.9173194127129571,1.0,1.0,True
+ground_truth_v3:Q069:en,Ground Truth v3,en,answer,gt,False,0.9972,False,True,1.0,0.6309297535714575,0.5,2.0,True
+ground_truth_v3:Q069:he,Ground Truth v3,he,answer,gt,False,0.9989,False,True,1.0,0.6309297535714575,0.5,2.0,True
+ground_truth_v3:Q070:en,Ground Truth v3,en,answer,gt,False,0.9963,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q070:he,Ground Truth v3,he,answer,gt,False,0.9967,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q071:en,Ground Truth v3,en,answer,gt,False,0.9996,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q071:he,Ground Truth v3,he,answer,gt,False,0.9997,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q072:en,Ground Truth v3,en,answer,gt,False,0.9978,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q072:he,Ground Truth v3,he,answer,gt,False,0.9934,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q073:en,Ground Truth v3,en,answer,gt,False,0.9977,False,False,0.5,0.20584347810404932,0.125,8.0,True
+ground_truth_v3:Q073:he,Ground Truth v3,he,answer,gt,False,0.9949,False,False,0.5,0.20584347810404932,0.125,8.0,True
+ground_truth_v3:Q074:en,Ground Truth v3,en,answer,gt,False,0.9429,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q074:he,Ground Truth v3,he,answer,gt,False,0.9429,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q075:en,Ground Truth v3,en,answer,gt,False,0.9858,False,False,0.0,0.0,0.06666666666666667,15.0,True
+ground_truth_v3:Q075:he,Ground Truth v3,he,answer,gt,False,0.9782,False,False,0.0,0.0,0.07142857142857142,14.0,True
+ground_truth_v3:Q076:en,Ground Truth v3,en,answer,gt,False,0.9975,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q076:he,Ground Truth v3,he,answer,gt,False,0.9967,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q077:en,Ground Truth v3,en,answer,gt,False,0.9883,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q077:he,Ground Truth v3,he,answer,gt,False,0.9756,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q078:en,Ground Truth v3,en,answer,gt,False,0.9981,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q078:he,Ground Truth v3,he,answer,gt,False,0.999,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q079:en,Ground Truth v3,en,answer,gt,False,0.9813,False,True,1.0,0.5413402936435214,0.3333333333333333,3.0,True
+ground_truth_v3:Q079:he,Ground Truth v3,he,answer,gt,False,0.9968,False,False,0.0,0.0,0.08333333333333333,12.0,False
+ground_truth_v3:Q080:en,Ground Truth v3,en,answer,gt,False,0.9801,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q080:he,Ground Truth v3,he,answer,gt,False,0.9798,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q081:en,Ground Truth v3,en,answer,gt,False,0.9982,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q081:he,Ground Truth v3,he,answer,gt,False,0.9638,False,True,1.0,0.6309297535714575,0.5,2.0,True
+ground_truth_v3:Q082:en,Ground Truth v3,en,answer,gt,False,0.9711,False,True,1.0,0.5,0.3333333333333333,3.0,True
+ground_truth_v3:Q082:he,Ground Truth v3,he,answer,gt,False,0.5117,False,True,1.0,0.6309297535714575,0.5,2.0,True
+ground_truth_v3:Q083:en,Ground Truth v3,en,answer,gt,False,0.99,True,True,0.5,0.6131471927654584,1.0,1.0,True
+ground_truth_v3:Q083:he,Ground Truth v3,he,answer,gt,False,0.5927,True,True,1.0,0.790386479549506,1.0,1.0,True
+ground_truth_v3:Q084:en,Ground Truth v3,en,answer,gt,False,0.9508,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q084:he,Ground Truth v3,he,answer,gt,False,0.9508,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q085:en,Ground Truth v3,en,answer,gt,False,0.9977,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q085:he,Ground Truth v3,he,answer,gt,False,0.9977,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q086:en,Ground Truth v3,en,answer,gt,False,0.9962,True,True,1.0,0.9828422279067397,1.0,1.0,True
+ground_truth_v3:Q086:he,Ground Truth v3,he,answer,gt,False,0.9842,False,True,1.0,0.5053391017396307,0.3333333333333333,3.0,True
+ground_truth_v3:Q087:en,Ground Truth v3,en,answer,gt,False,0.9945,False,True,1.0,0.7002250890704648,0.5,2.0,True
+ground_truth_v3:Q087:he,Ground Truth v3,he,answer,gt,False,0.9649,False,True,1.0,0.7142221296584441,0.5,2.0,True
+ground_truth_v3:Q088:en,Ground Truth v3,en,answer,gt,False,0.9995,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q088:he,Ground Truth v3,he,answer,gt,False,0.9997,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q089:en,Ground Truth v3,en,answer,gt,False,0.9985,False,True,0.3333333333333333,0.3366330551895032,0.5,2.0,True
+ground_truth_v3:Q089:he,Ground Truth v3,he,answer,gt,False,0.9953,False,True,0.3333333333333333,0.3366330551895032,0.5,2.0,True
+ground_truth_v3:Q090:en,Ground Truth v3,en,answer,gt,False,0.9979,False,True,0.6666666666666666,0.5541561592529263,0.5,2.0,True
+ground_truth_v3:Q090:he,Ground Truth v3,he,answer,gt,False,0.9968,False,True,1.0,0.5079197431359821,0.25,4.0,True
+ground_truth_v3:Q091:en,Ground Truth v3,en,answer,gt,False,0.9983,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q091:he,Ground Truth v3,he,answer,gt,False,0.8152,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q092:en,Ground Truth v3,en,answer,gt,False,0.9997,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q092:he,Ground Truth v3,he,answer,gt,False,0.7432,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q093:en,Ground Truth v3,en,answer,gt,False,0.9993,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q093:he,Ground Truth v3,he,answer,gt,False,0.9992,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q094:en,Ground Truth v3,en,answer,gt,False,0.9993,True,True,1.0,0.9737576937588317,1.0,1.0,True
+ground_truth_v3:Q094:he,Ground Truth v3,he,answer,gt,False,0.9746,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q095:en,Ground Truth v3,en,answer,gt,False,0.9982,False,True,1.0,0.6442869262030828,0.5,2.0,True
+ground_truth_v3:Q095:he,Ground Truth v3,he,answer,gt,False,0.9982,False,True,1.0,0.6442869262030828,0.5,2.0,True
+ground_truth_v3:Q096:en,Ground Truth v3,en,answer,gt,False,0.9977,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q096:he,Ground Truth v3,he,answer,gt,False,0.9981,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q097:en,Ground Truth v3,en,answer,gt,False,0.9936,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q097:he,Ground Truth v3,he,answer,gt,False,0.9936,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q098:en,Ground Truth v3,en,answer,gt,False,0.9991,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q098:he,Ground Truth v3,he,answer,gt,False,0.999,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q099:en,Ground Truth v3,en,answer,gt,False,0.9989,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q099:he,Ground Truth v3,he,answer,gt,False,0.9959,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q100:en,Ground Truth v3,en,answer,gt,False,0.999,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q100:he,Ground Truth v3,he,answer,gt,False,0.9961,False,True,1.0,0.4113058709846232,0.2,5.0,True
+ground_truth_v3:Q101:en,Ground Truth v3,en,answer,gt,False,0.9981,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q101:he,Ground Truth v3,he,answer,gt,False,0.9985,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q102:en,Ground Truth v3,en,answer,gt,False,0.9964,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q102:he,Ground Truth v3,he,answer,gt,False,0.9969,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q103:en,Ground Truth v3,en,answer,gt,False,0.9989,True,True,0.6666666666666666,0.7095298050125142,1.0,1.0,True
+ground_truth_v3:Q103:he,Ground Truth v3,he,answer,gt,False,0.9989,True,True,0.6666666666666666,0.7095298050125142,1.0,1.0,True
+ground_truth_v3:Q104:en,Ground Truth v3,en,answer,gt,False,0.9922,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q104:he,Ground Truth v3,he,answer,gt,False,0.9949,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q105:en,Ground Truth v3,en,answer,gt,False,0.9988,False,True,0.5,0.4386836633797978,0.5,2.0,True
+ground_truth_v3:Q105:he,Ground Truth v3,he,answer,gt,False,0.9991,False,True,0.5,0.4386836633797978,0.5,2.0,True
+ground_truth_v3:Q106:en,Ground Truth v3,en,answer,gt,False,0.8615,False,True,1.0,0.723342551541823,0.5,2.0,True
+ground_truth_v3:Q106:he,Ground Truth v3,he,answer,gt,False,0.8408,False,True,1.0,0.7221490886826393,0.5,2.0,True
+ground_truth_v3:Q107:en,Ground Truth v3,en,answer,gt,False,0.9112,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q107:he,Ground Truth v3,he,answer,gt,False,0.9167,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q108:en,Ground Truth v3,en,answer,gt,False,0.9976,True,True,1.0,0.9173194127129571,1.0,1.0,True
+ground_truth_v3:Q108:he,Ground Truth v3,he,answer,gt,False,0.9965,True,True,1.0,0.9173194127129571,1.0,1.0,True
+ground_truth_v3:Q109:en,Ground Truth v3,en,answer,gt,False,0.6334,True,True,1.0,0.9721212198129313,1.0,1.0,True
+ground_truth_v3:Q109:he,Ground Truth v3,he,answer,gt,False,0.9813,False,True,0.5,0.28830303496406084,0.2,5.0,True
+ground_truth_v3:Q110:en,Ground Truth v3,en,answer,gt,False,0.9991,True,True,1.0,0.9197207891481876,1.0,1.0,True
+ground_truth_v3:Q110:he,Ground Truth v3,he,answer,gt,False,0.9985,True,True,1.0,0.9197207891481876,1.0,1.0,True
+ground_truth_v3:Q111:en,Ground Truth v3,en,answer,gt,False,0.3558,False,False,0.0,0.0,0.0,,True
+ground_truth_v3:Q111:he,Ground Truth v3,he,answer,gt,False,0.5545,False,False,0.0,0.0,0.0,,True
+ground_truth_v3:Q112:en,Ground Truth v3,en,answer,gt,False,0.9922,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q112:he,Ground Truth v3,he,answer,gt,False,0.9922,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q113:en,Ground Truth v3,en,answer,gt,False,0.9951,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q113:he,Ground Truth v3,he,answer,gt,False,0.9995,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q114:en,Ground Truth v3,en,answer,gt,False,0.9967,False,True,1.0,0.5912352048230278,0.5,2.0,True
+ground_truth_v3:Q114:he,Ground Truth v3,he,answer,gt,False,0.9959,False,True,1.0,0.4413074093566386,0.25,4.0,True
+ground_truth_v3:Q115:en,Ground Truth v3,en,answer,gt,False,0.9997,True,True,0.5,0.6131471927654584,1.0,1.0,True
+ground_truth_v3:Q115:he,Ground Truth v3,he,answer,gt,False,0.9997,True,True,0.5,0.6131471927654584,1.0,1.0,True
+ground_truth_v3:Q116:en,Ground Truth v3,en,answer,gt,False,0.9979,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q116:he,Ground Truth v3,he,answer,gt,False,0.9984,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q117:en,Ground Truth v3,en,answer,gt,False,0.9942,False,False,0.3333333333333333,0.12860359371719332,0.1,10.0,True
+ground_truth_v3:Q117:he,Ground Truth v3,he,answer,gt,False,0.9942,False,False,0.3333333333333333,0.12860359371719332,0.1,10.0,True
+ground_truth_v3:Q118:en,Ground Truth v3,en,answer,gt,False,0.9965,True,True,0.6666666666666666,0.6000147071315268,1.0,1.0,True
+ground_truth_v3:Q118:he,Ground Truth v3,he,answer,gt,False,0.9965,True,True,0.6666666666666666,0.6052201086851404,1.0,1.0,True
+ground_truth_v3:Q119:en,Ground Truth v3,en,answer,gt,False,0.9965,False,True,0.6666666666666666,0.3728830804736878,0.25,4.0,True
+ground_truth_v3:Q119:he,Ground Truth v3,he,answer,gt,False,0.9955,False,True,1.0,0.6362455147998453,0.5,2.0,True
+ground_truth_v3:Q120:he,Ground Truth v3,he,answer,gt,False,0.9989,True,True,0.6,0.6525750721683455,1.0,1.0,True
+ground_truth_v3:Q120:en,Ground Truth v3,en,answer,gt,False,0.9994,True,True,0.8,0.7396056215572886,1.0,1.0,True
+ground_truth_v3:Q121:en,Ground Truth v3,en,answer,gt,False,0.9862,True,True,1.0,0.9173194127129571,1.0,1.0,True
+ground_truth_v3:Q121:he,Ground Truth v3,he,answer,gt,False,0.9979,False,True,1.0,0.5787641110093001,0.5,2.0,True
+ground_truth_v3:Q122:en,Ground Truth v3,en,answer,gt,False,0.9875,True,True,1.0,0.9905050044732624,1.0,1.0,True
+ground_truth_v3:Q122:he,Ground Truth v3,he,answer,gt,False,0.9974,True,True,1.0,0.9340764506431116,1.0,1.0,True
+ground_truth_v3:Q123:en,Ground Truth v3,en,answer,gt,False,0.9991,True,True,1.0,0.9639988080961093,1.0,1.0,True
+ground_truth_v3:Q123:he,Ground Truth v3,he,answer,gt,False,0.9991,True,True,1.0,0.9639988080961093,1.0,1.0,True
+ground_truth_v3:Q124:en,Ground Truth v3,en,answer,gt,False,0.9817,True,True,0.5,0.5874203951744313,1.0,1.0,True
+ground_truth_v3:Q124:he,Ground Truth v3,he,answer,gt,False,0.9815,True,True,0.5,0.5874203951744313,1.0,1.0,True
+ground_truth_v3:Q125:en,Ground Truth v3,en,answer,gt,False,0.9968,False,True,1.0,0.7142221296584441,0.5,2.0,True
+ground_truth_v3:Q125:he,Ground Truth v3,he,answer,gt,False,0.9627,False,True,1.0,0.44603795572889476,0.3333333333333333,3.0,True
+ground_truth_v3:Q126:en,Ground Truth v3,en,answer,gt,False,0.9994,True,True,1.0,0.9737576937588317,1.0,1.0,True
+ground_truth_v3:Q126:he,Ground Truth v3,he,answer,gt,False,0.9993,True,True,1.0,0.9737576937588317,1.0,1.0,True
+ground_truth_v3:Q127:en,Ground Truth v3,en,answer,gt,False,0.9883,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q127:he,Ground Truth v3,he,answer,gt,False,0.9884,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q128:en,Ground Truth v3,en,answer,gt,False,0.9576,False,True,1.0,0.6442869262030828,0.5,2.0,True
+ground_truth_v3:Q128:he,Ground Truth v3,he,answer,gt,False,0.9489,True,True,1.0,0.9828422279067397,1.0,1.0,True
+ground_truth_v3:Q129:en,Ground Truth v3,en,answer,gt,False,0.9992,True,True,1.0,0.9173194127129571,1.0,1.0,True
+ground_truth_v3:Q129:he,Ground Truth v3,he,answer,gt,False,0.9953,False,True,1.0,0.5787641110093001,0.5,2.0,True
+ground_truth_v3:Q130:en,Ground Truth v3,en,answer,gt,False,0.9961,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q130:he,Ground Truth v3,he,answer,gt,False,0.9736,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q131:en,Ground Truth v3,en,answer,gt,False,0.9732,True,True,0.5,0.6180299280149257,1.0,1.0,True
+ground_truth_v3:Q131:he,Ground Truth v3,he,answer,gt,False,0.9867,False,True,1.0,0.49844427057666846,0.3333333333333333,3.0,True
+ground_truth_v3:Q132:en,Ground Truth v3,en,answer,gt,False,0.9992,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q132:he,Ground Truth v3,he,answer,gt,False,0.9339,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q133:en,Ground Truth v3,en,answer,gt,False,0.9953,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q133:he,Ground Truth v3,he,answer,gt,False,0.9848,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q134:en,Ground Truth v3,en,answer,gt,False,0.988,False,True,1.0,0.6423524300267255,0.5,2.0,True
+ground_truth_v3:Q134:he,Ground Truth v3,he,answer,gt,False,0.752,False,True,0.5,0.4386836633797978,0.5,2.0,True
+ground_truth_v3:Q135:en,Ground Truth v3,en,answer,gt,False,0.9425,False,True,1.0,0.4457633373123725,0.25,4.0,True
+ground_truth_v3:Q135:he,Ground Truth v3,he,answer,gt,False,0.9848,False,True,1.0,0.6442869262030828,0.5,2.0,True
+ground_truth_v3:Q136:en,Ground Truth v3,en,answer,gt,False,0.9985,False,True,1.0,0.4605907825149054,0.25,4.0,True
+ground_truth_v3:Q136:he,Ground Truth v3,he,answer,gt,False,0.9974,False,True,1.0,0.4113058709846232,0.2,5.0,True
+ground_truth_v3:Q137:en,Ground Truth v3,en,answer,gt,False,0.6826,False,True,1.0,0.4619900409748007,0.25,4.0,True
+ground_truth_v3:Q137:he,Ground Truth v3,he,answer,gt,False,0.9902,False,False,0.5,0.20194484357900863,0.16666666666666666,6.0,True
+ground_truth_v3:Q138:en,Ground Truth v3,en,answer,gt,False,0.9709,False,True,0.5,0.5234343216411389,0.5,2.0,True
+ground_truth_v3:Q138:he,Ground Truth v3,he,answer,gt,False,0.8977,False,False,0.5,0.23510099888391953,0.125,8.0,True
+ground_truth_v3:Q139:en,Ground Truth v3,en,answer,gt,False,0.9949,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q139:he,Ground Truth v3,he,answer,gt,False,0.9966,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q140:en,Ground Truth v3,en,answer,gt,False,0.9986,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q140:he,Ground Truth v3,he,answer,gt,False,0.9967,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q141:en,Ground Truth v3,en,answer,gt,False,0.998,True,True,1.0,0.902688816176951,1.0,1.0,True
+ground_truth_v3:Q141:he,Ground Truth v3,he,answer,gt,False,0.9994,True,True,1.0,0.9014953533177672,1.0,1.0,True
+ground_truth_v3:Q142:en,Ground Truth v3,en,answer,gt,False,0.9931,True,True,1.0,0.9828422279067397,1.0,1.0,True
+ground_truth_v3:Q142:he,Ground Truth v3,he,answer,gt,False,0.9849,False,True,1.0,0.4457633373123725,0.25,4.0,True
+ground_truth_v3:Q143:he,Ground Truth v3,he,answer,gt,False,0.999,False,True,0.8,0.5488996963253077,0.5,2.0,True
+ground_truth_v3:Q143:en,Ground Truth v3,en,answer,gt,False,0.998,False,True,0.4,0.3654536345676214,0.5,2.0,True
+ground_truth_v3:Q144:en,Ground Truth v3,en,answer,gt,False,0.9933,True,True,1.0,0.9828422279067397,1.0,1.0,True
+ground_truth_v3:Q144:he,Ground Truth v3,he,answer,gt,False,0.9879,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q145:en,Ground Truth v3,en,answer,gt,False,0.9892,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q145:he,Ground Truth v3,he,answer,gt,False,0.9822,False,True,1.0,0.7098097413968655,0.5,2.0,True
+ground_truth_v3:Q146:en,Ground Truth v3,en,answer,gt,False,0.78,False,True,1.0,0.5798643717852191,0.5,2.0,True
+ground_truth_v3:Q146:he,Ground Truth v3,he,answer,gt,False,0.8578,True,True,1.0,0.8146656240744838,1.0,1.0,True
+ground_truth_v3:Q147:en,Ground Truth v3,en,answer,gt,False,0.9978,True,True,1.0,0.8231366907301307,1.0,1.0,True
+ground_truth_v3:Q147:he,Ground Truth v3,he,answer,gt,False,0.9964,True,True,1.0,0.9091029925318581,1.0,1.0,True
+ground_truth_v3:Q148:en,Ground Truth v3,en,answer,gt,False,0.9979,False,False,0.0,0.03788068238769969,0.09090909090909091,11.0,True
+ground_truth_v3:Q148:he,Ground Truth v3,he,answer,gt,False,0.9965,False,False,0.0,0.0,0.07142857142857142,14.0,True
+ground_truth_v3:Q149:en,Ground Truth v3,en,answer,gt,False,0.9857,True,True,1.0,0.9173194127129571,1.0,1.0,True
+ground_truth_v3:Q149:he,Ground Truth v3,he,answer,gt,False,0.9893,True,True,1.0,1.0,1.0,1.0,True
+ground_truth_v3:Q150:en,Ground Truth v3,en,answer,gt,False,0.9992,False,True,0.3333333333333333,0.24428941885184463,0.3333333333333333,3.0,True
+ground_truth_v3:Q150:he,Ground Truth v3,he,answer,gt,False,0.9968,False,True,0.6666666666666666,0.43221186982014553,0.5,2.0,True
+hard:B01:he,Hard,he,answer,gt,False,0.9963,True,True,0.5,0.5874203951744313,1.0,1.0,True
+hard:B02:he,Hard,he,answer,gt,False,0.9985,True,True,1.0,0.881130592761647,1.0,1.0,True
+hard:B03:he,Hard,he,answer,gt,False,0.9954,False,False,0.0,0.0,0.0,,True
+hard:B04:he,Hard,he,answer,gt,False,0.88,False,True,1.0,0.3548675899387485,0.2,5.0,True
+hard:B05:he,Hard,he,answer,gt,False,0.9768,False,True,1.0,0.45865970635647857,0.3333333333333333,3.0,True
+hard:B06:he,Hard,he,answer,gt,False,0.993,True,True,1.0,0.9173194127129571,1.0,1.0,True
+hard:B07:he,Hard,he,answer,gt,False,0.9975,True,True,0.5,0.5874203951744313,1.0,1.0,True
+hard:B08:he,Hard,he,answer,gt,False,0.9935,False,True,1.0,0.5589605085737,0.3333333333333333,3.0,True
+hard:B09:he,Hard,he,answer,gt,False,0.9813,True,True,1.0,0.9173194127129571,1.0,1.0,True
+hard:B10:he,Hard,he,answer,gt,False,0.999,True,True,1.0,1.0,1.0,1.0,True
+hard:B11:he,Hard,he,answer,gt,False,0.9855,False,True,0.5,0.2640681225725909,0.25,4.0,True
+hard:B12:he,Hard,he,answer,gt,False,0.9913,False,False,0.0,0.0,0.0,,True
+hard:B13:he,Hard,he,answer,gt,False,0.9588,True,True,1.0,0.9217107771844201,1.0,1.0,True
+hard:B14:he,Hard,he,answer,gt,False,0.9989,True,True,1.0,0.8315546295836226,1.0,1.0,True
+hard:B15:he,Hard,he,answer,gt,False,0.4149,False,False,0.0,0.0,0.05,20.0,False
+hard:B16:he,Hard,he,answer,gt,False,0.9588,False,True,1.0,0.6309297535714575,0.5,2.0,True
+hard:B17:he,Hard,he,answer,gt,False,0.9831,False,False,0.0,0.0,0.0,,True
+hard:B18:he,Hard,he,answer,gt,False,0.986,False,False,0.0,0.0,0.0,,True
+hard:B19:he,Hard,he,answer,gt,False,0.5506,False,False,0.0,0.0,0.0,,True
+hard:B20:he,Hard,he,answer,gt,False,0.3311,False,False,0.0,0.0,0.0,,True
+hard:B21:he,Hard,he,answer,gt,False,0.9734,True,True,1.0,1.0,1.0,1.0,True
+hard:B22:he,Hard,he,answer,gt,False,0.9247,False,True,0.5,0.2834654253028414,0.3333333333333333,3.0,True
+hard:B23:he,Hard,he,answer,gt,False,0.9662,True,True,0.5,0.5874203951744313,1.0,1.0,True
+hard:B24:he,Hard,he,answer,gt,False,0.3702,False,False,0.0,0.0,0.0,,True
+hard:B25:he,Hard,he,answer,gt,False,0.7879,False,True,0.25,0.14501047134826311,0.2,5.0,True
+hard:B26:he,Hard,he,answer,gt,False,0.9305,False,True,0.6666666666666666,0.431733884398313,0.5,2.0,True
+hard:B27:he,Hard,he,answer,gt,False,0.954,True,True,1.0,0.9580414003446834,1.0,1.0,True
+hard:B28:he,Hard,he,answer,gt,False,0.6298,False,True,0.25,0.19519002499605084,0.3333333333333333,3.0,True
+hard:B29:he,Hard,he,answer,gt,False,0.8706,True,True,0.5,0.6131471927654584,1.0,1.0,True
+hard:B30:he,Hard,he,answer,gt,False,0.9067,False,False,0.0,0.0,0.0,,False
+hard:B31:he,Hard,he,answer,gt,False,0.989,False,False,0.0,0.0,0.0,,True
+hard:B32:he,Hard,he,answer,gt,False,0.9664,False,True,1.0,0.45865970635647857,0.3333333333333333,3.0,True
+hard:B33:he,Hard,he,answer,gt,False,0.9867,False,False,0.0,0.0,0.07142857142857142,14.0,False
+hard:B34:he,Hard,he,answer,gt,False,0.85,True,True,0.6666666666666666,0.6525454678132061,1.0,1.0,True
+hard:B35:he,Hard,he,answer,gt,False,0.9828,True,True,0.5,0.5669308506056828,1.0,1.0,True
+hard:B36:he,Hard,he,answer,gt,False,0.9446,False,True,1.0,0.45865970635647857,0.3333333333333333,3.0,True
+hard:B37:he,Hard,he,answer,gt,False,0.8322,False,False,0.5,0.20924336661496698,0.16666666666666666,6.0,False
+hard:B38:he,Hard,he,answer,gt,False,0.8597,False,False,0.0,0.0,0.0,,False
+hard:B39:he,Hard,he,answer,gt,False,0.9718,False,False,0.0,0.0,0.08333333333333333,12.0,False
+hard:B40:he,Hard,he,answer,gt,False,0.9659,False,True,0.6666666666666666,0.38009142372237176,0.3333333333333333,3.0,True
+hard:B41:he,Hard,he,answer,gt,False,0.988,False,True,0.5,0.35769354186470026,0.5,2.0,True
+hard:B42:he,Hard,he,answer,gt,False,0.9742,True,True,0.14285714285714285,0.26543749213633727,1.0,1.0,True
+hard:B43:he,Hard,he,answer,gt,False,0.8715,False,False,0.0,0.0,0.0,,True
+hard:B44:he,Hard,he,answer,gt,False,0.7982,False,False,0.0,0.0,0.0,,True
+hard:B45:he,Hard,he,answer,gt,False,0.9882,False,False,0.0,0.0,0.05263157894736842,19.0,True
+hard:B46:he,Hard,he,answer,gt,False,0.9995,True,True,0.5,0.6131471927654584,1.0,1.0,True
+hard:B47:he,Hard,he,answer,gt,False,0.9641,True,True,0.5,0.5874203951744313,1.0,1.0,True
+hard:B48:he,Hard,he,answer,gt,False,0.9949,True,True,1.0,0.8146656240744838,1.0,1.0,True
+hard:B49:he,Hard,he,answer,gt,False,0.9934,False,False,0.0,0.0,0.0,,True
+hard:B50:he,Hard,he,answer,gt,False,0.9067,False,False,0.0,0.0,0.0,,True
+hard:B51:he,Hard,he,answer,gt,False,0.9984,True,True,1.0,0.7862496416703578,1.0,1.0,True
+hard:G01:he,Hard,he,answer,gt,False,0.9353,True,True,1.0,0.9340764506431116,1.0,1.0,True
+hard:G02:he,Hard,he,answer,gt,False,0.9429,False,True,1.0,0.7570296354547073,0.5,2.0,True
+hard:G03:he,Hard,he,answer,gt,False,0.9981,True,True,1.0,0.8163378862842666,1.0,1.0,True
+hard:G04:he,Hard,he,answer,gt,False,0.9997,False,True,0.3333333333333333,0.18901533299189147,0.2,5.0,True
+hard:G05:he,Hard,he,answer,gt,False,0.9917,False,True,1.0,0.7434561262445728,0.5,2.0,True
+hard:G06:he,Hard,he,no_info,gt,True,0.0562,,,,,,,
+hard:G07:he,Hard,he,no_info,gt,True,0.1656,,,,,,,
+hard:G08:he,Hard,he,no_info,gt,True,0.0101,,,,,,,
+hard:G09:he,Hard,he,answer,gt,False,0.9833,False,True,1.0,0.4457633373123725,0.25,4.0,True
+hard:G10:he,Hard,he,answer,gt,False,0.7879,False,False,0.0,0.0,0.0,,False
+hard:G11:he,Hard,he,answer,gt,True,0.2942,True,True,1.0,0.881130592761647,1.0,1.0,True
+hard:G12:he,Hard,he,answer,gt,False,0.9862,False,True,1.0,0.7482484020681008,0.5,2.0,True
+hard:G13:he,Hard,he,answer,gt,False,0.9917,False,True,1.0,0.5996442494045168,0.3333333333333333,3.0,True
+hard:G14:he,Hard,he,answer,gt,False,0.9939,False,False,0.0,0.0,0.0,,True
+hard:G15:he,Hard,he,answer,gt,False,0.9643,False,True,1.0,0.6643312027574678,0.5,2.0,True
+hard:G16:he,Hard,he,answer,gt,False,0.9965,True,True,0.6666666666666666,0.6231853310554893,1.0,1.0,True
+hard:G17:he,Hard,he,answer,gt,False,0.9946,False,False,0.0,0.0,0.034482758620689655,29.0,True
+hard:G18:he,Hard,he,answer,gt,False,0.9973,False,True,1.0,0.6348963935840252,0.5,2.0,True
+hard:G19:he,Hard,he,answer,gt,False,0.9905,False,True,1.0,0.7098097413968655,0.5,2.0,True
+hard:G20:he,Hard,he,answer,gt,False,0.7746,False,True,0.5,0.2633863994623149,0.2,5.0,True
+fresh_en:H001:en,Fresh EN,en,answer,gt,False,0.9992,False,True,1.0,0.43067655807339306,0.25,4.0,True
+fresh_en:H002:en,Fresh EN,en,answer,gt,False,0.9993,True,True,1.0,1.0,1.0,1.0,True
+fresh_en:H003:en,Fresh EN,en,answer,gt,False,0.9998,True,True,1.0,1.0,1.0,1.0,True
+fresh_en:H004:en,Fresh EN,en,answer,gt,False,0.9734,True,True,1.0,0.9173194127129571,1.0,1.0,True
+fresh_en:H005:en,Fresh EN,en,answer,gt,False,0.9996,True,True,1.0,1.0,1.0,1.0,True
+fresh_en:H006:en,Fresh EN,en,answer,gt,False,0.9949,True,True,1.0,0.9173194127129571,1.0,1.0,True
+fresh_en:H007:en,Fresh EN,en,answer,gt,False,0.9955,True,True,1.0,0.9173194127129571,1.0,1.0,True
+fresh_en:H008:en,Fresh EN,en,answer,gt,False,0.9986,False,True,1.0,0.6309297535714575,0.5,2.0,True
+fresh_en:H009:en,Fresh EN,en,answer,gt,False,0.9991,False,True,1.0,0.5,0.3333333333333333,3.0,True
+fresh_en:H010:en,Fresh EN,en,answer,gt,False,0.9986,True,True,1.0,1.0,1.0,1.0,True
+fresh_en:H011:en,Fresh EN,en,answer,gt,False,0.9989,True,True,1.0,1.0,1.0,1.0,True
+fresh_en:H012:en,Fresh EN,en,answer,gt,False,0.9997,False,True,1.0,0.45865970635647857,0.3333333333333333,3.0,True
+fresh_en:H013:en,Fresh EN,en,answer,gt,False,0.9992,True,True,1.0,0.9324441894571632,1.0,1.0,True
+fresh_en:H014:en,Fresh EN,en,answer,gt,False,0.9973,True,True,1.0,1.0,1.0,1.0,True
+fresh_en:H015:en,Fresh EN,en,answer,gt,False,0.9998,True,True,1.0,1.0,1.0,1.0,True
+fresh_en:H016:en,Fresh EN,en,answer,gt,False,0.9973,True,True,1.0,1.0,1.0,1.0,True
+fresh_en:H017:en,Fresh EN,en,answer,gt,False,0.9995,True,True,1.0,1.0,1.0,1.0,True
+fresh_en:H018:en,Fresh EN,en,answer,gt,False,0.9994,True,True,1.0,0.9173194127129571,1.0,1.0,True
+fresh_en:H019:en,Fresh EN,en,answer,gt,False,0.9994,False,True,1.0,0.5076850214429881,0.3333333333333333,3.0,True
+fresh_en:H020:en,Fresh EN,en,answer,gt,False,0.9949,False,True,1.0,0.6309297535714575,0.5,2.0,True
+fresh_en:H021:en,Fresh EN,en,answer,gt,False,0.9988,True,True,1.0,0.882808018370203,1.0,1.0,True
+fresh_en:H022:en,Fresh EN,en,answer,gt,False,0.9993,True,True,1.0,0.80700687821682,1.0,1.0,True
+fresh_en:H023:en,Fresh EN,en,answer,gt,False,0.9975,False,True,1.0,0.43067655807339306,0.25,4.0,True
+fresh_en:H024:en,Fresh EN,en,answer,gt,False,0.9998,False,True,1.0,0.3548675899387485,0.2,5.0,True
+fresh_en:H025:en,Fresh EN,en,answer,gt,False,0.9982,True,True,0.5,0.7125794632086186,1.0,1.0,True
+fresh_en:H026:en,Fresh EN,en,answer,gt,False,0.999,True,True,1.0,0.9467676761267002,1.0,1.0,True
+fresh_en:H027:en,Fresh EN,en,answer,gt,False,0.9988,True,True,1.0,0.9173194127129571,1.0,1.0,True
+fresh_en:H028:en,Fresh EN,en,answer,gt,False,0.9995,False,True,1.0,0.5897053367440438,0.3333333333333333,3.0,True
+fresh_en:H029:en,Fresh EN,en,answer,gt,False,0.9995,True,True,1.0,1.0,1.0,1.0,True
+fresh_en:H030:en,Fresh EN,en,answer,gt,False,0.9994,True,True,1.0,0.9173194127129571,1.0,1.0,True
+fresh_he:HE001:he,Fresh HE,he,answer,gt,False,0.9985,False,True,0.6,0.39789807318214887,0.5,2.0,True
+fresh_he:HE002:he,Fresh HE,he,answer,gt,False,0.9982,False,True,1.0,0.45865970635647857,0.3333333333333333,3.0,True
+fresh_he:HE003:he,Fresh HE,he,answer,gt,False,0.9938,False,False,0.0,0.0,0.0,,True
+fresh_he:HE004:he,Fresh HE,he,answer,gt,False,0.9987,True,True,1.0,1.0,1.0,1.0,True
+fresh_he:HE005:he,Fresh HE,he,answer,gt,False,0.9953,True,True,1.0,1.0,1.0,1.0,True
+fresh_he:HE006:he,Fresh HE,he,answer,gt,False,0.9994,True,True,1.0,0.9173194127129571,1.0,1.0,True
+fresh_he:HE007:he,Fresh HE,he,answer,gt,False,0.9879,True,True,0.5,0.5669308506056828,1.0,1.0,True
+fresh_he:HE008:he,Fresh HE,he,answer,gt,False,0.9997,True,True,0.3333333333333333,0.4632672803352425,1.0,1.0,True
+fresh_he:HE009:he,Fresh HE,he,answer,gt,False,0.9972,False,True,1.0,0.7098097413968655,0.5,2.0,True
+fresh_he:HE010:he,Fresh HE,he,answer,gt,False,0.9994,False,True,1.0,0.3950679673211227,0.25,4.0,True
+fresh_he:HE011:he,Fresh HE,he,answer,gt,False,0.9973,True,True,1.0,0.8928538443084386,1.0,1.0,True
+fresh_he:HE012:he,Fresh HE,he,answer,gt,False,0.979,True,True,1.0,0.9173194127129571,1.0,1.0,True
+fresh_he:HE013:he,Fresh HE,he,answer,gt,False,0.9981,True,True,1.0,1.0,1.0,1.0,True
+fresh_he:HE014:he,Fresh HE,he,answer,gt,False,0.9995,True,True,1.0,1.0,1.0,1.0,True
+fresh_he:HE015:he,Fresh HE,he,answer,gt,False,0.9991,True,True,1.0,0.9173194127129571,1.0,1.0,True
+fresh_he:HE016:he,Fresh HE,he,answer,gt,False,0.9995,False,True,1.0,0.6442869262030828,0.5,2.0,True
+fresh_he:HE017:he,Fresh HE,he,answer,gt,False,0.9994,True,True,1.0,0.9173194127129571,1.0,1.0,True
+fresh_he:HE018:he,Fresh HE,he,answer,gt,False,0.9973,True,True,1.0,0.9173194127129571,1.0,1.0,True
+fresh_he:HE019:he,Fresh HE,he,answer,gt,False,0.9896,True,True,1.0,1.0,1.0,1.0,True
+fresh_he:HE020:he,Fresh HE,he,answer,gt,False,0.9993,True,True,1.0,1.0,1.0,1.0,True
+fresh_he:HE021:he,Fresh HE,he,answer,gt,False,0.9985,True,True,0.5,0.6131471927654584,1.0,1.0,True
+fresh_he:HE022:he,Fresh HE,he,answer,gt,False,0.9894,False,True,1.0,0.7098097413968655,0.5,2.0,True
+fresh_he:HE023:he,Fresh HE,he,answer,gt,False,0.9998,False,True,1.0,0.7098097413968655,0.5,2.0,True
+fresh_he:HE024:he,Fresh HE,he,answer,gt,False,0.9917,True,True,1.0,0.9173194127129571,1.0,1.0,True
+fresh_he:HE025:he,Fresh HE,he,no_info,gt,True,0.1656,,,,,,,
+fresh_he:HE026:he,Fresh HE,he,no_info,gt,True,0.0101,,,,,,,
+fresh_he:HE027:he,Fresh HE,he,no_info,gt,True,0.0053,,,,,,,
+fresh_he:HE028:he,Fresh HE,he,no_info,gt,True,0.0178,,,,,,,
+fresh_he:HE029:he,Fresh HE,he,no_info,gt,True,0.0562,,,,,,,
+fresh_he:HE030:he,Fresh HE,he,no_info,gt,False,0.3208,,,,,,,
+prepaid_rental_credit:PC01:he,Prepaid Rental Credit,he,answer,gt,False,0.984,False,True,0.5,0.39818860262224903,0.5,2.0,True
+prepaid_rental_credit:PC01:en,Prepaid Rental Credit,en,answer,gt,False,0.9819,False,True,0.5,0.3183459720749095,0.3333333333333333,3.0,True
+prepaid_rental_credit:PC02:he,Prepaid Rental Credit,he,answer,gt,False,0.9943,True,True,1.0,0.9173194127129571,1.0,1.0,True
+prepaid_rental_credit:PC02:en,Prepaid Rental Credit,en,answer,gt,False,0.9994,True,True,1.0,0.9173194127129571,1.0,1.0,True
+prepaid_rental_credit:PC03:he,Prepaid Rental Credit,he,answer,gt,False,0.9966,False,True,1.0,0.3950679673211227,0.25,4.0,True
+prepaid_rental_credit:PC03:en,Prepaid Rental Credit,en,answer,gt,False,0.9977,False,True,1.0,0.3950679673211227,0.25,4.0,True
+prepaid_rental_credit:PC04:he,Prepaid Rental Credit,he,answer,gt,False,0.8459,True,True,0.6666666666666666,0.8312565156726963,1.0,1.0,True
+prepaid_rental_credit:PC04:en,Prepaid Rental Credit,en,answer,gt,False,0.7663,True,True,1.0,0.9040683155373691,1.0,1.0,True
+prepaid_rental_credit:PC05:he,Prepaid Rental Credit,he,answer,gt,False,0.991,False,True,1.0,0.5787641110093001,0.5,2.0,True
+prepaid_rental_credit:PC05:en,Prepaid Rental Credit,en,answer,gt,False,0.999,True,True,1.0,0.9173194127129571,1.0,1.0,True
+prepaid_rental_credit:PC06:he,Prepaid Rental Credit,he,answer,gt,False,0.5737,False,False,0.0,0.0,0.0,,True
+prepaid_rental_credit:PC06:en,Prepaid Rental Credit,en,answer,gt,False,0.9837,True,True,1.0,0.9173194127129571,1.0,1.0,True
+prepaid_rental_credit:PC07:he,Prepaid Rental Credit,he,answer,gt,False,0.9887,False,True,0.6666666666666666,0.3517694199200407,0.2,5.0,True
+prepaid_rental_credit:PC07:en,Prepaid Rental Credit,en,answer,gt,False,0.9989,False,True,0.6666666666666666,0.480179001501831,0.5,2.0,True
+rest_policy:R01:he,Rest Policy,he,answer,sections,False,0.9989,True,True,1.0,1.0,1.0,1.0,True
+rest_policy:R01:en,Rest Policy,en,answer,sections,False,0.998,True,True,1.0,1.0,1.0,1.0,True
+rest_policy:R02:he,Rest Policy,he,answer,sections,False,0.9992,True,True,1.0,1.0,1.0,1.0,True
+rest_policy:R02:en,Rest Policy,en,answer,sections,False,0.9994,True,True,1.0,1.0,1.0,1.0,True
+rest_policy:R03:he,Rest Policy,he,answer,gt,False,0.9942,True,True,0.5,0.5669308506056828,1.0,1.0,True
+rest_policy:R03:en,Rest Policy,en,answer,gt,False,0.9908,True,True,0.5,0.5669308506056828,1.0,1.0,True
+rest_policy:R04:he,Rest Policy,he,answer,sections,False,0.9438,True,True,1.0,0.9173194127129571,1.0,1.0,True
+rest_policy:R04:en,Rest Policy,en,answer,sections,False,0.988,True,True,1.0,0.9173194127129571,1.0,1.0,True
+rest_policy:R05:he,Rest Policy,he,answer,gt,False,0.9992,False,True,1.0,0.5202908156539181,0.3333333333333333,3.0,True
+rest_policy:R05:en,Rest Policy,en,answer,gt,False,0.9994,False,True,0.5,0.2846588881620253,0.25,4.0,True
+rest_policy:R06:he,Rest Policy,he,answer,gt,False,0.9924,True,True,1.0,0.9173194127129571,1.0,1.0,True
+rest_policy:R06:en,Rest Policy,en,answer,gt,False,0.9958,True,True,1.0,0.9173194127129571,1.0,1.0,True
+rest_policy:R07:he,Rest Policy,he,answer,sections,False,0.9994,False,True,1.0,0.6352023920551748,0.5,2.0,True
+rest_policy:R07:en,Rest Policy,en,answer,sections,False,0.9995,False,True,1.0,0.5150979874023532,0.3333333333333333,3.0,True
+rest_policy:R08:he,Rest Policy,he,answer,gt,False,0.9804,True,True,1.0,1.0,1.0,1.0,True
+rest_policy:R08:en,Rest Policy,en,answer,gt,False,0.9964,True,True,1.0,1.0,1.0,1.0,True
+rest_policy:R09:he,Rest Policy,he,answer,gt,False,0.998,False,True,1.0,0.7098097413968655,0.5,2.0,True
+rest_policy:R09:en,Rest Policy,en,answer,gt,False,0.9995,False,True,1.0,0.7098097413968655,0.5,2.0,True
+rest_policy:R10:he,Rest Policy,he,answer,gt,False,0.9965,False,True,1.0,0.7098097413968655,0.5,2.0,True
+rest_policy:R10:en,Rest Policy,en,answer,gt,False,0.9988,False,True,1.0,0.7098097413968655,0.5,2.0,True
+rest_policy:R11:he,Rest Policy,he,answer,gt,False,0.9937,False,True,1.0,0.45865970635647857,0.3333333333333333,3.0,True
+rest_policy:R11:en,Rest Policy,en,answer,gt,False,0.9989,False,True,1.0,0.5787641110093001,0.5,2.0,True
+rest_policy:R12:he,Rest Policy,he,answer,gt,False,0.9973,True,True,1.0,0.9173194127129571,1.0,1.0,True
+rest_policy:R12:en,Rest Policy,en,answer,gt,False,0.9995,False,True,1.0,0.7098097413968655,0.5,2.0,True
+phone_health_check:HC01:he,Phone Health Check,he,answer,sections,False,0.9978,True,True,1.0,1.0,1.0,1.0,True
+phone_health_check:HC01:en,Phone Health Check,en,answer,sections,False,0.9972,True,True,1.0,1.0,1.0,1.0,True
+phone_health_check:HC02:he,Phone Health Check,he,answer,sections,False,0.9924,True,True,1.0,0.9580414003446834,1.0,1.0,True
+phone_health_check:HC02:en,Phone Health Check,en,answer,sections,False,0.9913,True,True,1.0,0.9580414003446834,1.0,1.0,True
+phone_health_check:HC03:he,Phone Health Check,he,answer,sections,False,0.9946,True,True,1.0,0.9173194127129571,1.0,1.0,True
+phone_health_check:HC03:en,Phone Health Check,en,answer,sections,False,0.9986,True,True,1.0,0.9173194127129571,1.0,1.0,True
+phone_health_check:HC04:he,Phone Health Check,he,answer,sections,False,0.9987,True,True,0.3333333333333333,0.45610970846684606,1.0,1.0,True
+phone_health_check:HC04:en,Phone Health Check,en,answer,sections,False,0.9994,True,True,1.0,0.8757281680912539,1.0,1.0,True
+phone_health_check:HC05:he,Phone Health Check,he,answer,sections,False,0.9965,True,True,0.25,0.38213576466483407,1.0,1.0,True
+phone_health_check:HC05:en,Phone Health Check,en,answer,sections,False,0.7491,False,False,0.0,0.0,0.0,,True
+phone_health_check:HC06:he,Phone Health Check,he,answer,sections,False,0.9996,True,True,0.25,0.37484663064715973,1.0,1.0,True
+phone_health_check:HC06:en,Phone Health Check,en,answer,sections,False,0.9993,True,True,0.25,0.37484663064715973,1.0,1.0,True
+phone_health_check:HC07:he,Phone Health Check,he,answer,sections,False,0.9994,True,True,1.0,1.0,1.0,1.0,True
+phone_health_check:HC07:en,Phone Health Check,en,answer,sections,False,0.9994,True,True,1.0,1.0,1.0,1.0,True
+templates_settings_and_plans:UP01:he,"Templates, Settings and Plans",he,answer,sections,False,0.9987,True,True,1.0,1.0,1.0,1.0,True
+templates_settings_and_plans:UP01:en,"Templates, Settings and Plans",en,answer,sections,False,0.9989,True,True,1.0,1.0,1.0,1.0,True
+templates_settings_and_plans:UP02:he,"Templates, Settings and Plans",he,answer,sections,False,0.9975,True,True,1.0,1.0,1.0,1.0,True
+templates_settings_and_plans:UP02:en,"Templates, Settings and Plans",en,answer,sections,False,0.9937,True,True,1.0,1.0,1.0,1.0,True
+templates_settings_and_plans:UP03:he,"Templates, Settings and Plans",he,answer,sections,False,0.9962,True,True,1.0,1.0,1.0,1.0,True
+templates_settings_and_plans:UP03:en,"Templates, Settings and Plans",en,answer,sections,False,0.9945,True,True,1.0,1.0,1.0,1.0,True
+templates_settings_and_plans:UP04:he,"Templates, Settings and Plans",he,answer,sections,False,0.9952,False,False,1.0,0.3562071871080222,0.16666666666666666,6.0,True
+templates_settings_and_plans:UP04:en,"Templates, Settings and Plans",en,answer,sections,False,0.8872,False,True,1.0,0.6309297535714575,0.5,2.0,True
+templates_settings_and_plans:UP05:he,"Templates, Settings and Plans",he,answer,sections,False,0.9772,True,True,1.0,0.7642515541867245,1.0,1.0,True
+templates_settings_and_plans:UP05:en,"Templates, Settings and Plans",en,answer,sections,False,0.9907,True,True,0.5,0.5874203951744313,1.0,1.0,True
+templates_settings_and_plans:UP06:he,"Templates, Settings and Plans",he,answer,sections,False,0.994,True,True,0.6666666666666666,0.593193784500858,1.0,1.0,True
+templates_settings_and_plans:UP06:en,"Templates, Settings and Plans",en,answer,sections,False,0.9978,True,True,0.6666666666666666,0.5788221801577889,1.0,1.0,True
+templates_settings_and_plans:UP07:he,"Templates, Settings and Plans",he,answer,sections,False,0.9884,True,True,0.5,0.5874203951744313,1.0,1.0,True
+templates_settings_and_plans:UP07:en,"Templates, Settings and Plans",en,answer,sections,False,0.9964,False,True,1.0,0.7482484020681008,0.5,2.0,True
+templates_settings_and_plans:UP08:he,"Templates, Settings and Plans",he,answer,sections,False,0.9962,True,True,1.0,1.0,1.0,1.0,True
+templates_settings_and_plans:UP08:en,"Templates, Settings and Plans",en,answer,sections,False,0.9988,True,True,1.0,1.0,1.0,1.0,True
+templates_settings_and_plans:UP09:he,"Templates, Settings and Plans",he,answer,sections,False,0.9937,True,True,1.0,0.9340764506431116,1.0,1.0,True
+templates_settings_and_plans:UP09:en,"Templates, Settings and Plans",en,answer,sections,False,0.9985,False,True,1.0,0.7482484020681008,0.5,2.0,True
+templates_settings_and_plans:UP10:he,"Templates, Settings and Plans",he,answer,sections,False,0.9967,False,True,1.0,0.7482484020681008,0.5,2.0,True
+templates_settings_and_plans:UP10:en,"Templates, Settings and Plans",en,answer,sections,False,0.9982,False,True,1.0,0.7482484020681008,0.5,2.0,True
+templates_settings_and_plans:UP11:he,"Templates, Settings and Plans",he,answer,sections,False,0.999,True,True,1.0,0.9719377486648056,1.0,1.0,True
+templates_settings_and_plans:UP11:en,"Templates, Settings and Plans",en,answer,sections,False,0.9993,True,True,1.0,0.9719377486648056,1.0,1.0,True
+playback_and_live_calls:PB01:he,Playback and Live Calls,he,answer,sections,False,0.9709,True,True,1.0,0.8503962759085243,1.0,1.0,True
+playback_and_live_calls:PB01:en,Playback and Live Calls,en,answer,sections,False,0.9942,True,True,1.0,0.9246243924703831,1.0,1.0,True
+playback_and_live_calls:PB02:he,Playback and Live Calls,he,answer,sections,False,0.9991,True,True,1.0,0.9173194127129571,1.0,1.0,True
+playback_and_live_calls:PB02:en,Playback and Live Calls,en,answer,sections,False,0.9987,True,True,1.0,0.9173194127129571,1.0,1.0,True
+playback_and_live_calls:PB03:he,Playback and Live Calls,he,answer,sections,False,0.9433,True,True,1.0,0.881130592761647,1.0,1.0,True
+playback_and_live_calls:PB03:en,Playback and Live Calls,en,answer,sections,False,0.9898,True,True,1.0,0.881130592761647,1.0,1.0,True
+playback_and_live_calls:PB04:he,Playback and Live Calls,he,answer,sections,False,0.9986,True,True,1.0,0.9580414003446834,1.0,1.0,True
+playback_and_live_calls:PB04:en,Playback and Live Calls,en,answer,sections,False,0.9986,True,True,1.0,0.9580414003446834,1.0,1.0,True
+playback_and_live_calls:PB05:he,Playback and Live Calls,he,answer,sections,False,0.9926,True,True,1.0,0.7727308977595575,1.0,1.0,True
+playback_and_live_calls:PB05:en,Playback and Live Calls,en,answer,sections,False,0.9909,True,True,1.0,0.7832271935659085,1.0,1.0,True
+playback_and_live_calls:PB06:he,Playback and Live Calls,he,answer,sections,False,0.9907,False,True,0.5,0.29371019758721567,0.3333333333333333,3.0,True
+playback_and_live_calls:PB06:en,Playback and Live Calls,en,answer,sections,False,0.9967,False,False,0.0,0.0,0.0,,True
+playback_and_live_calls:PB07:he,Playback and Live Calls,he,answer,sections,False,0.9236,False,True,1.0,0.45865970635647857,0.3333333333333333,3.0,True
+playback_and_live_calls:PB07:en,Playback and Live Calls,en,answer,sections,False,0.9963,True,True,1.0,0.9173194127129571,1.0,1.0,True
+playback_and_live_calls:PB08:he,Playback and Live Calls,he,answer,sections,False,0.9987,False,True,1.0,0.5474521641825454,0.5,2.0,True
+playback_and_live_calls:PB08:en,Playback and Live Calls,en,answer,sections,False,0.9868,True,True,1.0,0.9340764506431116,1.0,1.0,True
+api_explorer:API01:he,API Explorer,he,answer,sections,False,0.9934,True,True,1.0,0.8146656240744838,1.0,1.0,True
+api_explorer:API01:en,API Explorer,en,answer,sections,False,0.9981,True,True,1.0,0.881130592761647,1.0,1.0,True
+api_explorer:API02:he,API Explorer,he,answer,sections,False,0.999,True,True,1.0,0.7727308977595575,1.0,1.0,True
+api_explorer:API02:en,API Explorer,en,answer,sections,False,0.999,True,True,0.5,0.5874203951744313,1.0,1.0,True
+api_explorer:API03:he,API Explorer,he,answer,sections,False,0.9795,True,True,0.5,0.5874203951744313,1.0,1.0,True
+api_explorer:API03:en,API Explorer,en,answer,sections,False,0.9819,True,True,0.5,0.5874203951744313,1.0,1.0,True
+api_explorer:API04:he,API Explorer,he,answer,sections,False,0.7945,True,True,0.6666666666666666,0.7255930445820784,1.0,1.0,True
+api_explorer:API04:en,API Explorer,en,answer,sections,False,0.9838,True,True,0.6666666666666666,0.7255930445820784,1.0,1.0,True
+api_explorer:API05:he,API Explorer,he,answer,sections,False,0.9995,False,True,1.0,0.7098097413968655,0.5,2.0,True
+api_explorer:API05:en,API Explorer,en,answer,sections,False,0.9993,True,True,1.0,1.0,1.0,1.0,True
+api_explorer:API06:he,API Explorer,he,answer,sections,False,0.7334,True,True,0.3333333333333333,0.4448953383756435,1.0,1.0,True
+api_explorer:API06:en,API Explorer,en,answer,sections,False,0.9202,True,True,0.3333333333333333,0.4448953383756435,1.0,1.0,True
+sign_in_phones_templates_and_unsubscribe:PT01:he,"Sign-in, Phones, Templates and Unsubscribe",he,answer,sections,False,0.9972,True,True,1.0,0.9173194127129571,1.0,1.0,True
+sign_in_phones_templates_and_unsubscribe:PT01:en,"Sign-in, Phones, Templates and Unsubscribe",en,answer,sections,False,0.998,True,True,1.0,0.9173194127129571,1.0,1.0,True
+sign_in_phones_templates_and_unsubscribe:PT02:he,"Sign-in, Phones, Templates and Unsubscribe",he,answer,sections,False,0.9886,True,True,1.0,0.9173194127129571,1.0,1.0,True
+sign_in_phones_templates_and_unsubscribe:PT02:en,"Sign-in, Phones, Templates and Unsubscribe",en,answer,sections,False,0.9836,True,True,1.0,0.9173194127129571,1.0,1.0,True
+sign_in_phones_templates_and_unsubscribe:PT03:he,"Sign-in, Phones, Templates and Unsubscribe",he,answer,sections,False,0.9997,True,True,1.0,0.9173194127129571,1.0,1.0,True
+sign_in_phones_templates_and_unsubscribe:PT03:en,"Sign-in, Phones, Templates and Unsubscribe",en,answer,sections,False,0.9995,True,True,1.0,0.9173194127129571,1.0,1.0,True
+sign_in_phones_templates_and_unsubscribe:PT04:he,"Sign-in, Phones, Templates and Unsubscribe",he,answer,sections,False,0.9934,True,True,0.6666666666666666,0.7438828944313827,1.0,1.0,True
+sign_in_phones_templates_and_unsubscribe:PT04:en,"Sign-in, Phones, Templates and Unsubscribe",en,answer,sections,False,0.9974,True,True,0.6666666666666666,0.7438828944313827,1.0,1.0,True
+sign_in_phones_templates_and_unsubscribe:PT05:he,"Sign-in, Phones, Templates and Unsubscribe",he,answer,sections,False,0.9994,True,True,1.0,1.0,1.0,1.0,True
+sign_in_phones_templates_and_unsubscribe:PT05:en,"Sign-in, Phones, Templates and Unsubscribe",en,answer,sections,False,0.9986,True,True,1.0,1.0,1.0,1.0,True
+sign_in_phones_templates_and_unsubscribe:PT06:he,"Sign-in, Phones, Templates and Unsubscribe",he,answer,sections,False,0.9995,True,True,1.0,1.0,1.0,1.0,True
+sign_in_phones_templates_and_unsubscribe:PT06:en,"Sign-in, Phones, Templates and Unsubscribe",en,answer,sections,False,0.9966,True,True,1.0,1.0,1.0,1.0,True
+sign_in_phones_templates_and_unsubscribe:PT07:he,"Sign-in, Phones, Templates and Unsubscribe",he,answer,sections,False,0.997,True,True,1.0,1.0,1.0,1.0,True
+sign_in_phones_templates_and_unsubscribe:PT07:en,"Sign-in, Phones, Templates and Unsubscribe",en,answer,sections,False,0.9959,True,True,1.0,1.0,1.0,1.0,True
+sign_in_phones_templates_and_unsubscribe:PT08:he,"Sign-in, Phones, Templates and Unsubscribe",he,answer,sections,False,0.998,True,True,1.0,1.0,1.0,1.0,True
+sign_in_phones_templates_and_unsubscribe:PT08:en,"Sign-in, Phones, Templates and Unsubscribe",en,answer,sections,False,0.9976,True,True,1.0,1.0,1.0,1.0,True
+sign_in_phones_templates_and_unsubscribe:PT09:he,"Sign-in, Phones, Templates and Unsubscribe",he,answer,sections,False,0.9979,True,True,1.0,0.9173194127129571,1.0,1.0,True
+sign_in_phones_templates_and_unsubscribe:PT09:en,"Sign-in, Phones, Templates and Unsubscribe",en,answer,sections,False,0.9981,True,True,1.0,0.9173194127129571,1.0,1.0,True
+sign_in_phones_templates_and_unsubscribe:PT10:he,"Sign-in, Phones, Templates and Unsubscribe",he,answer,sections,False,0.9888,False,True,1.0,0.7098097413968655,0.5,2.0,True
+sign_in_phones_templates_and_unsubscribe:PT10:en,"Sign-in, Phones, Templates and Unsubscribe",en,answer,sections,False,0.9921,False,True,1.0,0.7098097413968655,0.5,2.0,True
+sign_in_phones_templates_and_unsubscribe:PT11:he,"Sign-in, Phones, Templates and Unsubscribe",he,answer,sections,False,0.9734,True,True,1.0,0.9014953533177672,1.0,1.0,True
+sign_in_phones_templates_and_unsubscribe:PT11:en,"Sign-in, Phones, Templates and Unsubscribe",en,answer,sections,False,0.9964,True,True,1.0,0.9014953533177672,1.0,1.0,True
+sign_in_phones_templates_and_unsubscribe:PT12:he,"Sign-in, Phones, Templates and Unsubscribe",he,answer,sections,False,0.9618,False,False,1.0,0.3330639323005052,0.125,8.0,False
+sign_in_phones_templates_and_unsubscribe:PT12:en,"Sign-in, Phones, Templates and Unsubscribe",en,answer,sections,False,0.9973,True,True,1.0,1.0,1.0,1.0,True
+rental_connectivity:RC01:he,Rental Connectivity,he,answer,sections,False,0.9987,True,True,0.5,0.5874203951744313,1.0,1.0,True
+rental_connectivity:RC01:en,Rental Connectivity,en,answer,sections,False,0.997,True,True,0.5,0.5874203951744313,1.0,1.0,True
+rental_connectivity:RC02:he,Rental Connectivity,he,answer,sections,False,0.9947,True,True,1.0,0.9480407137699002,1.0,1.0,True
+rental_connectivity:RC02:en,Rental Connectivity,en,answer,sections,False,0.9969,True,True,1.0,0.9480407137699002,1.0,1.0,True
+metered_rentals_and_system_notifications:MR01:he,Metered Rentals and System Notifications,he,answer,sections,False,0.9995,False,True,1.0,0.7098097413968655,0.5,2.0,True
+metered_rentals_and_system_notifications:MR01:en,Metered Rentals and System Notifications,en,answer,sections,False,0.9984,True,True,1.0,0.9173194127129571,1.0,1.0,True
+metered_rentals_and_system_notifications:MR02:he,Metered Rentals and System Notifications,he,answer,sections,False,0.9994,True,True,0.6666666666666666,0.6917812546025075,1.0,1.0,True
+metered_rentals_and_system_notifications:MR02:en,Metered Rentals and System Notifications,en,answer,sections,False,0.999,True,True,0.6666666666666666,0.7406045341644317,1.0,1.0,True
+metered_rentals_and_system_notifications:MR03:he,Metered Rentals and System Notifications,he,answer,sections,False,0.9951,True,True,1.0,1.0,1.0,1.0,True
+metered_rentals_and_system_notifications:MR03:en,Metered Rentals and System Notifications,en,answer,sections,False,0.9965,True,True,1.0,1.0,1.0,1.0,True
+metered_rentals_and_system_notifications:MR04:he,Metered Rentals and System Notifications,he,answer,sections,False,0.9901,True,True,0.5,0.5874203951744313,1.0,1.0,True
+metered_rentals_and_system_notifications:MR04:en,Metered Rentals and System Notifications,en,answer,sections,False,0.9958,True,True,0.5,0.5874203951744313,1.0,1.0,True
+metered_rentals_and_system_notifications:MR05:he,Metered Rentals and System Notifications,he,answer,sections,False,0.9954,True,True,1.0,0.7032499647157361,1.0,1.0,True
+metered_rentals_and_system_notifications:MR05:en,Metered Rentals and System Notifications,en,answer,sections,False,0.9973,True,True,1.0,0.8075358982491442,1.0,1.0,True
+metered_rentals_and_system_notifications:MR06:he,Metered Rentals and System Notifications,he,answer,sections,False,0.9937,True,True,0.6666666666666666,0.7255930445820784,1.0,1.0,True
+metered_rentals_and_system_notifications:MR06:en,Metered Rentals and System Notifications,en,answer,sections,False,0.9772,True,True,0.6666666666666666,0.6766010037253681,1.0,1.0,True
+metered_rentals_and_system_notifications:MR07:he,Metered Rentals and System Notifications,he,answer,gt,False,0.9989,False,True,1.0,0.7116967541527042,0.5,2.0,True
+metered_rentals_and_system_notifications:MR07:en,Metered Rentals and System Notifications,en,answer,gt,False,0.9989,True,True,1.0,0.9014953533177672,1.0,1.0,True
+metered_rentals_and_system_notifications:MR08:he,Metered Rentals and System Notifications,he,answer,gt,False,0.9985,False,True,1.0,0.5538832937767593,0.3333333333333333,3.0,True
+metered_rentals_and_system_notifications:MR08:en,Metered Rentals and System Notifications,en,answer,gt,False,0.975,False,True,1.0,0.6760395139396097,0.5,2.0,True
+metered_rentals_and_system_notifications:MR09:he,Metered Rentals and System Notifications,he,answer,sections,False,0.9924,True,True,1.0,0.9197207891481876,1.0,1.0,True
+metered_rentals_and_system_notifications:MR09:en,Metered Rentals and System Notifications,en,answer,sections,False,0.9967,False,True,1.0,0.6509209298071325,0.5,2.0,True
+metered_rentals_and_system_notifications:MR10:he,Metered Rentals and System Notifications,he,answer,sections,False,0.8872,True,True,1.0,1.0,1.0,1.0,True
+metered_rentals_and_system_notifications:MR10:en,Metered Rentals and System Notifications,en,answer,sections,False,0.9943,True,True,1.0,0.9340764506431116,1.0,1.0,True
+metered_rentals_and_system_notifications:MR11:he,Metered Rentals and System Notifications,he,answer,sections,False,0.9979,True,True,1.0,1.0,1.0,1.0,True
+metered_rentals_and_system_notifications:MR11:en,Metered Rentals and System Notifications,en,answer,sections,False,0.9991,True,True,1.0,1.0,1.0,1.0,True
+metered_rentals_and_system_notifications:MR12:he,Metered Rentals and System Notifications,he,answer,sections,False,0.9996,True,True,1.0,1.0,1.0,1.0,True
+metered_rentals_and_system_notifications:MR12:en,Metered Rentals and System Notifications,en,answer,sections,False,0.9996,True,True,1.0,1.0,1.0,1.0,True
+metered_rentals_and_system_notifications:MR13:he,Metered Rentals and System Notifications,he,answer,gt,False,0.9961,False,False,0.0,0.0,0.06666666666666667,15.0,True
+metered_rentals_and_system_notifications:MR13:en,Metered Rentals and System Notifications,en,answer,gt,False,0.9529,False,False,0.5,0.17884677093235013,0.125,8.0,True
+rest_policy:R13:he,Rest Policy,he,answer,gt,False,0.9961,False,True,0.5,0.2846588881620253,0.25,4.0,True
+rest_policy:R13:en,Rest Policy,en,answer,gt,False,0.9991,False,True,0.5,0.39818860262224903,0.5,2.0,True
+rest_policy:R14:he,Rest Policy,he,answer,gt,False,0.9991,True,True,1.0,1.0,1.0,1.0,True
+rest_policy:R14:en,Rest Policy,en,answer,gt,False,0.9992,True,True,1.0,1.0,1.0,1.0,True
+rest_policy:R15:he,Rest Policy,he,answer,gt,False,0.9994,True,True,1.0,0.9173194127129571,1.0,1.0,True
+rest_policy:R15:en,Rest Policy,en,answer,gt,False,0.9993,True,True,1.0,0.9173194127129571,1.0,1.0,True

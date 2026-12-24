@@ -1,0 +1,620 @@
+﻿split,set,expect,q,en,ambiguous,ok,ישות,פועל,parts,צפוי
+dev,Ground Truth v3,answer,How do I run a schedule immediately?,,False,True,09,run,,"09,16"
+dev,Ground Truth v3,answer,איך מריצים תזמון עכשיו?,How do I run a schedule now?,False,True,09,run,,"09,16"
+dev,Ground Truth v3,answer,Can I sign in without entering a password?,,False,True,02,,,02
+dev,Ground Truth v3,answer,אפשר להתחבר בלי להזין סיסמה?,Can I connect without entering a password?,False,True,02,,,02
+dev,Ground Truth v3,answer,How do I reset a forgotten password?,,False,True,02,,,02
+dev,Ground Truth v3,answer,איך מאפסים סיסמה ששכחתי?,How do I reset a forgotten password?,False,True,02,,,02
+dev,Ground Truth v3,answer,What is the difference between a linked phone and Cloud API?,,False,True,"03,18",,,03
+dev,Ground Truth v3,answer,מה ההבדל בין טלפון מקושר ל-Cloud API?,What is the difference between a connected phone and Cloud API?,False,True,"03,18",,,03
+dev,Ground Truth v3,answer,Why is the Add Phone button greyed out?,,False,True,"03,06","new,grey",,"03,16"
+dev,Ground Truth v3,answer,למה כפתור הוספת טלפון מושבת?,Why is the Add Phone button disabled?,False,True,"03,06","new,grey",,"03,16"
+dev,Ground Truth v3,answer,How can I export a scenario to a file?,,False,True,05,,,05
+dev,Ground Truth v3,answer,איך מייצאים תרחיש לקובץ?,How do you export a scenario to a file?,False,True,05,,,05
+dev,Ground Truth v3,answer,What happens if I override a published scenario during import?,,False,True,05,,,"05,16"
+dev,Ground Truth v3,answer,מה קורה אם אני דורס תרחיש מפורסם בזמן ייבוא?,What happens if I overwrite a published scenario during import?,False,True,05,,,"05,16"
+dev,Ground Truth v3,answer,What is the difference between saving and publishing a scenario?,,False,True,05,publish,,05
+dev,Ground Truth v3,answer,מה ההבדל בין שמירה לפרסום של תרחיש?,What is the difference between saving and publish a scenario?,False,True,05,publish,,05
+dev,Ground Truth v3,answer,Where can I check whether a scheduled call ran last night?,,False,True,"09,11",check,,"09,16"
+dev,Ground Truth v3,answer,איפה בודקים אם שיחה מתוזמנת התבצעה אתמול בלילה?,Where do I check if a scheduled call was executed last night?,False,True,"09,11",check,,"09,16"
+dev,Ground Truth v3,answer,Which API endpoint runs an existing schedule immediately?,,False,True,"09,18",run,,"09,19"
+dev,Ground Truth v3,answer,איזה endpoint ב-API מריץ תזמון קיים מיד?,Which API endpoint runs an existing schedule immediately?,False,True,"09,18",run,,"09,19"
+dev,Ground Truth v3,answer,What does ScenarioBot do?,,False,True,,,,01
+dev,Ground Truth v3,answer,מה עושה מערכת ScenarioBot?,What does the ScenarioBot system do?,False,True,,,,01
+dev,Ground Truth v3,answer,What are the main uses of ScenarioBot?,,False,True,,,,"01,RE"
+dev,Ground Truth v3,answer,מהם השימושים המרכזיים במערכת?,What are the main uses of the system?,False,True,,,,"01,RE"
+dev,Ground Truth v3,answer,What entities do I work with in ScenarioBot?,,False,True,,,,01
+dev,Ground Truth v3,answer,עם אילו ישויות עובדים במערכת?,With which entities does the system work?,False,True,,,,01
+dev,Ground Truth v3,answer,How do I sign in using GitHub?,,False,True,02,,,02
+dev,Ground Truth v3,answer,איך מתחברים באמצעות GitHub?,How do I connect using GitHub?,False,True,,,,02
+dev,Ground Truth v3,answer,How do I register a new account?,,False,True,02,new,,02
+dev,Ground Truth v3,answer,איך פותחים חשבון חדש?,How do I open a new account?,False,True,02,new,,02
+dev,Ground Truth v3,answer,How do I sign out?,,False,True,,,,02
+dev,Ground Truth v3,answer,איך מתנתקים מהחשבון?,How do I disconnect from the account?,False,True,02,end,,02
+dev,Ground Truth v3,answer,How do I interpret a phone card?,,False,True,03,,,03
+dev,Ground Truth v3,answer,איך קוראים את הנתונים בכרטיס טלפון?,How do I read the data on a phone card?,False,True,03,,,03
+dev,Ground Truth v3,answer,Why is my phone card dimmed?,,False,True,03,,,03
+dev,Ground Truth v3,answer,למה כרטיס הטלפון שלי אפור?,Why is my phone card gray?,False,True,03,grey,,03
+dev,Ground Truth v3,answer,How do I add a phone?,,False,True,03,new,,03
+dev,Ground Truth v3,answer,איך מוסיפים טלפון?,How do I add a phone?,False,True,03,new,,03
+dev,Ground Truth v3,answer,How do I connect a phone after entering its details?,,False,True,03,,,03
+dev,Ground Truth v3,answer,איך מחברים טלפון אחרי הזנת הפרטים?,How do you connect a phone after entering the details?,False,True,03,,,03
+dev,Ground Truth v3,answer,How do I reconnect a phone?,,False,True,03,,,03
+dev,Ground Truth v3,answer,איך מחברים מחדש טלפון?,How do I reconnect a phone?,False,True,03,,,03
+dev,Ground Truth v3,answer,What is removed when I delete a phone?,,False,True,03,delete,,03
+dev,Ground Truth v3,answer,מה נמחק כשמוחקים טלפון?,What is deleted when a phone is deleted?,False,True,03,,,03
+dev,Ground Truth v3,answer,Why is adding an agent more than filling in a form?,,False,True,04,new,,04
+dev,Ground Truth v3,answer,למה הוספת בוט דורשת יותר ממילוי טופס?,Why does adding a bot require more than filling out a form?,False,True,04,new,,04
+dev,Ground Truth v3,answer,What details do I enter for a new agent?,,False,True,04,new,,04
+dev,Ground Truth v3,answer,אילו פרטים מזינים לבוט חדש?,What details are entered for a new bot?,False,True,04,new,,04
+dev,Ground Truth v3,answer,How does the PING stage work?,,False,True,,,,"04,19"
+dev,Ground Truth v3,answer,איך עובד שלב PING?,How does the PING step work?,False,True,06,,,"04,19"
+dev,Ground Truth v3,answer,How do I select the agent's reply during setup?,,False,True,"04,06",,,"04,19"
+dev,Ground Truth v3,answer,איך בוחרים את תשובת הבוט בהגדרה?,How do you choose the bot's answer in the configuration?,False,True,04,,,"04,19"
+dev,Ground Truth v3,answer,What happens in the PONG stage?,,False,True,,,,04
+dev,Ground Truth v3,answer,מה קורה בשלב PONG?,What happens in step PONG?,False,True,06,,,04
+dev,Ground Truth v3,answer,What does an inactive agent mean?,,False,True,04,,,04
+dev,Ground Truth v3,answer,מה המשמעות של בוט לא פעיל?,What does inactive bot mean?,False,True,04,,,04
+dev,Ground Truth v3,answer,What does ignoring an agent mean?,,False,True,04,,,04
+dev,Ground Truth v3,answer,מה המשמעות של התעלמות מבוט?,What does ignoring a bot mean?,False,True,04,,,04
+dev,Ground Truth v3,answer,מהן שלוש העמודות בעורך התרחישים?,What are the three columns in the scenario editor?,False,True,05,,,05
+dev,Ground Truth v3,answer,What are the three columns in the scenario designer?,,False,True,05,,,05
+dev,Ground Truth v3,answer,How do I find an existing scenario?,,False,True,05,filter,,05
+dev,Ground Truth v3,answer,איך מוצאים תרחיש קיים?,How do you find an existing scenario?,False,True,05,filter,,05
+dev,Ground Truth v3,answer,How does the scenario designer work?,,False,True,05,,,05
+dev,Ground Truth v3,answer,איך עובד עורך התרחישים?,How does the scenario designer work?,False,True,05,,,05
+dev,Ground Truth v3,answer,How do I navigate a long scenario?,,False,True,05,,,05
+dev,Ground Truth v3,answer,איך מנווטים בתרחיש ארוך?,How do you navigate a long scenario?,False,True,05,,,05
+dev,Ground Truth v3,answer,How do I add a component without dragging?,,False,True,06,new,,05
+dev,Ground Truth v3,answer,איך מוסיפים רכיב בלי לגרור אותו?,How do I add a component without dragging it?,False,True,06,new,,05
+dev,Ground Truth v3,answer,How are templates matched during import?,,False,True,"06,08",,,05
+dev,Ground Truth v3,answer,איך מתאימים תבניות בזמן ייבוא?,How do you match templates during import?,False,True,"06,08",,,05
+dev,Ground Truth v3,answer,What is the difference between EXPECT and SEND?,,False,True,06,,,06
+dev,Ground Truth v3,answer,מה ההבדל בין EXPECT ל-SEND?,What is the difference between EXPECT and SEND?,False,True,06,,,06
+dev,Ground Truth v3,answer,How can a scenario receive email?,,False,True,"05,24",,,06
+dev,Ground Truth v3,answer,איך תרחיש יכול לקבל מייל?,How can a scenario receive an email?,False,True,"05,24",,,06
+dev,Ground Truth v3,answer,What matching modes are available?,,False,True,06,,,06
+dev,Ground Truth v3,answer,אילו מצבי התאמה קיימים?,What match modes exist?,False,True,06,,,06
+dev,Ground Truth v3,answer,How can I generate a matching pattern?,,False,True,06,,,06
+dev,Ground Truth v3,answer,איך מייצרים תבנית התאמה?,How do you create a match template?,False,True,"06,08",new,,06
+dev,Ground Truth v3,answer,Can I set a timeout for an individual step?,,False,True,06,,,06
+dev,Ground Truth v3,answer,אפשר להגדיר זמן המתנה לרכיב בודד?,Can I set a wait time for a single component?,False,True,06,,,06
+dev,Ground Truth v3,answer,What are the two input modes?,,False,True,,,,06
+dev,Ground Truth v3,answer,מהם שני מצבי הקלט?,What are the two recording modes?,False,True,07,,,06
+dev,Ground Truth v3,answer,What happens when a reply does not match?,,False,True,06,,,06
+dev,Ground Truth v3,answer,מה קורה כשהתשובה לא מתאימה?,What happens when the answer doesn't match?,False,True,06,,,06
+dev,Ground Truth v3,answer,How does a SEND code card generate a reply?,,False,True,06,,,06
+dev,Ground Truth v3,answer,איך רכיב קוד SEND מייצר תשובה?,How does a SEND component generate a response?,False,True,06,,,06
+dev,Ground Truth v3,answer,How does an EXPECT code card judge a reply?,,False,True,06,,,06
+dev,Ground Truth v3,answer,איך רכיב קוד EXPECT בודק תשובה?,How does a component code EXPECT check an answer?,False,True,06,check,,06
+dev,Ground Truth v3,answer,What is playback in the scenario designer?,,False,True,"05,07",,,07
+dev,Ground Truth v3,answer,מהו Playback בעורך התרחישים?,What is Playback in the scenario editor?,False,True,"05,07",,,07
+dev,Ground Truth v3,answer,Why should I use playback?,,False,True,07,,,07
+dev,Ground Truth v3,answer,למה כדאי להשתמש ב-Playback?,Why should I use Playback?,False,True,07,,,07
+dev,Ground Truth v3,answer,Does playback actually send messages?,,False,True,07,,,07
+dev,Ground Truth v3,answer,האם Playback באמת שולח הודעות?,Does Playback really send messages?,False,True,07,,,07
+dev,Ground Truth v3,answer,How do I return to editing after playback?,,False,True,07,edit,,07
+dev,Ground Truth v3,answer,איך חוזרים לעריכה אחרי Playback?,How do you return to editing after Playback?,False,True,07,edit,,07
+dev,Ground Truth v3,answer,What is a message template?,,False,True,08,,,08
+dev,Ground Truth v3,answer,מהי תבנית הודעה?,What is a message template?,False,True,08,,,08
+dev,Ground Truth v3,answer,Why are message templates needed?,,False,True,08,,,08
+dev,Ground Truth v3,answer,למה צריך תבניות הודעה?,Why are message templates needed?,False,True,08,,,08
+dev,Ground Truth v3,answer,How does template approval work?,,False,True,08,,,08
+dev,Ground Truth v3,answer,איך עובד אישור תבניות?,How does template approval work?,False,True,08,,,08
+dev,Ground Truth v3,answer,Are templates shared between Cloud API phones?,,False,True,"03,08,18",,,08
+dev,Ground Truth v3,answer,האם תבניות משותפות בין טלפוני Cloud API?,Do shared templates work across Cloud API phones?,False,True,"03,08,18",,,08
+dev,Ground Truth v3,answer,How do I test-send a template?,,False,True,08,,,08
+dev,Ground Truth v3,answer,איך שולחים תבנית לבדיקה?,How do you submit a template for testing?,False,True,08,,,08
+dev,Ground Truth v3,answer,How do I use a template inside a scenario?,,False,True,"05,08",,,08
+dev,Ground Truth v3,answer,איך משתמשים בתבנית בתוך תרחיש?,How do you use a template within a scenario?,False,True,"05,08",,,08
+dev,Ground Truth v3,answer,What is a schedule?,,False,True,09,,,09
+dev,Ground Truth v3,answer,מהו תזמון?,What is the schedule?,False,True,09,,,09
+dev,Ground Truth v3,answer,How do I create a scheduled call?,,False,True,"09,11",new,,09
+dev,Ground Truth v3,answer,איך יוצרים שיחה מתוזמנת?,How do you create a scheduled call?,False,True,"09,11",new,,09
+dev,Ground Truth v3,answer,What can prevent a scheduled call from starting?,,False,True,"09,11",run,,"09,16"
+dev,Ground Truth v3,answer,מה יכול למנוע התחלת שיחה מתוזמנת?,What could prevent a scheduled call from starting?,False,True,"09,11",run,,"09,16"
+dev,Ground Truth v3,answer,Is running a schedule now truly instantaneous?,,False,True,09,,,09
+dev,Ground Truth v3,answer,האם הרצת תזמון עכשיו מתבצעת ממש מיידית?,Is the Schedule execution happening immediately now?,False,True,"09,13",,,09
+dev,Ground Truth v3,answer,Can I run a schedule that is already firing?,,False,True,09,run,,09
+dev,Ground Truth v3,answer,אפשר להריץ תזמון שכבר נמצא במצב firing?,Can I run a schedule that is already in firing mode?,False,True,09,run,,09
+dev,Ground Truth v3,answer,איזה מידע מופיע בזמן שיחת Recording ב־Playback?,What information appears during a Recording in Playback?,False,True,07,,,10
+dev,Ground Truth v3,answer,What information is shown during a Playback recording?,,False,True,07,,,10
+dev,Ground Truth v3,answer,מה עושים הכפתורים End ו־↻ במסך ההקלטה?,What do the End and ↻ buttons do on the recording screen?,False,True,"06,07",end,,10
+dev,Ground Truth v3,answer,What do End and Refresh do on the recording screen?,,False,True,07,end,,10
+dev,Ground Truth v3,answer,Why do I see a warning about multiple active calls?,,False,True,"10,11",,,16
+dev,Ground Truth v3,answer,למה מופיעה אזהרה על כמה שיחות פעילות?,Why is there a warning about several active conversations?,False,True,12,,,16
+dev,Ground Truth v3,answer,למה אין תצוגה חיה לשיחה שהתחילה מתזמון?,Why is there no live view for a call that started from a schedule?,False,True,"09,11",,,10
+dev,Ground Truth v3,answer,Why is there no live view for a scheduled call?,,False,True,"09,11",,,10
+dev,Ground Truth v3,answer,Where do I find completed calls?,,False,True,11,filter,,11
+dev,Ground Truth v3,answer,איפה מוצאים שיחות שהסתיימו?,Where do you find conversations that have ended?,False,True,12,filter,,11
+dev,Ground Truth v3,answer,How do I read the call flow diagram?,,False,True,"05,11",,,11
+dev,Ground Truth v3,answer,איך קוראים את תרשים זרימת השיחה?,How do I read the call flow diagram?,False,True,"05,11",,,11
+dev,Ground Truth v3,answer,What is shown in the Events tab?,,False,True,,,,11
+dev,Ground Truth v3,answer,מה מוצג בלשונית Events?,What is displayed in the Events tab?,False,True,,,,11
+dev,Ground Truth v3,answer,How do I use events and the flow diagram together?,,False,True,05,,,11
+dev,Ground Truth v3,answer,איך משתמשים יחד באירועים ובתרשים הזרימה?,How do you use Events and the Flowchart together?,False,True,,,,11
+dev,Ground Truth v3,answer,How does the conversation list work?,,False,True,12,,,12
+dev,Ground Truth v3,answer,איך עובדת רשימת השיחות?,How does the call list work?,False,True,11,,,12
+dev,Ground Truth v3,answer,What does the Connect button in chat do?,,False,True,"06,12",,,12
+dev,Ground Truth v3,answer,מה עושה כפתור Connect בצ׳אט?,What does the Connect button do in the chat?,False,True,"06,12",,,12
+dev,Ground Truth v3,answer,What is the 24-hour messaging window?,,False,True,,,,12
+dev,Ground Truth v3,answer,מהו חלון ההודעות של 24 שעות?,What is the 24-hour message window?,False,True,,,,12
+dev,Ground Truth v3,answer,How do I send a template from chat?,,False,True,"08,12",,,12
+dev,Ground Truth v3,answer,איך שולחים תבנית מתוך הצ׳אט?,How do you send a template from the chat?,False,True,"08,12",,,12
+dev,Ground Truth v3,answer,How do I simulate a button press in chat?,,False,True,"06,12",,,12
+dev,Ground Truth v3,answer,איך מדמים לחיצה על כפתור בצ׳אט?,How do you simulate a button click in the chat?,False,True,"06,12",,,12
+dev,Ground Truth v3,answer,What are parallel executions?,,False,True,13,,,"13,19"
+dev,Ground Truth v3,answer,מהן הרצות מקביליות?,What are parallel executions?,False,True,13,,,"13,19"
+dev,Ground Truth v3,answer,What objects are created by an execution?,,False,True,13,,,13
+dev,Ground Truth v3,answer,אילו ישויות נוצרות בהרצה מקבילית?,What entities are created during parallel execution?,False,True,13,,,13
+dev,Ground Truth v3,answer,How do I create a parallel execution?,,False,True,13,new,,13
+dev,Ground Truth v3,answer,איך יוצרים הרצה מקבילית?,How do you create parallel execution?,False,True,13,new,,13
+dev,Ground Truth v3,answer,How do I select target phones for an execution?,,False,True,"03,13",,,13
+dev,Ground Truth v3,answer,איך בוחרים טלפוני יעד להרצה?,How do you choose target phones for Playback?,False,True,"03,07",,,13
+dev,Ground Truth v3,answer,How do I select the source for an execution?,,False,True,13,,,13
+dev,Ground Truth v3,answer,איך בוחרים מקור להרצה?,How do you choose a source for Playback?,False,True,07,,,13
+dev,Ground Truth v3,answer,What does pending mean for an execution?,,False,True,13,,,13
+dev,Ground Truth v3,answer,מה המשמעות של Pending בהרצה?,What does Pending mean during Playback?,False,True,07,,,13
+dev,Ground Truth v3,answer,How do I run an execution?,,False,True,13,run,,13
+dev,Ground Truth v3,answer,איך מפעילים הרצה?,How do I start an execution?,False,True,13,run,,13
+dev,Ground Truth v3,answer,How do I verify my phone number?,,False,True,03,,,14
+dev,Ground Truth v3,answer,איך מאמתים את מספר הטלפון שלי?,How do I verify my phone number?,False,True,03,,,14
+dev,Ground Truth v3,answer,What happens to verification when I change my number?,,False,True,"03,14",edit,,14
+dev,Ground Truth v3,answer,מה קורה לאימות כשמשנים מספר?,What happens to two-step verification when changing a number?,False,True,"03,06,14",,,14
+dev,Ground Truth v3,answer,How do I manage trusted domains?,,False,True,,,,14
+dev,Ground Truth v3,answer,איך מנהלים דומיינים מורשים?,How do I manage authorized domains?,False,True,,,,14
+dev,Ground Truth v3,answer,How do I configure email notifications?,,False,True,"14,24",,,14
+dev,Ground Truth v3,answer,איך מגדירים התראות במייל?,How do I set up email alerts?,False,True,24,,,14
+dev,Ground Truth v3,answer,How do I switch to dark mode?,,False,True,,,,14
+dev,Ground Truth v3,answer,איך עוברים למצב כהה?,How do I switch to dark mode?,False,True,,,,14
+dev,Ground Truth v3,answer,Why should I use a clean phone number?,,False,True,03,,,15
+dev,Ground Truth v3,answer,למה כדאי להשתמש במספר טלפון נקי?,Why is it recommended to use a clean phone number?,False,True,03,,,15
+dev,Ground Truth v3,answer,Should I keep the linked phone online?,,False,True,03,,,15
+dev,Ground Truth v3,answer,האם צריך להשאיר את הטלפון המקושר מחובר לאינטרנט?,Do I need to keep the connected phone connected to the internet?,False,True,03,,,15
+dev,Ground Truth v3,answer,How do I get help with my setup?,,False,True,,,,"14,15"
+dev,Ground Truth v3,answer,איך מקבלים עזרה בהגדרת המערכת?,How do I get help setting up the system?,False,True,,,,"14,15"
+dev,Ground Truth v3,answer,I added an agent but nothing works. What should I check?,,False,True,04,check,,16
+dev,Ground Truth v3,answer,"הוספתי בוט ושום דבר לא עובד, מה לבדוק?","I added a bot and nothing is working, what should I check?",False,True,04,check,,16
+dev,Ground Truth v3,answer,Why won't a call start for my agent?,,False,True,"04,11",run,,"10,16"
+dev,Ground Truth v3,answer,למה שיחה לא מתחילה עבור הבוט שלי?,Why is the call not starting for my bot?,False,True,"04,11",run,,"10,16"
+dev,Ground Truth v3,answer,Why does my phone show disconnected?,,False,True,03,,,"03,16"
+dev,Ground Truth v3,answer,למה הטלפון מופיע כמנותק?,Why does the phone appear disconnected?,False,True,03,,,"03,16"
+dev,Ground Truth v3,answer,Why did my call expire even though the recipient replied?,,False,True,11,,,16
+dev,Ground Truth v3,answer,למה השיחה פגה למרות שהנמען ענה?,Why did the call drop even though the recipient answered?,False,True,11,,,16
+dev,Ground Truth v3,answer,Why won't the pattern assistant generate a pattern?,,False,True,06,,,16
+dev,Ground Truth v3,answer,למה עוזר יצירת התבניות לא מייצר ביטוי?,Why doesn't the Template Creation Assistant generate an expression?,False,True,08,,,16
+dev,Ground Truth v3,answer,Why is a name missing from my sent message?,,False,True,,,,16
+dev,Ground Truth v3,answer,למה חסר שם בהודעה שנשלחה?,Why is the name missing in the sent message?,False,True,,,,16
+dev,Ground Truth v3,answer,Why did my code step store nothing?,,False,True,06,,,16
+dev,Ground Truth v3,answer,למה רכיב הקוד לא שמר שום ערך?,Why didn't the code component save any value?,False,True,06,save,,16
+dev,Ground Truth v3,answer,Why did editing a scenario change my old reports?,,False,True,"05,11",edit,,16
+dev,Ground Truth v3,answer,למה עריכת תרחיש שינתה דוחות ישנים?,Why does editing a scenario change old reports?,False,True,"05,11",edit,,16
+dev,Ground Truth v3,answer,Why is publishing blocked?,,True,False,,publish,"05 Scenario, 08 Template",16
+dev,Ground Truth v3,answer,למה אי אפשר לפרסם תרחיש?,Why can't I publish a scenario?,False,True,05,publish,,16
+dev,Ground Truth v3,answer,Why is the Save button disabled?,,False,True,06,"save,grey",,16
+dev,Ground Truth v3,answer,למה כפתור השמירה מושבת?,Why is the Save button disabled?,False,True,06,"save,grey",,16
+dev,Ground Truth v3,answer,Why has my template been pending for so long?,,False,True,08,,,16
+dev,Ground Truth v3,answer,למה התבנית שלי ממתינה לאישור כל כך הרבה זמן?,Why is my template waiting for approval for so long?,False,True,08,,,16
+dev,Ground Truth v3,answer,Why is my template missing from the designer?,,False,True,"05,08",,,16
+dev,Ground Truth v3,answer,למה התבנית שלי לא מופיעה בעורך?,Why doesn't my template appear in the editor?,False,True,08,,,16
+dev,Ground Truth v3,answer,Why does saving fail with not in trusted domains?,,False,True,,,,16
+dev,Ground Truth v3,answer,למה השמירה נכשלת בגלל דומיין לא מורשה?,Why did the save fail due to an unauthorized domain?,True,False,,save,"14 Settings, 05 Scenario",16
+dev,Ground Truth v3,answer,Why is my execution stuck on pending?,,False,True,13,,,16
+dev,Ground Truth v3,answer,למה ההרצה שלי תקועה במצב Pending?,Why is my Playback stuck in Pending?,False,True,07,,,16
+dev,Ground Truth v3,answer,Why does an active schedule never fire?,,False,True,09,,,16
+dev,Ground Truth v3,answer,למה תזמון פעיל אף פעם לא מופעל?,Why is an active schedule never triggered?,False,True,09,,,16
+dev,Ground Truth v3,answer,What is the difference between a draft and a runnable scenario?,,False,True,05,,,"05,17"
+dev,Ground Truth v3,answer,מה ההבדל בין טיוטה לתרחיש שניתן להריץ?,What is the difference between a draft and a scenario that can be run?,False,True,05,run,,"05,17"
+dev,Ground Truth v3,answer,What is the API Explorer?,,False,True,18,,,18
+dev,Ground Truth v3,answer,מהו API Explorer?,What is the API Explorer?,False,True,18,,,18
+dev,Ground Truth v3,answer,How do I send a request from API Explorer?,,False,True,18,,,18
+dev,Ground Truth v3,answer,איך שולחים בקשה מתוך API Explorer?,How do you send a request from API Explorer?,False,True,18,,,18
+dev,Ground Truth v3,answer,How do I inspect an API response?,,False,True,18,,,18
+dev,Ground Truth v3,answer,איך בודקים תשובה של API?,How do you test an API response?,False,True,18,,,18
+dev,Ground Truth v3,answer,How do I copy an API request as curl?,,False,True,18,,,18
+dev,Ground Truth v3,answer,איך מעתיקים בקשת API כפקודת curl?,How do I copy an API request as a curl command?,False,True,18,,,18
+dev,Ground Truth v3,answer,Can API Explorer requests change real data?,,False,True,18,edit,,18
+dev,Ground Truth v3,answer,האם בקשות ב-API Explorer יכולות לשנות מידע אמיתי?,Can requests in the API Explorer change real information?,False,True,18,edit,,18
+dev,Ground Truth v3,answer,How does API authentication work?,,False,True,18,,,19
+dev,Ground Truth v3,answer,איך עובד אימות מול ה-API?,How does verification work with the API?,False,True,"14,18",,,19
+dev,Ground Truth v3,answer,Which API checks whether I can add a phone?,,False,True,"03,18","new,check",,19
+dev,Ground Truth v3,answer,איזה API בודק אם אפשר להוסיף טלפון?,Which API checks if it’s possible to add a phone?,False,True,"03,18","new,check",,19
+dev,Ground Truth v3,answer,Which API returns the current user?,,False,True,18,,,19
+dev,Ground Truth v3,answer,איזה API מחזיר את המשתמש הנוכחי?,Which API returns the current user?,False,True,18,,,19
+dev,Ground Truth v3,answer,How do I send a text message through the API?,,False,True,"18,21",,,19
+dev,Ground Truth v3,answer,איך שולחים הודעת טקסט דרך ה-API?,How do I send a text message through the API?,False,True,"18,21",,,19
+dev,Ground Truth v3,answer,Which endpoint lists active contacts for a phone?,,False,True,"03,04,18",,,19
+dev,Ground Truth v3,answer,איזה endpoint מחזיר אנשי קשר פעילים בטלפון?,Which API endpoint returns active contacts on the phone?,False,True,"03,04,18",,,19
+dev,Ground Truth v3,answer,How do I retrieve a page of conversation messages via API?,,False,True,"12,18",,,19
+dev,Ground Truth v3,answer,איך שולפים עמוד הודעות משיחה דרך ה-API?,How do I retrieve a message page from a conversation through the API?,False,True,"12,18",,,19
+dev,Ground Truth v3,answer,How do I publish a scenario through the API?,,False,True,"05,18",publish,,19
+dev,Ground Truth v3,answer,איך מפרסמים תרחיש דרך ה-API?,How do I publish a scenario through the API?,False,True,"05,18",publish,,19
+dev,Ground Truth v3,answer,How do I create a schedule via API?,,False,True,"09,18",new,,19
+dev,Ground Truth v3,answer,איך יוצרים תזמון דרך ה-API?,How do you create a schedule through the API?,False,True,"09,18",new,,19
+dev,Ground Truth v3,answer,What is a rented phone?,,False,True,"03,20",,,20
+dev,Ground Truth v3,answer,מהו טלפון מושכר?,What is a rented phone?,False,True,"03,20",,,20
+dev,Ground Truth v3,answer,How do I rent a phone?,,False,True,"03,20",,,20
+dev,Ground Truth v3,answer,איך שוכרים טלפון?,How do I rent a phone?,False,True,"03,20",,,20
+dev,Ground Truth v3,answer,How can I identify a rented phone in the phone list?,,False,True,"03,20",,,"03,20"
+dev,Ground Truth v3,answer,איך מזהים טלפון מושכר ברשימת הטלפונים?,How do you identify a rented phone in the phone list?,False,True,"03,20",,,"03,20"
+dev,Ground Truth v3,answer,"מתי שכירות טלפון מסתיימת, ואילו התראות מתקבלות כשהיתרה נגמרת?","When does the phone rental end, and what notifications are received when the balance runs out?",False,True,"03,14,20,25","run,end",,"14,20"
+dev,Ground Truth v3,answer,"When does a rented phone stop, and what alerts are sent when credit runs out?",,False,True,"03,20,23",run,,"14,20"
+dev,Ground Truth v3,answer,Will I receive a text message about my rental?,,False,True,"20,21",,,20
+dev,Ground Truth v3,answer,האם אקבל הודעת SMS לגבי השכירות?,Will I receive an SMS notification regarding the rental?,False,True,"14,20,21",,,20
+dev,Ground Truth v3,answer,How do I end a rental?,,False,True,20,end,,"03,20"
+dev,Ground Truth v3,answer,איך מסיימים שכירות טלפון?,How do I stop rental?,False,True,"20,23",,,"03,20"
+dev,Ground Truth v3,answer,What is the SMS feature on rented phones?,,False,True,"03,20,21",,,21
+dev,Ground Truth v3,answer,מהי תכונת SMS בטלפונים מושכרים?,What is the SMS feature on rented phones?,False,True,"03,20,21",,,21
+dev,Ground Truth v3,answer,Where can I see SMS conversations?,,False,True,"12,21",,,21
+dev,Ground Truth v3,answer,איפה רואים שיחות SMS?,Where can I see SMS conversations?,False,True,"12,21",,,21
+dev,Ground Truth v3,answer,How do I read an SMS conversation?,,False,True,"12,21",,,21
+dev,Ground Truth v3,answer,איך קוראים שיחת SMS?,How do I name an SMS conversation?,False,True,"12,21",,,21
+dev,Ground Truth v3,answer,What should I check when an SMS doesn't arrive?,,False,True,21,check,,21
+dev,Ground Truth v3,answer,מה לבדוק כאשר SMS לא מגיע?,What to check when an SMS doesn't arrive?,False,True,21,check,,21
+dev,Ground Truth v3,answer,What is the difference between language and country settings?,,False,True,"14,22",,,22
+dev,Ground Truth v3,answer,מה ההבדל בין הגדרות שפה ומדינה?,What is the difference between language and country settings?,False,True,"14,22",,,22
+dev,Ground Truth v3,answer,How do I change the interface language?,,False,True,22,edit,,22
+dev,Ground Truth v3,answer,איך משנים את שפת הממשק?,How do you change the interface language?,False,True,22,edit,,22
+dev,Ground Truth v3,answer,How are countries handled in the phone number field?,,False,True,03,,,22
+dev,Ground Truth v3,answer,איך מוגדרות מדינות בשדה מספר הטלפון?,How are countries defined in the phone number field?,False,True,03,,,22
+dev,Ground Truth v3,answer,What does the recipient's mother tongue setting affect?,,False,True,,,,22
+dev,Ground Truth v3,answer,על מה משפיעה הגדרת שפת האם של הנמען?,What does the recipient's native language setting affect?,False,True,22,,,22
+dev,Ground Truth v3,answer,What does unwanted mean for an agent?,,False,True,"04,23",,,"16,23"
+dev,Ground Truth v3,answer,מה המשמעות של סימון בוט כ-Unwanted?,What does marking a bot as Unwanted mean?,False,True,"04,23",,,"16,23"
+dev,Ground Truth v3,answer,What is included in the first message regarding unsubscribe?,,False,True,23,,,23
+dev,Ground Truth v3,answer,מה כוללת ההודעה הראשונה לגבי הסרה?,What does the first message regarding removal include?,False,True,,,,23
+dev,Ground Truth v3,answer,What is the difference between STOP and the unsubscribe link?,,False,True,23,,,23
+dev,Ground Truth v3,answer,מה ההבדל בין STOP לקישור ההסרה?,What is the difference between STOP and the removal link?,False,True,23,,,23
+dev,Ground Truth v3,answer,Does an unsubscribe apply across the system?,,False,True,23,,,23
+dev,Ground Truth v3,answer,האם בקשת הסרה חלה בכל המערכת?,Does the removal request apply to the entire system?,False,True,,,,23
+dev,Ground Truth v3,answer,How can unwanted status be reversed?,,False,True,23,check,,23
+dev,Ground Truth v3,answer,איך מבטלים סטטוס Unwanted?,How do I cancel Unwanted status?,False,True,23,"check,end",,23
+dev,Ground Truth v3,answer,Where do I find a phone's email address?,,False,True,"03,24",filter,,24
+dev,Ground Truth v3,answer,איפה מוצאים את כתובת המייל של הטלפון?,Where do I find the email address of the phone?,False,True,"03,24",filter,,24
+dev,Ground Truth v3,answer,What is the phone email feature used for?,,False,True,"03,24",,,"06,24"
+dev,Ground Truth v3,answer,למה משמשת כתובת המייל של הטלפון?,What is the phone email address used for?,False,True,"03,24",,,"06,24"
+dev,Ground Truth v3,answer,Where can I read incoming mail?,,False,True,24,,,24
+dev,Ground Truth v3,answer,איפה קוראים מיילים נכנסים?,Where do incoming emails appear?,False,True,24,,,24
+dev,Ground Truth v3,answer,What do the mail statuses mean?,,False,True,24,,,24
+dev,Ground Truth v3,answer,מה המשמעות של הסטטוסים של המיילים?,What is the meaning of the email statuses?,False,True,24,,,24
+dev,Ground Truth v3,answer,How do I use incoming mail in a scenario?,,False,True,"05,24",,,24
+dev,Ground Truth v3,answer,איך משתמשים במייל נכנס בתרחיש?,How do you use an incoming email in a scenario?,False,True,"05,24",,,24
+dev,Ground Truth v3,answer,What happens to mail when a rental ends?,,False,True,"20,24",end,,"16,24"
+dev,Ground Truth v3,answer,מה קורה למיילים כשהשכירות מסתיימת?,What happens to emails when the rental ends?,False,True,"20,24",end,,"16,24"
+dev,Ground Truth v3,answer,What resources does my plan limit?,,False,True,25,,,25
+dev,Ground Truth v3,answer,אילו משאבים מוגבלים לפי המסלול שלי?,What resources are limited according to my plan?,False,True,25,,,25
+dev,Ground Truth v3,answer,איך מחשבים את החיוב על שכירות טלפון?,How is the charge for renting a phone calculated?,False,True,"03,20",,,"20,25,26"
+dev,Ground Truth v3,answer,How is the phone rental charge calculated?,,False,True,"03,20",,,"20,25,26"
+dev,Ground Truth v3,answer,What happens when I reach my plan limit?,,False,True,25,,,25
+dev,Ground Truth v3,answer,מה קורה כשמגיעים למגבלת המסלול?,What happens when you reach the route limit?,False,True,,,,25
+dev,Ground Truth v3,answer,How do I change my plan?,,False,True,25,edit,,25
+dev,Ground Truth v3,answer,איך משנים מסלול?,How do you change a plan?,False,True,25,edit,,25
+dev,Ground Truth v3,answer,How do I pay my bill?,,False,True,,,,25
+dev,Ground Truth v3,answer,איך משלמים את החשבון?,How do I pay the bill?,False,True,,,,25
+dev,Ground Truth v3,answer,Where do I open the playback feature?,,False,True,07,,,07
+dev,Ground Truth v3,answer,איפה פותחים את אפשרות Playback?,Where do you open the Playback option?,False,True,07,,,07
+dev,Ground Truth v3,answer,What limitations should I know about SMS on rented phones?,,False,True,"03,20,21",,,21
+dev,Ground Truth v3,answer,אילו מגבלות חשוב להכיר לגבי SMS בטלפונים מושכרים?,What limitations are important to know regarding SMS on rented phones?,False,True,"03,20,21",,,21
+dev,Ground Truth v3,answer,What does an aborted call mean?,,False,True,11,,,17
+dev,Ground Truth v3,answer,מה המשמעות של שיחה במצב Aborted?,What does a call mean in Aborted match mode?,False,True,"06,11",,,17
+dev,Ground Truth v3,answer,How can I test a scenario before sending it out?,,False,True,05,,,"05,07"
+dev,Ground Truth v3,answer,איך בודקים תרחיש לפני שמפעילים אותו מול נמען?,How do you test a scenario before running it against a recipient?,False,True,05,,,"05,07"
+dev,Hard,answer,איפה רואים את כל התרחישים שכבר בניתי?,Where can I see all the scenarios I have already built?,False,True,05,,,05
+dev,Hard,answer,אני במסך הראשי. איך מגיעים לרשימת התרחישים?,How do I get to the scenarios list from the main screen?,False,True,05,,,05
+dev,Hard,answer,כבר בניתי תרחיש אתמול. מאיפה נכנסים אליו שוב?,Where do I access the scenario I built yesterday?,False,True,05,,,05
+dev,Hard,answer,איפה היה הכפתור של הוספת תרחיש?,Where was the Add scenario button?,False,True,"05,06",new,,05
+dev,Hard,answer,אני רוצה עוד תרחיש ליד זה שכבר יש לי. איפה לוחצים?,Where do I click to add another scenario next to the one I already have?,False,True,05,new,,05
+dev,Hard,answer,איך משנים את השם של תרחיש קיים?,How do you change the name of an existing scenario?,False,True,05,edit,,05
+dev,Hard,answer,איך יוצרים עותק של תרחיש כדי לנסות עליו שינויים?,How do you create a copy of a scenario to try changes on it?,False,True,05,"new,edit",,05
+dev,Hard,answer,שיניתי טקסט בתרחיש. מה צריך לעשות כדי לשמור אותו?,I changed text in a scenario. What do I need to do to save it?,False,True,05,save,,05
+dev,Hard,answer,מחקתי שלב בטעות. יש דרך להחזיר אותו?,"I accidentally deleted a step, is there a way to restore it?",False,True,06,,,05
+dev,Hard,answer,איך מוחקים תרחיש שלם?,How do I delete an entire scenario?,False,True,05,delete,,05
+dev,Hard,answer,פתחתי תרחיש ריק. איפה מוסיפים את השלב הראשון?,"I opened an empty scenario, where do I add the first step?",False,True,"05,06",new,,"05,06"
+dev,Hard,answer,איך קובעים מאיזה שלב הבוט יתחיל?,How do you determine from which step the bot will start?,False,True,"04,06",run,,"05,06"
+dev,Hard,answer,יצרתי שני שלבים. איך מחברים ביניהם?,How do I connect two steps?,False,True,06,,,06
+dev,Hard,answer,איך מכניסים הודעה נוספת בין שני שלבים שכבר מחוברים?,How do I insert an additional message between two already connected steps?,False,True,06,,,"05,06"
+dev,Hard,answer,איך מנתקים שני שלבים בלי למחוק אף אחד מהם?,How do I disconnect two-step verification without deleting either of them?,False,True,"06,14",end,,06
+dev,Hard,answer,איפה משנים את הודעת הפתיחה שהלקוח מקבל?,Where do you change the opening message the customer receives?,False,True,04,edit,,06
+dev,Hard,answer,אני רוצה שהבוט ישלח תמונה. איזה סוג פעולה לבחור?,What action type should I choose for the bot to send an image?,False,True,04,,,06
+dev,Hard,answer,איך שולחים ללקוח קובץ PDF מתוך התרחיש?,How do I send a PDF file to the customer from the scenario?,False,True,"04,05",,,06
+dev,Hard,answer,איך מציגים ללקוח כמה תשובות לבחירה?,How do I present the customer with several answer options to choose from?,False,True,04,,,06
+dev,Hard,answer,איך נותנים ללקוח להקליד תשובה במילים שלו?,How do I allow a customer to type a response in their own words?,False,True,04,,,06
+dev,Hard,answer,איך מגדירים שבחירה במכירות תוביל לשלב אחד ובחירה בשירות לשלב אחר?,How do I configure that choosing sales leads to one step and choosing service leads to another step?,False,True,06,,,06
+dev,Hard,answer,מה עושים אם הלקוח מקליד משהו שלא מופיע בתפריט?,What do we do if the customer types something that doesn't appear in the menu?,False,True,"04,06",,,06
+dev,Hard,answer,איך מחזירים את הלקוח לתפריט הראשי מתוך שלב פנימי?,How do you return the customer to the main menu from an internal step?,False,True,"04,06",,,06
+dev,Hard,answer,איך גורמים לבוט לקבל גם 'כן' וגם 'בטח' כאותה תשובה?,How do I make the bot accept both 'yes' and 'sure' as the same answer?,False,True,04,,,06
+dev,Hard,answer,איך ממשיכים לשלב הבא רק אם הלקוח הזין מספר?,How do I proceed to the next step only if the customer entered a number?,False,True,"03,04,06",,,06
+dev,Hard,answer,הבוט שאל איך קוראים ללקוח. איפה שומרים את התשובה?,The bot asked how the customer is called. Where is the answer saved?,False,True,"04,11",,,06
+dev,Hard,answer,שמרתי את השם. איך מכניסים אותו להודעה הבאה?,How do I insert it into the next message?,False,True,,,,06
+dev,Hard,answer,איך בודקים אם כבר שמור ללקוח שם לפני ששואלים שוב?,How do you check if a name is already saved for a customer before asking again?,False,True,04,check,,06
+dev,Hard,answer,איך מעדכנים ערך שכבר שמור במשתנה?,How do you update a value that is already saved in a variable?,False,True,06,edit,,06
+dev,Hard,answer,מה ההבדל בין נתון ששייך לאיש הקשר לנתון של השיחה הנוכחית?,What is the difference between data that belongs to the contact and data from the current conversation?,False,True,"04,12",,,06
+dev,Hard,answer,בניתי תרחיש. איך מחברים אותו למספר הוואטסאפ שלי?,I built a scenario. How do I connect it to my WhatsApp number?,False,True,"03,05",,,"05,09"
+dev,Hard,answer,יש לי שני מספרים. איפה רואים איזה תרחיש מחובר לכל אחד?,Where can I see which scenario is connected to each of two numbers?,False,True,"03,05",,,05
+dev,Hard,answer,איך מחליפים את התרחיש שפועל על מספר שכבר מחובר?,How do I change the scenario running on a number that is already connected?,False,True,"03,05",edit,,09
+dev,Hard,answer,איך מגדירים שהמילה 'מחיר' תפעיל תרחיש מסוים?,How do I set it up so that the word 'price' triggers a specific scenario?,False,True,"05,25",,,"05,06"
+dev,Hard,answer,איך עוצרים זמנית תרחיש פעיל כדי לערוך אותו?,How do I pause an active scenario to edit it?,False,True,05,edit,,"05,09"
+dev,Hard,answer,איך גורמים לבוט לחכות לתשובה לפני שהוא שולח עוד הודעה?,How do you make the bot wait for a response before sending another message?,False,True,04,,,06
+dev,Hard,answer,אני רוצה שההודעה השנייה תישלח עשר שניות אחרי הראשונה. איפה מגדירים את זה?,Where do I configure the delay between the first and second message?,False,True,,,,06
+dev,Hard,answer,איך שולחים תזכורת רק אם הלקוח עדיין לא ענה?,How do I send a reminder only if the customer hasn't replied yet?,False,True,04,,,06
+dev,Hard,answer,איך שולחים הודעה שונה למי שפונה מחוץ לשעות הפעילות?,How do I send a different message to users who contact me outside of business hours?,False,True,04,,,"06,26"
+dev,Hard,answer,איך מסיימים את התרחיש מיד אחרי הודעת התודה?,How do you end the scenario immediately after the thank you message?,False,True,05,end,,"05,06"
+dev,Hard,answer,איך עוצרים זמנית הרצות מתוזמנות של תרחיש מפורסם כדי לערוך ולבדוק אותו לפני פרסום מחדש?,How do I pause scheduled runs of a published scenario to edit and test it before publishing again?,False,True,"05,09","run,edit,publish",,05
+dev,Hard,answer,הבוט שולח את ההודעה הראשונה ועוצר. איפה כדאי לבדוק?,Where should I check if the bot sends the first message and then stops?,False,True,"04,23",check,,"06,11"
+dev,Hard,answer,בחרתי 'שירות' וקיבלתי את ההודעה של 'מכירות'. מה לבדוק בתרחיש?,I selected 'Service' and received the 'Sales' notification. What should I check in the scenario?,False,True,"05,14",check,,"05,06,11"
+dev,Hard,answer,עדכנתי את הודעת הפתיחה אבל בטלפון מופיע הטקסט הישן. מה לבדוק?,I updated the opening message but the old text appears on the phone. What should I check?,False,True,03,check,,"05,11,16"
+dev,Hard,answer,איפה אפשר לראות באיזה שלב נעצרה שיחה של לקוח מסוים?,Where can I see at what step a specific customer's call was stopped?,False,True,"04,06,11",,,"04,10,11"
+dev,Hard,answer,איפו אני מוסיף עוד שלב לבוט?,Where do I add another step to the bot?,False,True,"04,06",new,,"05,06"
+dev,Hard,answer,איך אני עושה שהבוט ישלח תפריט עוד פעם?,How do I make the bot send the menu again?,False,True,"04,06",,,06
+dev,Hard,answer,יש מצב להעתיק תרחיש קומפלט?,Is it possible to copy a scenario completely?,False,True,05,,,05
+dev,Hard,answer,איך מחבר ת'תרחיש לוואטסאפ?,How do I connect the scenario to WhatsApp?,False,True,"03,05",,,"05,09"
+dev,Hard,answer,הלקוח רושם תשובה והבוט ישר ממשיך כאילו כלום. איך עוצרים שיחכה?,How do I stop the bot from continuing after the customer enters a response?,False,True,"04,23",,,06
+dev,Hard,answer,יש לי שני תרחישים באותו שם. איך מבדילים ביניהם?,How do I differentiate between two scenarios with the same name?,False,True,05,,,05
+dev,Hard,answer,מה זה תרחיש,What is a scenario,False,True,05,,,"05,17"
+dev,Hard,answer,מה זה תזמון,What is schedule?,False,True,09,,,"09,17"
+dev,Hard,answer,האם אני יכול לבדוק ביצועים על הבוט הנבדק,Can I perform a performance test on the tested bot?,False,True,"04,13",,,"13,16"
+dev,Hard,answer,איך בודקים את הבוט תחת עומס של הרבה משתמשים?,How do you test the bot under a load of many users?,False,True,04,,,13
+dev,Hard,answer,מה זה פרופיל בוט ולמה הוא חשוב?,What is a bot profile and why is it important?,False,True,"04,14",,,04
+dev,Hard,no_info,אחרי כמה ימים נמחקת אוטומטית היסטוריית השיחות לפי מדיניות שמירת הנתונים?,After how many days are conversations automatically deleted according to the data retention policy?,False,True,12,,,
+dev,Hard,no_info,מה אחוז הזמינות החודשי שמובטח בחוזה ה־SLA של ScenarioBot?,What is the monthly availability percentage guaranteed in the ScenarioBot SLA contract?,False,True,,,,
+dev,Hard,no_info,כל כמה שעות מתבצע גיבוי אוטומטי של נתוני החשבון?,How often is an automatic backup of account data performed?,False,True,02,,,
+dev,Hard,answer,איך בודקים ביצועים,How do you perform a performance test,False,True,13,,,13
+dev,Hard,answer,איזה חבילה אני יכול להשתמש בביצועים,Which plan can I use for performance testing,False,True,"13,25",,,25
+dev,Hard,answer,כמה עולה להשתמש בפיצר של ביצועים,How much does it cost to use the Performance Test feature?,False,True,13,,,25
+dev,Hard,answer,מה זה פרופיל בוט,What is a bot profile?,False,True,"04,14",,,04
+dev,Hard,answer,מה זה תחום עיסוק של בוט,What is the bot's area of expertise?,False,True,04,,,04
+dev,Hard,answer,איפה יוצרים תרחיש חדש,Where do I create a new scenario,False,True,05,new,,05
+dev,Hard,answer,איך אני משלם את היתרה,How do I pay my balance,False,True,25,,,25
+dev,Hard,answer,איך שוכרים טלפון,How do I rent a phone,False,True,"03,20",,,20
+dev,Hard,answer,איך מוסיפים בוט,How do I add a bot?,False,True,04,new,,04
+dev,Hard,answer,למה אי אפשר לפרסם את התרחיש,Why can't I publish the scenario,False,True,05,publish,,"05,16"
+dev,Hard,answer,איפה משנים את השפה,Where do you change the language?,False,True,22,edit,,22
+dev,Hard,answer,איך מפעילים אימות דו־שלבי,How do I enable two-step verification,False,True,"06,14",,,14
+holdout,Fresh EN,answer,"I have started deleting a phone, but Add Phone is still blocked. When will its slot become available?",,False,True,03,new,,03
+holdout,Fresh EN,answer,"The phone deletion banner says it is stuck. Does the system retry, or do I need to start over?",,False,True,03,run,,03
+holdout,Fresh EN,answer,"Where can I find the time an agent changed state, rather than guessing from its last message?",,False,True,04,filter,,04
+holdout,Fresh EN,answer,I accidentally moved a step in the designer. Which keyboard shortcuts undo and redo my changes?,,False,True,"05,06",edit,,05
+holdout,Fresh EN,answer,"If I move a scenario file to a different phone, will its original agent assignment and published state come with it?",,False,True,"03,04,05",,,05
+holdout,Fresh EN,answer,Several scenarios could react to the same incoming message. Which setting determines which one wins?,,False,True,05,,,05
+holdout,Fresh EN,answer,Can I pause before the first message without adding a dummy step?,,False,True,06,new,,06
+holdout,Fresh EN,answer,A value was saved several steps ago. Should my code read lastMessage.Value or variables to retrieve it?,,False,True,06,,,06
+holdout,Fresh EN,answer,"I approved example.com, but a code card calling api.example.com still fails validation. Why?",,False,True,"11,18",,,06
+holdout,Fresh EN,answer,Is it safe to paste a service API key into a scenario code card that will be copied to several phones?,,False,True,"03,05,18",,,06
+holdout,Fresh EN,answer,What input does the code checker use when testing an EXPECT code card?,,False,True,06,,,06
+holdout,Fresh EN,answer,"A new phone already has check_contact, but the sample templates have not appeared. Is that expected?",,False,True,"03,06,08",new,,08
+holdout,Fresh EN,answer,An approved message template went back to pending after I edited its text. Is that expected?,,False,True,"06,08",,,"08,19"
+holdout,Fresh EN,answer,"When loading older messages, why do I need a message ID as well as a timestamp in the paging cursor?",,False,True,,,,19
+holdout,Fresh EN,answer,How can I get the latest message for every agent on a phone without making one request per agent?,,False,True,"03,04",,,19
+holdout,Fresh EN,answer,Old conversation rows have no direction field. Which parameter helps the messages API identify which side sent them?,,False,True,"12,18",,,19
+holdout,Fresh EN,answer,Which route lets my browser download message media without exposing the agent address?,,False,True,04,,,19
+holdout,Fresh EN,answer,"In a scenario list spanning my phones, how can I show the phone label and colour for each scenario?",,False,True,"03,05",,,19
+holdout,Fresh EN,answer,"After renaming a registered template, the next provider import created another row. What identifies the template across the two copies?",,False,True,"02,08",,,"08,19"
+holdout,Fresh EN,answer,"For execution target search, how does an empty query behave compared with a numeric query?",,False,True,13,filter,,19
+holdout,Fresh EN,answer,"If one interface label has no translation, does the entire screen switch to English?",,False,True,,,,22
+holdout,Fresh EN,answer,"Before I sign in, how does the site choose which language to offer alongside English?",,False,True,"02,22",,,22
+holdout,Fresh EN,answer,A verification email arrives a few minutes before the scenario reaches its Receive mail card. Can the card still use it?,,False,True,"05,14,24",,,24
+holdout,Fresh EN,answer,"An email is visible in the Mail tab but nothing was captured. How can I find whether sender, subject or value matching failed?",,False,True,"06,24",filter,,24
+holdout,Fresh EN,answer,"If I downgrade below my current number of phones, are my existing phones deleted?",,False,True,03,,,25
+holdout,Fresh EN,answer,I upgraded for only three days and then downgraded. Is the monthly plan charge prorated?,,False,True,25,,,25
+holdout,Fresh EN,answer,"When I make a payment that covers only part of my balance, which billing month is paid first?",,False,True,25,,,25
+holdout,Fresh EN,answer,My scenario stops although more steps are visible below it. Can an arrow deliberately end the flow without deleting those steps?,,False,True,"05,06,23",end,,06
+holdout,Fresh EN,answer,"Does Match case affect the email sender and subject filters, or just the extracted value?",,False,True,"06,24",filter,,24
+holdout,Fresh EN,answer,The initial sample_purchase_feedback template arrived rejected with INCORRECT_CATEGORY. Did provisioning fail?,,False,True,08,,,08
+holdout,Fresh HE,answer,"מתי Playback שולח הודעות אמיתיות, ואיך בודקים רכיב קוד מותאם?","When does Playback send real messages, and how do you test a custom code component?",False,True,"06,07",,,"05,07"
+holdout,Fresh HE,answer,"תזמון נראה פעיל, אבל ביומן מופיע TWO_FACTOR_REQUIRED. מה צריך לעשות?","The schedule appears active, but the calendar shows TWO_FACTOR_REQUIRED. What should I do?",False,True,09,,,09
+holdout,Fresh HE,answer,החלפתי את התסריט בתזמון. מאיפה נקבע כעת הסוכן שאליו הוא יפנה?,Where is the agent now determined from after I replaced the scenario with a schedule?,False,True,"04,05,09",,,09
+holdout,Fresh HE,answer,לחצתי Play בתזמון והוא לא התחיל באותה אלפית שנייה. האם זה בהכרח כשל?,I pressed Play on the schedule and it didn't start at the exact millisecond. Is this necessarily a failure?,False,True,09,run,,09
+holdout,Fresh HE,answer,אפשר ללחוץ שוב Play כשהתזמון כבר במצב firing?,Can I press Play again when the schedule is already in firing mode?,False,True,09,,,09
+holdout,Fresh HE,answer,איפה אראה שתזמון לא רץ כי הטלפון מנותק או שלסוכן כבר יש שיחה פעילה?,Where can I see if a schedule didn't run because the phone is disconnected or the agent already has an active conversation?,False,True,"03,04,09,12",run,,09
+holdout,Fresh HE,answer,כתבתי ב־WhatsApp במכשיר הבדיקה. איך מרעננים את הצ׳אט במסך ההקלטה?,How do I refresh the chat on the recording screen?,False,True,"07,12",,,10
+holdout,Fresh HE,answer,"מה קורה לשיחה כשאני לוחץ End, ואיפה אפשר לקרוא אותה אחר כך?","What happens to the conversation when I press End, and where can I read it later?",False,True,12,end,,"10,11"
+holdout,Fresh HE,answer,מה ההנחיה במדריך לפתרון תקלות אם מתקבלת אזהרה על כמה שיחות פעילות לאותו בוט?,What is the instruction in the troubleshooting guide if a warning is received about several active conversations for the same bot?,False,True,"04,12",,,16
+holdout,Fresh HE,answer,ערכתי תסריט אחרי הרצה. האם התרשים בדוח הישן יציג את הגרסה החדשה?,Did editing a scenario after running affect whether the diagram in the old report will show the new version?,False,True,"05,11","new,edit",,11
+holdout,Fresh HE,answer,בדוח של שיחה שהסתיימה יש שלבים בצבע דהוי. מה המשמעות שלהם?,"In a call report that has ended, what does it mean when steps are faded?",False,True,"06,11",,,11
+holdout,Fresh HE,answer,המספרים במסנני היסטוריית השיחות מתייחסים רק לעמוד הנוכחי?,Do the numbers in the conversation history filters only refer to the current page?,False,True,"03,11,12",filter,,11
+holdout,Fresh HE,answer,שלחתי הודעה ללקוח. האם זה מאריך מחדש את חלון 24 השעות?,Does sending a message to a client renew the 24-hour window?,False,True,,,,12
+holdout,Fresh HE,answer,חלון 24 השעות סגור. האם לחיצה על שליחת טקסט חופשי מתנהגת אותו דבר ב־Cloud API וב־Baileys?,Is sending a free text behaving the same in Cloud API and Baileys when the 24-hour window is closed?,False,True,18,,,12
+holdout,Fresh HE,answer,מילאתי רק חלק מהפרמטרים של תבנית בצ׳אט. למה כפתור השליחה עדיין מושבת?,I only filled in some of the parameters of the template in the chat. Why is the Send button still disabled?,False,True,"06,08,12",grey,,12
+holdout,Fresh HE,answer,מה מסמלת הטילדה ~ לפני שם ברשימת השיחות?,What does the tilde ~ before a name in the conversations list signify?,False,True,12,,,12
+holdout,Fresh HE,answer,"כמה הודעות ישנות נטענות בכל פעם שגוללים למעלה, ומה אומר סימן + במונה?","How many old messages are loaded each time you scroll up, and what does the + sign in the counter mean?",False,True,02,,,12
+holdout,Fresh HE,answer,בחרתי שפת ממשק בהגדרות ורק חלון ההגדרות השתנה. איך מחילים אותה על שאר היישום?,I selected the interface language in settings and only the settings window changed. How do I apply it to the rest of the application?,False,True,"14,22,26",,,14
+holdout,Fresh HE,answer,מה תוקף קוד האימות וכמה ניסיונות יש לכל קוד?,What is the validity period of the verification code and how many attempts are there per code?,False,True,14,,,14
+holdout,Fresh HE,answer,"שמרתי את אותו מספר נייד בפורמט אחר, עם קידומת בינלאומית. האם האימות מתאפס?",Does the verification reset if I saved the same mobile number in a different format with an international prefix?,False,True,"03,14",,,14
+holdout,Fresh HE,answer,"הפעלתי התראות בדוא״ל, אבל איני מקבל הודעות על הרצות מוצלחות. איזו הגדרה כדאי לבדוק?","I enabled email alerts, but I'm not receiving notifications about successful Playbacks. Which setting should I check?",False,True,"07,14,24",check,,14
+holdout,Fresh HE,answer,העברתי למצב כהה במחשב. האם גם הטלפון יעבור למצב כהה דרך החשבון?,Will the phone also switch to dark mode through the account after I switched to dark mode on my computer?,False,True,"02,03",,,14
+holdout,Fresh HE,answer,קונסולת ה־API מציגה status 0. זה קוד HTTP שהשרת החזיר?,"Does the API Explorer show a status of 0, is that an HTTP code the server returned?",False,True,18,check,,18
+holdout,Fresh HE,answer,"אם אלחץ Send על DELETE בקונסולת ה־API, זו רק הדמיה עם אישור נוסף?","If I click Send on DELETE in the API Console, is that just a simulation with an extra confirmation?",False,True,"07,18",delete,,18
+holdout,Fresh HE,no_info,מה אחוז הזמינות החודשי שמובטח בחוזה ה־SLA של ScenarioBot?,What is the monthly availability percentage guaranteed in the ScenarioBot SLA contract?,False,True,,,,
+holdout,Fresh HE,no_info,כל כמה שעות מתבצע גיבוי אוטומטי של נתוני החשבון?,How often is an automatic backup of account data performed?,False,True,02,,,
+holdout,Fresh HE,no_info,"באיזה אלגוריתם מוצפנות הודעות שנשמרות במסד הנתונים, ובאיזה אורך מפתח?","What encryption algorithm is used for messages stored in the database, and what is the key length?",False,True,,,,
+holdout,Fresh HE,no_info,באיזו מדינה ובאיזה מרכז נתונים נשמרים נתוני החשבון שלי?,In which country and data center are my account data stored?,False,True,"02,22",,,
+holdout,Fresh HE,no_info,אחרי כמה ימים נמחקת אוטומטית היסטוריית השיחות לפי מדיניות שמירת הנתונים?,After how many days are conversations automatically deleted according to the data retention policy?,False,True,12,,,
+holdout,Fresh HE,no_info,מה סכום הפיצוי הכספי המדויק שמגיע לי אם השירות מושבת לשעתיים?,What is the exact monetary compensation I am entitled to if the service is down for two hours during Shabbat?,False,True,26,,,
+holdout,Prepaid Rental Credit,answer,מה ההבדל בין Balance לבין Rental credit?,What is the difference between Balance and Rental credit?,False,True,"20,25",,,"20,25"
+holdout,Prepaid Rental Credit,answer,How do Balance and Rental credit differ?,,False,True,"20,25",,,"20,25"
+holdout,Prepaid Rental Credit,answer,"איך טוענים יתרת השכרה בפיילוט, והאם מחויב כרטיס?","How do I top up rental credit in the pilot, and is a card required?",False,True,20,,,20
+holdout,Prepaid Rental Credit,answer,"How do I top up rental credit in the pilot, and is the card charged?",,False,True,20,,,20
+holdout,Prepaid Rental Credit,answer,מה קורה אם מנסים להתחיל השכרה עם יתרה אפס?,What happens if you try to start a rental with a zero balance?,False,True,"20,25",run,,20
+holdout,Prepaid Rental Credit,answer,What happens if I try to start a rental with zero credit?,,False,True,20,run,,20
+holdout,Prepaid Rental Credit,answer,מה קורה אם טוענים יתרה בזמן החסד?,What happens if you top up your balance during the grace period?,False,True,"20,25",,,20
+holdout,Prepaid Rental Credit,answer,What happens if I top up during the grace period?,,False,True,20,,,20
+holdout,Prepaid Rental Credit,answer,"אם היתרה נמוכה, האם Auto top-up מחייב כרטיס במהלך הפיילוט?","If the balance is low, does auto top-up require a card during the pilot?",False,True,"20,25",,,20
+holdout,Prepaid Rental Credit,answer,Does Auto top-up charge a card when credit is low during the pilot?,,False,True,20,,,20
+holdout,Prepaid Rental Credit,answer,איפה רואים כמה דקות היתרה מאפשרת?,Where can I see how many minutes my balance allows?,False,True,25,,,20
+holdout,Prepaid Rental Credit,answer,Where can I see approximately how many minutes my credit buys?,,False,True,,,,20
+holdout,Prepaid Rental Credit,answer,בפיילוט חויבתי על חודש מסלול וגם שכרתי טלפון. מה יופיע ב־Billing?,What will appear in Billing for the pilot month and rented phone?,False,True,"03,20,25",,,25
+holdout,Prepaid Rental Credit,answer,During the pilot I accrued a plan charge and rented a phone. What does Billing show?,,False,True,"03,20,25",,,25
+holdout,Rest Policy,answer,איפה פותחים את מסך מדיניות המנוחה?,Where do I open the rest policy screen?,False,True,26,,,26
+holdout,Rest Policy,answer,Where do I open Rest Policy?,,False,True,26,,,26
+holdout,Rest Policy,answer,האם בוט רגיל או סוכן AI מפסיק לעבוד כשנכנסת שבת?,Does a regular bot or AI agent stop working when Shabbat begins?,False,True,"04,23,26",,,26
+holdout,Rest Policy,answer,Does a plain bot or AI agent stop working when Shabbat starts?,,False,True,"04,23,26",run,,26
+holdout,Rest Policy,answer,אפשר לשלב Weekend עם Shabbat & Yom Tov?,Can I combine weekend days with Shabbat & Yom Tov in a step?,False,True,"06,26",,,26
+holdout,Rest Policy,answer,Can I combine Weekend with Shabbat & Yom Tov?,,False,True,26,,,26
+holdout,Rest Policy,answer,מאיפה מגיע אזור הזמן המזוהה ואיך מתקנים זיהוי שגוי?,Where does the identified time zone come from and how do I fix incorrect identification?,False,True,,,,26
+holdout,Rest Policy,answer,"How is my time zone detected, and how can I correct it?",,False,True,,,,26
+holdout,Rest Policy,answer,למה עיר חסרה ברשימת זמני שבת ומה עושים אם הלוח לא נטען?,Why is a city missing from the Shabbat schedule list and what do I do if the schedule doesn't load?,False,True,"09,26",,,26
+holdout,Rest Policy,answer,"Why is a city missing from the Shabbat times list, and what should I do if the calendar is not loaded?",,False,True,26,,,26
+holdout,Rest Policy,answer,איך רואים מתי מסתיימת השבת או החג הקרובים לפי העיר שבחרתי?,How do I see when Shabbat or the upcoming holiday ends according to the city I selected?,False,True,26,end,,26
+holdout,Rest Policy,answer,How do I see when the next Shabbat or holiday ends for the selected city?,,False,True,26,end,,26
+holdout,Rest Policy,answer,האם שמירת מדיניות המנוחה של החשבון משנה את הבוטים שכבר יצרתי?,Does saving the account's rest policy affect the bots I already created?,False,True,"02,04,26",,,26
+holdout,Rest Policy,answer,Does saving the account’s rest policy change bots I already created?,,False,True,"02,04,26",edit,,26
+holdout,Rest Policy,answer,מה אומר סמל המנוחה בצבע ענבר בסרגל העליון?,What does the amber rest symbol in the top bar mean?,False,True,26,,,26
+holdout,Rest Policy,answer,What does an amber rest icon in the top bar mean?,,False,True,26,,,26
+holdout,Rest Policy,answer,מה מופיע בדוח כששיחה מנסה לעבור לנציג אנושי בזמן שבת?,What appears in the report when a call attempts to transfer to a human agent during Shabbat?,False,True,"04,11,26",,,26
+holdout,Rest Policy,answer,How is a call recorded if it tries to transfer to a human agent during Shabbat rest?,,False,True,"04,11,26",,,26
+holdout,Rest Policy,answer,מה קורה אם חלון המנוחה מתחיל כשהשיחה כבר אצל נציג אנושי?,What happens if the rest window starts while the conversation is already with a human agent?,False,True,"04,12,26",run,,26
+holdout,Rest Policy,answer,What happens if a rest window starts after a call has already transferred to a human agent?,,False,True,"04,11,26",run,,26
+holdout,Rest Policy,answer,האם נוצרת רשומת שיחה כשמנסים להתחיל שיחה עם בוט מסוג Human בלבד בזמן מנוחה?,Is a call record created when trying to start a conversation with a bot of type Human only during rest time?,False,True,"04,11,12,26",run,,26
+holdout,Rest Policy,answer,Is a call row created when starting a call with a human-only bot during rest?,,False,True,"04,11,26",run,,26
+holdout,Rest Policy,answer,איך נותנים לבוט אחד שעות מנוחה משלו ומחזירים אותו אחר כך למדיניות החשבון?,How do I give a bot its own rest hours and then return it to the account policy?,False,True,"02,04,26",,,26
+holdout,Rest Policy,answer,How do I set custom rest hours for one bot and later restore the account default?,,False,True,"02,04,26",,,26
+holdout,Phone Health Check,answer,אילו טלפונים עוברים בדיקת תקינות יומית ומתי היא מופעלת?,Which phones are undergoing a daily health check and when is it activated?,False,True,03,check,,03
+holdout,Phone Health Check,answer,"Which phones get the daily health check, and when does it run?",,False,True,03,"check,run",,03
+holdout,Phone Health Check,answer,קיבלתי הודעת WhatsApp עם CHECK ID. איך מזהים אותה והאם צריך לענות?,I received a WhatsApp message with a CHECK ID. How do I identify it and should I respond?,False,True,03,check,,"03,16"
+holdout,Phone Health Check,answer,"I received a WhatsApp message with a CHECK ID. How can I recognize it, and should I reply?",,False,True,"03,06",check,,"03,16"
+holdout,Phone Health Check,answer,האם הודעות בדיקת התקינות מגיעות לבוטים שלי או מופיעות בדוח כשיחה?,Do System notifications for the daily health check reach my bots or appear in the report as a conversation?,False,True,"04,11,12,14",check,,03
+holdout,Phone Health Check,answer,Do daily health-check messages reach my bots or appear in reports as calls?,,False,True,"04,11",check,,03
+holdout,Phone Health Check,answer,"קיבלתי התראה על כישלון, אבל למחרת לא הגיעה עוד התראה. האם הטלפון חזר לעבוד?","Did the phone start working again after I received a failure notification, but then no further notifications the next day?",False,True,"03,14",run,,"03,14,16"
+holdout,Phone Health Check,answer,I received a health-check failure alert but heard nothing the next day. Does that mean the phone recovered?,,False,True,03,check,,"03,14,16"
+holdout,Phone Health Check,answer,מה ההבדל בין הודעת בדיקה שלא הגיעה לבין הודעה שהגיעה בלי תשובה?,What is the difference between a test message that didn't arrive and a message that arrived without a response?,False,True,,,,"03,16,20"
+holdout,Phone Health Check,answer,What is the difference between a health-check message that never arrives and one that arrives without a reply?,,False,True,06,check,,"03,16,20"
+holdout,Phone Health Check,answer,הטלפון מופיע כפעיל אבל קיבלתי התראה שבדיקת התקינות נכשלה. מה עושים?,The phone appears active but I received a notification that the daily health check failed. What do I do?,False,True,"03,14",check,,"16,20"
+holdout,Phone Health Check,answer,My phone shows as active but the health check failed. What should I do?,,False,True,03,check,,"16,20"
+holdout,Phone Health Check,answer,האם אקבל התראת כשל אם WhatsApp עצמה דחתה את הודעת הבדיקה?,Will I receive a failure notification if WhatsApp itself rejects the test message?,False,True,"03,14",,,03
+holdout,Phone Health Check,answer,Will I receive a failure alert if WhatsApp itself rejects the test message?,,False,True,03,,,03
+holdout,"Templates, Settings and Plans",answer,מה חובה למלא בתבנית חדשה ואילו חלקים אפשר להשאיר ריקים?,What is required to fill in a new template and which parts can be left blank?,False,True,08,new,,08
+holdout,"Templates, Settings and Plans",answer,"Which part of a new template is required, and which parts can be left empty?",,False,True,08,new,,08
+holdout,"Templates, Settings and Plans",answer,מה מגבלת האורך בתבנית חדשה וכמה כפתורים אפשר להוסיף?,What is the length limit for a new template and how many buttons can be added?,False,True,"06,08",new,,08
+holdout,"Templates, Settings and Plans",answer,"What are the template length limits, and how many buttons can I add?",,False,True,"06,08",new,,08
+holdout,"Templates, Settings and Plans",answer,בחרתי UTILITY בתבנית עם משפט שיווקי. למה Meta עלולה לדחות אותה?,I chose UTILITY in the template with a marketing sentence. Why might Meta reject it?,False,True,08,,,08
+holdout,"Templates, Settings and Plans",answer,Why might Meta reject a UTILITY template that contains marketing copy?,,False,True,08,,,08
+holdout,"Templates, Settings and Plans",answer,הוספתי משתנה לתבנית. איך בודקים לפני שליחה אם חסרה לו דוגמה?,I added a variable to the template. How do I check before sending if it's missing an example?,False,True,"06,08",check,,08
+holdout,"Templates, Settings and Plans",answer,How can I tell before submitting a template whether a variable is missing an example?,,False,True,"06,08",,,08
+holdout,"Templates, Settings and Plans",answer,מה פירוש Not sent ליד התראה שכבר מופיעה במערכת?,What does Not sent mean next to an alert that already appears in the system?,False,True,,,,14
+holdout,"Templates, Settings and Plans",answer,What does Not sent mean on a notification already visible in the app?,,False,True,14,,,14
+holdout,"Templates, Settings and Plans",answer,מה אומר canary בתג האחרון של שורת התראה?,What does canary mean in the last tag of a System notification?,False,True,14,,,"03,14"
+holdout,"Templates, Settings and Plans",answer,What does canary mean in the last chip of a notification row?,,False,True,14,,,"03,14"
+holdout,"Templates, Settings and Plans",answer,"איך מסמנים התראה כנקראה, ואפשר לשחזר אחרי Clear all?","How do you mark a notification as read, and can it be restored after Clear all?",False,True,14,,,14
+holdout,"Templates, Settings and Plans",answer,"How do I mark a notification as read, and can I undo Clear all?",,False,True,14,,,14
+holdout,"Templates, Settings and Plans",answer,איפה פותחים את תפריט החשבון ואילו פעולות מופיעות בו?,Where do you open the Account menu and what actions appear in it?,False,True,"02,06",,,14
+holdout,"Templates, Settings and Plans",answer,"Where do I open the account menu, and what actions does it contain?",,False,True,"02,06",,,14
+holdout,"Templates, Settings and Plans",answer,מתי מודיעים על התייקרות במסלול החודשי ומה מופיע בהודעה?,When is the price increase for the monthly plan announced and what appears in the notification?,False,True,"14,25",,,25
+holdout,"Templates, Settings and Plans",answer,"When am I notified of a monthly plan price increase, and what does the notice show?",,False,True,25,,,25
+holdout,"Templates, Settings and Plans",answer,מה ההבדל בין עלייה לירידה במחיר המסלול שכבר פעיל החודש?,What is the difference between an increase and a decrease in the price of a plan that is already active this month?,False,True,25,,,25
+holdout,"Templates, Settings and Plans",answer,How do a price increase and decrease affect the monthly plan that is already active?,,False,True,25,,,25
+holdout,"Templates, Settings and Plans",answer,מה קורה לדקות שכבר חויבו אם תעריף ההשכרה משתנה?,What happens to minutes that have already been billed if the rental rate changes?,False,True,20,edit,,"20,25"
+holdout,"Templates, Settings and Plans",answer,What happens to already billed minutes if the rental rate changes?,,False,True,20,edit,,"20,25"
+holdout,Playback and Live Calls,answer,"איך פותחים Simulation בפועל, והאם יש מתג בין המצבים?","How do you start a Simulation in practice, and is there a switch between modes?",False,True,07,run,,07
+holdout,Playback and Live Calls,answer,"How do I open Simulation, and is there a switch between modes?",,False,True,07,,,07
+holdout,Playback and Live Calls,answer,בסימולציה כתבתי הודעה והופיע Received. זו תשובה של הבוט?,In the simulation I wrote a message and it appeared Received. Is this a response from the bot?,False,True,"04,07",,,07
+holdout,Playback and Live Calls,answer,I typed in Simulation and saw Received. Is that a reply from the bot?,,False,True,"04,06,07",,,07
+holdout,Playback and Live Calls,answer,מה הטווח להקלטה ומה משך ברירת המחדל?,What is the recording range and what is the default duration?,False,True,07,,,07
+holdout,Playback and Live Calls,answer,What is the Recording duration range and default?,,False,True,07,,,07
+holdout,Playback and Live Calls,answer,למה Start Recording מושבת אחרי שבחרתי תבנית פתיחה?,Why is Start Recording disabled after I selected an opening template?,False,True,"07,08","run,grey",,07
+holdout,Playback and Live Calls,answer,Why is Start Recording disabled after I select an opening template?,,False,True,"07,08","run,grey",,07
+holdout,Playback and Live Calls,answer,"איך פותחים הקלטה בלי הודעת פתיחה, ומה קורה כשחלון WhatsApp סגור?","How do you start a recording without an opening message, and what happens when the WhatsApp window is closed?",False,True,"03,07",run,,07
+holdout,Playback and Live Calls,answer,"How can I start a recording without an opening message, and what if the WhatsApp window is closed?",,False,True,"03,07",run,,07
+holdout,Playback and Live Calls,answer,למה אי אפשר להקליד מיד כשמתחילה הקלטה עם תבנית?,Why can’t I type immediately when a recording starts with a template?,False,True,"07,08",run,,07
+holdout,Playback and Live Calls,answer,Why can’t I type immediately after starting a recording with a template?,,False,True,"07,08",run,,07
+holdout,Playback and Live Calls,answer,מה אומר שעון אדום בזמן שיחת Recording?,What does a red clock mean during a Recording conversation?,False,True,"07,12",,,10
+holdout,Playback and Live Calls,answer,What does a red countdown mean during a Recording call?,,False,True,"07,11",,,10
+holdout,Playback and Live Calls,answer,איפה פותחים צפייה חיה בשיחה שאני רוצה להתחיל עכשיו?,Where do I open a live Playback of a call I want to start now?,False,True,"07,11",run,,10
+holdout,Playback and Live Calls,answer,Where do I open a live view for a call I want to start now?,,False,True,11,run,,10
+holdout,API Explorer,answer,"איפה נפתח הטופס כשבוחרים endpoint, ומה מופיע בכותרת הקבוצה?","Where do we open the form when selecting an endpoint, and what appears in the group header title?",False,True,18,,,18
+holdout,API Explorer,answer,"Where does an endpoint form open, and what does each group heading show?",,False,True,18,,,18
+holdout,API Explorer,answer,"לפי אילו שדות מסנן API Explorer, ולמה cron מוצא פעולות תזמון גם כשהמילה אינה בנתיב?","According to which fields does the API Explorer filter, and why does cron find scheduled actions even when the word isn't in the path?",False,True,"09,18",filter,,18
+holdout,API Explorer,answer,"Which fields does the API Explorer filter search, and why can cron find schedules without appearing in the path?",,False,True,"09,18",filter,,18
+holdout,API Explorer,answer,מה ההבדל בין PUT ל־PATCH ב־API Explorer?,What is the difference between PUT and PATCH in the API Explorer?,False,True,18,,,18
+holdout,API Explorer,answer,How does API Explorer distinguish PUT from PATCH?,,False,True,18,,,18
+holdout,API Explorer,answer,"מה מוצג בתג ההרשאה, ומה מעתיק הכפתור לידו?","What is displayed in the permission tag, and what does the button next to it copy?",False,True,06,,,18
+holdout,API Explorer,answer,"What does the authorization badge show, and what does the button beside it copy?",,False,True,06,,,18
+holdout,API Explorer,answer,האם המדידה במילישניות ב־API Explorer מייצגת את זמן העיבוד בשרת?,Does the measurement in milliseconds in the API Explorer represent the server processing time?,False,True,18,,,18
+holdout,API Explorer,answer,Does the millisecond timing in API Explorer represent server processing time?,,False,True,18,,,18
+holdout,API Explorer,answer,"מה מסמן כוכבית אדומה, ומה קורה לפרמטר שאילתה שנשאר ריק?","What does a red asterisk indicate, and what happens to a query parameter that remains empty?",False,True,,,,18
+holdout,API Explorer,answer,"What does a red asterisk mean, and what happens to a blank query parameter?",,False,True,,,,18
+holdout,"Sign-in, Phones, Templates and Unsubscribe",answer,"מה קובע את שפת הקישור לכניסה, לאישור חשבון או לאיפוס סיסמה?","What determines the link language for login, account verification, or password reset?",False,True,"02,14,22",,,02
+holdout,"Sign-in, Phones, Templates and Unsubscribe",answer,"What determines the language of sign-in, confirmation, or password-reset emails?",,False,True,"02,22,24",,,02
+holdout,"Sign-in, Phones, Templates and Unsubscribe",answer,נרשמתי ועכשיו כתוב Please verify your email before logging in. מה צריך לעשות?,Please verify your email before logging in. What do I need to do?,False,True,24,,,02
+holdout,"Sign-in, Phones, Templates and Unsubscribe",answer,I signed up and now see Please verify your email before logging in. What should I do?,,False,True,24,,,02
+holdout,"Sign-in, Phones, Templates and Unsubscribe",answer,פתחתי סימנייה ללשונית SMS של טלפון בבעלותי. למה נפתח Calls?,I opened a bookmark for the SMS tab of my owned phone. Why did Calls open?,False,True,"03,11,21",,,03
+holdout,"Sign-in, Phones, Templates and Unsubscribe",answer,Why does my SMS-tab bookmark for a phone I own open Calls?,,False,True,"03,11,21",,,03
+holdout,"Sign-in, Phones, Templates and Unsubscribe",answer,מה מציג מונה השכירות בכותרת מסך הטלפון?,What does the rental counter in the phone screen header display?,False,True,"03,20",,,"03,20"
+holdout,"Sign-in, Phones, Templates and Unsubscribe",answer,What does the rental meter in the phone screen header show?,,False,True,"03,20",,,"03,20"
+holdout,"Sign-in, Phones, Templates and Unsubscribe",answer,"למה New template מושבת כשבורר הטלפונים על --ALL--, אף שאפשר לערוך שורות?","Why is a New template disabled when the phone selector is on --ALL--, even though rows can be edited?",False,True,"03,08","new,grey",,08
+holdout,"Sign-in, Phones, Templates and Unsubscribe",answer,Why is New template disabled under --ALL-- even though row actions are available?,,False,True,08,"new,grey",,08
+holdout,"Sign-in, Phones, Templates and Unsubscribe",answer,מה קורה לזמינות תבנית בתרחישים כשבוחרים pause בעמודת Status?,What happens to a template's availability in scenarios when you choose Pause in the Status column?,False,True,"05,08",check,,08
+holdout,"Sign-in, Phones, Templates and Unsubscribe",answer,What happens to scenario availability when I select pause in the Status column?,,False,True,05,check,,08
+holdout,"Sign-in, Phones, Templates and Unsubscribe",answer,"אם אשנה ידנית את הסטטוס ל־approved בטלפון Cloud API, האם Meta תאשר את התבנית?","If I manually change the status to approved in the Cloud API on the phone, will Meta approve the template?",False,True,"03,08,18","check,edit",,08
+holdout,"Sign-in, Phones, Templates and Unsubscribe",answer,Does manually setting approved on a Cloud API phone grant Meta approval?,,False,True,"03,18",,,08
+holdout,"Sign-in, Phones, Templates and Unsubscribe",answer,"למה Test מושבת בתבנית Pending, והאם צריך לפרסם אותה לפני בדיקה?","Why is Test disabled in the Pending template, and do I need to publish it before testing?",False,True,08,"publish,grey",,08
+holdout,"Sign-in, Phones, Templates and Unsubscribe",answer,"Why is Test disabled for a Pending template, and must I publish before testing?",,False,True,08,"publish,grey",,08
+holdout,"Sign-in, Phones, Templates and Unsubscribe",answer,האם סיום שכירות מנתק את הטלפון מ־WhatsApp?,Does stopping the rental disconnect the phone from WhatsApp?,False,True,"03,20",end,,20
+holdout,"Sign-in, Phones, Templates and Unsubscribe",answer,Does ending the rental unlink the phone from WhatsApp?,,False,True,"03,20",end,,20
+holdout,"Sign-in, Phones, Templates and Unsubscribe",answer,מה מופיע כשפותחים שוב קישור הסרה אחרי שכבר אישרתי ביטול הרשמה?,What appears when opening a removal link again after already confirming unsubscription?,False,True,,,,23
+holdout,"Sign-in, Phones, Templates and Unsubscribe",answer,What appears if I reopen an unsubscribe link after confirming the unsubscribe?,,False,True,23,,,23
+holdout,"Sign-in, Phones, Templates and Unsubscribe",answer,קישור ההסרה מציג This link is invalid or broken. האם הוא פג תוקף?,This link is invalid or broken. Has it expired?,False,True,,,,23
+holdout,"Sign-in, Phones, Templates and Unsubscribe",answer,Does This link is invalid or broken mean the unsubscribe link expired?,,False,True,23,,,23
+holdout,"Sign-in, Phones, Templates and Unsubscribe",answer,איך נראה דף הסרה כשמוצגות בו שתי שפות?,How does the removal page look when two languages are displayed?,False,True,22,,,23
+holdout,"Sign-in, Phones, Templates and Unsubscribe",answer,How does the unsubscribe page display two languages?,,False,True,"22,23",,,23
+holdout,Rental Connectivity,answer,למה מופיע Remove from rental במקום Disconnect או Reconnect בכרטיס הטלפון השכור?,Why does Remove from rental appear instead of Disconnect or Reconnect on the rented phone card?,False,True,"03,20","end,delete",,20
+holdout,Rental Connectivity,answer,Why does a rented phone show Remove from rental instead of Disconnect or Reconnect?,,False,True,"03,20","end,delete",,20
+holdout,Rental Connectivity,answer,"מה מציין תג Verified בגלריית השכירות, ומי מטפל במכשיר שלא אומת?","What does the Verified tag indicate in the rental gallery, and who handles an unverified device?",False,True,"03,20",,,20
+holdout,Rental Connectivity,answer,"What does the Verified badge mean in the rental gallery, and who handles an unverified handset?",,False,True,20,,,20
+holdout,Metered Rentals and System Notifications,answer,"כמה עולה שכירות של 2 שעות ו־14 דקות בתעריף של 5 דולר לשעה, בלי זמן חינמי?","How much does renting a phone for 2 hours and 14 minutes cost at a rate of $5 per hour, without free time?",False,True,"03,20",,,20
+holdout,Metered Rentals and System Notifications,answer,What does a 2-hour 14-minute rental cost at $5 per hour without free time?,,False,True,20,,,20
+holdout,Metered Rentals and System Notifications,answer,"שכירות שהתחילה לפני חצות בסוף החודש ונמשכה לחודש הבא — האם היא מופיעה בחשבון החודשי, ומאיפה יורד התשלום?","Does a rental that started before midnight at the end of the month and continued into the next month appear on the monthly bill, and where does the payment come from?",False,True,"20,25",end,,"20,25"
+holdout,Metered Rentals and System Notifications,answer,"A rental runs past the end of the month. Does it appear on a monthly bill, and where is it paid from?",,False,True,20,"run,end",,"20,25"
+holdout,Metered Rentals and System Notifications,answer,"חויבתי 60 דקות ב־5 דולר לשעה, עוד 30 דקות ב־10 לשעה, ועוד 15 דקות ב־2 לשעה. מה הסכום?","I was billed 60 minutes at $5 per hour, another 30 minutes at $10 per hour, and another 15 minutes at $2 per hour. What is the total amount?",False,True,,,,20
+holdout,Metered Rentals and System Notifications,answer,"I was billed 60 minutes at $5/hour, 30 minutes at $10/hour, and 15 minutes at $2/hour. What is the total?",,False,True,,,,20
+holdout,Metered Rentals and System Notifications,answer,איך מחפשים מכשיר בגלריית Rent ואיך יודעים איזה מכשיר אני שוכר כרגע?,How do you search for a device in the Rent gallery and how do you know which device you are renting right now?,False,True,"03,20",filter,,20
+holdout,Metered Rentals and System Notifications,answer,How do I find a handset in the Rent gallery and identify the phone I am renting?,,False,True,"03,20",filter,,20
+holdout,Metered Rentals and System Notifications,answer,מה מוצג בדיאלוג Rent והאם הכרטיס מחויב כשמאשרים?,What is displayed in the Rent dialog and is the card charged when confirming?,False,True,20,,,20
+holdout,Metered Rentals and System Notifications,answer,"What does the Rent dialog show, and is the card charged when I confirm?",,False,True,20,,,20
+holdout,Metered Rentals and System Notifications,answer,האם פתיחת קישור העצירה ב־SMS מסיימת מיד את השכירות?,Does opening the stop link in SMS immediately end the rental?,False,True,"20,21,23",end,,20
+holdout,Metered Rentals and System Notifications,answer,Does opening the SMS stop link immediately stop the rental?,,False,True,"20,21,23",,,20
+holdout,Metered Rentals and System Notifications,answer,מה קורה לטלפון ולחיוב בכניסת שבת או יום טוב אם בחרתי מדיניות שבת ועיר?,What happens to the rented phone and billing when Shabbat or Yom Tov begins if I selected Shabbat policy and city?,False,True,"03,20,25,26",,,"20,26"
+holdout,Metered Rentals and System Notifications,answer,What happens to the phone and billing when Shabbat or Yom Tov begins under a city-based Shabbat policy?,,False,True,"03,25,26",,,"20,26"
+holdout,Metered Rentals and System Notifications,answer,"אם סימנתי שישי ושבת ב־Weekend, האם הטלפון השכור מקבל 48 שעות ללא חיוב?","If I marked Friday and Shabbat in Weekend, does the rented phone get 48 hours without charge?",False,True,"03,20,26",,,"20,26"
+holdout,Metered Rentals and System Notifications,answer,Does selecting Friday and Saturday as Weekend days give me 48 free rental hours?,,False,True,"20,26",,,"20,26"
+holdout,Metered Rentals and System Notifications,answer,כיביתי התראות במייל. האם עדיין יישלחו אליי התראות System?,I turned off email notifications. Will I still receive System notifications?,False,True,"14,24",,,14
+holdout,Metered Rentals and System Notifications,answer,Will System notifications still be emailed if I turn notification emails off?,,False,True,"14,24",,,14
+holdout,Metered Rentals and System Notifications,answer,אילו אירועים יוצרים התראת System?,What events trigger a System notification?,False,True,14,,,"14,20"
+holdout,Metered Rentals and System Notifications,answer,Which events create a System notification?,,False,True,14,new,,"14,20"
+holdout,Metered Rentals and System Notifications,answer,"איך מזהים התראת System שלא נקראה בפעמון, ובאיזו שפה מגיעה התראת Canary?","How do I identify an unread System notification in the bell, and in what language does the Canary notification arrive?",False,True,"14,22",,,14
+holdout,Metered Rentals and System Notifications,answer,"How is an unread System notification identified in the bell, and what language do Canary notifications use?",,False,True,"14,22",,,14
+holdout,Metered Rentals and System Notifications,answer,"לפי איזה אזור זמן מחושב תזמון ל־09:00, ולמה תזמון ישן יכול לזוז?","What timezone is used to calculate the schedule for 09:00, and why can an old schedule shift?",False,True,09,,,09
+holdout,Metered Rentals and System Notifications,answer,"Which time zone does a 9:00 schedule use, and why might an older schedule fire at a different hour?",,False,True,09,,,09
+holdout,Metered Rentals and System Notifications,answer,"למה מספר הדקות שחויבו קטן מזמן השכירות, ואיפה בודקים אותו?","Why is the number of minutes billed less than the rental time, and where can I check it?",False,True,"03,20",check,,"20,26"
+holdout,Metered Rentals and System Notifications,answer,"Why are billed minutes fewer than the elapsed rental minutes, and where can I check them?",,False,True,20,check,,"20,26"
+holdout,Rest Policy,answer,"לבוט יש מדיניות שבת משלו, ובחשבון שבת כבויה. האם ההשכרה מקבלת בונוס?","Does the bot have its own Shabbat policy, and with Shabbat disabled on the account, does the rental receive a bonus?",False,True,"02,04,20,26",grey,,26
+holdout,Rest Policy,answer,"My bot has its own Shabbat policy, but Shabbat is off on my account. Does my rental get the bonus?",,False,True,"02,04,20,26",,,26
+holdout,Rest Policy,answer,איפה רואים מה השתנה במדיניות המנוחה ומתי?,Where can I see what has changed in the rest policy and when?,False,True,26,,,26
+holdout,Rest Policy,answer,Where can I see what changed in a rest policy and when?,,False,True,26,,,26
+holdout,Rest Policy,answer,האם שמירה בלי שינוי או החלה על כל הבוטים מוסיפה רשומה להיסטוריה?,Does saving without changes or applying to all bots add a record to history?,False,True,"04,11","new,edit",,26
+holdout,Rest Policy,answer,Does saving without changes or applying a policy to all bots add history entries?,,False,True,"04,11","new,edit",,26
+holdout,Rest Policy,answer,מה זה בונוס שבת?,What is Shabbat rental bonus?,False,True,"20,26",,,"20,26"
+holdout,Rest Policy,answer,What is the Shabbat bonus?,,False,True,26,,,"20,26"
+dev,ambig,clarify,איך מוסיפים חדש?,How do I add a new one?,True,True,,new,"03 Phone, 13 Load test, 04 Bot (agent), 08 Template, 05 Scenario, 09 Schedule","04,05,08,09,13"
+dev,ambig,clarify,איפה רואים את הסטטוס?,Where can I see the status?,True,True,,check,"08 Template, 11 Finished call, 09 Schedule, 24 Mail, 03 Phone, 12 Chat","03,04,05,08,13"
+dev,ambig,clarify,איך מסננים את הרשימה?,How do you filter the list?,True,True,,filter,"11 Finished call, 09 Schedule, 08 Template, 21 SMS, 04 Bot (agent), 06 Scenario steps","08,09,21"
+dev,ambig,clarify,איך מחפשים?,How do you search?,True,True,,filter,"21 SMS, 04 Bot (agent), 24 Mail, 11 Finished call, 18 API Explorer, 06 Scenario steps","04,21,24"
+dev,ambig,clarify,איך מוחקים?,How do I delete?,True,True,,delete,"03 Phone, 13 Load test, 05 Scenario, 08 Template, 04 Bot (agent), 20 Rented phones","03,04,05,08"
+dev,ambig,clarify,למה זה אפור?,Why is it gray?,True,True,,grey,"03 Phone, 05 Scenario, 13 Load test","03,04,05,20"
+dev,ambig,clarify,איך מפעילים את זה עכשיו?,How do I activate this now?,True,True,,run,"09 Schedule, 07 Playback, 13 Load test","07,09,13"
+dev,ambig,clarify,איך עורכים?,How do I edit?,True,True,,edit,"05 Scenario, 04 Bot (agent), 14 Settings, 22 Languages, 25 Plan and billing, 26 Rest","04,05,14"
+dev,ambig,clarify,How do I add a new one?,,True,True,,new,"03 Phone, 13 Load test, 04 Bot (agent), 05 Scenario, 08 Template, 09 Schedule","04,05,08,09,13"
+dev,ambig,clarify,How do I delete it?,,True,True,,delete,"13 Load test, 03 Phone, 05 Scenario, 20 Rented phones, 04 Bot (agent), 08 Template","03,04,05,08"
+dev,ambig,clarify,Where do I see the status?,,True,True,,check,"03 Phone, 11 Finished call, 08 Template, 09 Schedule, 24 Mail, 13 Load test","03,04,05,08,13"
+dev,ambig,clarify,How do I run it now?,,True,True,,run,"09 Schedule, 13 Load test, 07 Playback","07,09,13"
+holdout,ambig,clarify,איך מפרסמים?,How do I publish?,True,True,,publish,"05 Scenario, 08 Template","05,08"
+holdout,ambig,clarify,איך מריצים?,How do I run it?,True,True,,run,"13 Load test, 09 Schedule, 07 Playback","07,09,13"
+holdout,ambig,clarify,מה אומר הסטטוס הזה?,What does this status mean?,True,False,,check,"24 Mail, 08 Template, 11 Finished call, 09 Schedule, 26 Rest, 20 Rented phones","03,04,05,08,13"
+holdout,ambig,clarify,איך מנתקים?,How do I disconnect?,True,True,,end,"03 Phone, 20 Rented phones","03,20"
+holdout,ambig,clarify,איפה רואים את התוצאות?,Where can I see the results?,False,False,,,,"11,13"
+holdout,ambig,clarify,איך מבטלים?,How do I cancel?,True,False,,end,"03 Phone, 20 Rented phones","05,20,25"
+holdout,ambig,clarify,איך בודקים שזה מחובר?,How do you check that it's connected?,True,True,,check,"03 Phone, 20 Rented phones, 04 Bot (agent), 05 Scenario, 08 Template, 09 Schedule","03,04,20"
+holdout,ambig,clarify,איך יוצרים אחד חדש?,How do you create a new one?,True,True,,new,"09 Schedule, 13 Load test, 05 Scenario, 08 Template, 04 Bot (agent), 03 Phone","04,05,08,09,13"
+holdout,ambig,clarify,How do I publish it?,,True,True,,publish,"05 Scenario, 08 Template","05,08"
+holdout,ambig,clarify,How do I search?,,True,True,,filter,"24 Mail, 21 SMS, 04 Bot (agent), 18 API Explorer, 06 Scenario steps, 08 Template","04,21,24"
+holdout,ambig,clarify,How do I disconnect it?,,True,True,,end,"03 Phone, 20 Rented phones","03,20"
+holdout,ambig,clarify,Where are the results?,,False,False,,,,"11,13"
