@@ -1,0 +1,187 @@
+[
+  {
+    "id": "TW01",
+    "chapter": "27-team",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "איפה מזמינים חבר ל־Workspace, וכמה זמן קישור ההזמנה תקף?",
+      "en": "Where do I invite a teammate to a workspace, and how long is the invitation link valid?"
+    },
+    "relevant": {
+      "27-team.md::7::0": 3,
+      "record::27-team#users-and-invitations": 1,
+      "27-team.md::8::0": 3,
+      "record::invite-user": 1
+    },
+    "expected": {
+      "he": "כבעלים, פתח Phones → Users, לחץ Invite user והזן כתובת דוא״ל והרשאה. הקישור תקף ל־7 ימים, לשימוש אחד ורק לכתובת שאליה נשלח.",
+      "en": "As the owner, open Phones → Users, select Invite user, and enter an email address and role. The link is valid for seven days, can be used once, and works only for the invited address."
+    }
+  },
+  {
+    "id": "TW02",
+    "chapter": "27-team",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "האם חבר עם Read & write יכול לפרסם תרחיש ולהוסיף טלפון או ליצור תבנית?",
+      "en": "Can a Read & write member publish a scenario, add a phone, or create a template?"
+    },
+    "relevant": {
+      "27-team.md::2::0": 3,
+      "record::27-team#three-permissions": 1,
+      "27-team.md::2::1": 3
+    },
+    "expected": {
+      "he": "חבר עם Read & write יכול לפרסם תרחישים. רק הבעלים יכול להוסיף טלפונים וליצור תבניות. חבר צוות יכול להשתמש בתבניות שכבר פורסמו.",
+      "en": "A Read & write member can publish scenarios. Only the owner can add phones and create templates. Members can use templates that have already been published."
+    }
+  },
+  {
+    "id": "TW03",
+    "chapter": "27-team",
+    "category": "edge_case",
+    "intent": "explain",
+    "queries": {
+      "he": "אם אשבית גישה של חבר צוות, האם התרחישים שיצר יימחקו?",
+      "en": "If I deactivate a team member, are the scenarios they created deleted?"
+    },
+    "relevant": {
+      "27-team.md::9::0": 3
+    },
+    "expected": {
+      "he": "לא. הגישה שלו נפסקת מיד, התרחישים שיצר נשארים, והוא מופיע ברשימה כ־Inactive. אפשר להחזיר את הגישה באמצעות Activate.",
+      "en": "No. Their access stops immediately, the scenarios they created remain, and they are listed as Inactive. Activate restores their access."
+    }
+  },
+  {
+    "id": "TW04",
+    "chapter": "27-team",
+    "category": "edge_case",
+    "intent": "explain",
+    "queries": {
+      "he": "אם חבר עם Read & write מוחק התראה מהפעמון, האם היא נעלמת גם לשאר הצוות?",
+      "en": "If a Read & write member deletes a bell notification, does it disappear for the rest of the team too?"
+    },
+    "relevant": {
+      "27-team.md::4::0": 3,
+      "27-team.md::2::0": 3,
+      "record::27-team#three-permissions": 1
+    },
+    "expected": {
+      "he": "כן. ההתראות משותפות ל־Workspace, ולכן מחיקה מסירה את ההתראה אצל כל חברי הסביבה.",
+      "en": "Yes. Notifications are shared across the workspace, so deleting one removes it for everyone in that workspace."
+    }
+  },
+  {
+    "id": "TW05",
+    "chapter": "02-signing-in",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "מה מציין התג Last used במסך הכניסה, ואיזה מידע נשמר בדפדפן?",
+      "en": "What does Last used mean on the sign-in screen, and what information is stored in the browser?"
+    },
+    "relevant": {
+      "02-signing-in.md::2::0": 3,
+      "record::02-signing-in#signing-in": 1
+    },
+    "expected": {
+      "he": "התג מסמן את שיטת הכניסה האחרונה שהצליחה בדפדפן הזה. נשמרת רק השיטה — Google, GitHub או דוא״ל — בלי שם ובלי כתובת דוא״ל.",
+      "en": "The badge marks the last successful sign-in method in that browser. Only the method is stored — Google, GitHub, or email — without a name or email address."
+    }
+  },
+  {
+    "id": "TW06",
+    "chapter": "02-signing-in",
+    "category": "edge_case",
+    "intent": "explain",
+    "queries": {
+      "he": "אם הזנתי סיסמה שגויה או ביטלתי כניסה עם Google, האם Last used משתנה?",
+      "en": "Does Last used change if I enter the wrong password or cancel Google sign-in?"
+    },
+    "relevant": {
+      "02-signing-in.md::2::0": 3,
+      "record::02-signing-in#signing-in": 1
+    },
+    "expected": {
+      "he": "לא. התג מתעדכן רק אחרי כניסה מוצלחת, ולכן שני המקרים משאירים את התג כפי שהיה.",
+      "en": "No. The badge updates only after a successful sign-in, so neither event changes it."
+    }
+  },
+  {
+    "id": "TW07",
+    "chapter": "02-signing-in",
+    "category": "edge_case",
+    "intent": "explain",
+    "queries": {
+      "he": "ביקשתי Magic Link בדפדפן אחד ופתחתי אותו בדפדפן אחר. איזה דפדפן יעדכן את Last used?",
+      "en": "I requested a magic link in one browser and opened it in another. Which browser updates Last used?"
+    },
+    "relevant": {
+      "02-signing-in.md::2::0": 3,
+      "record::02-signing-in#signing-in": 1
+    },
+    "expected": {
+      "he": "התג שייך לדפדפן שקיבל את הסשן לאחר כניסה מוצלחת. הדפדפן שהזמין את הקישור שומר על התג הקודם אם פתחת את הקישור בדפדפן אחר.",
+      "en": "The badge belongs to the browser that receives the session after a successful sign-in. The browser that requested the link keeps its previous badge if you open the link in a different browser."
+    }
+  },
+  {
+    "id": "TW08",
+    "chapter": "27-team",
+    "category": "usage",
+    "intent": "how_to",
+    "queries": {
+      "he": "מתי בורר ה־Workspace מופיע אחרי הכניסה, ואיך פותחים אותו שוב כדי לעבור לסביבה אחרת?",
+      "en": "When does the workspace picker appear after sign-in, and how do I reopen it to switch workspaces?"
+    },
+    "relevant": {
+      "27-team.md::6::0": 3,
+      "record::27-team#choosing-which-application-you-are-in": 1,
+      "record::choose-application": 1
+    },
+    "expected": {
+      "he": "הבורר מופיע אחרי כניסה רק אם החשבון שייך ליותר מסביבה אחת. כדי לעבור בהמשך, פתח Applications בתפריט הפרופיל ובחר סביבה. העמוד ייטען מחדש.",
+      "en": "The picker appears after sign-in only if the account belongs to more than one workspace. To switch later, open Applications in the profile menu and choose a workspace. The page reloads."
+    }
+  },
+  {
+    "id": "TW09",
+    "chapter": "27-team",
+    "category": "concept",
+    "intent": "explain",
+    "queries": {
+      "he": "אפשר לעבוד בשני Workspaces במקביל בשתי לשוניות, ומה קורה כשסוגרים אחת מהן?",
+      "en": "Can I work in two workspaces simultaneously in two browser tabs, and what happens when I close one?"
+    },
+    "relevant": {
+      "27-team.md::6::0": 3,
+      "record::27-team#choosing-which-application-you-are-in": 1
+    },
+    "expected": {
+      "he": "כן. כל לשונית שומרת בחירת Workspace משלה. סגירת לשונית מוחקת את הבחירה של אותה לשונית.",
+      "en": "Yes. Each browser tab keeps its own workspace selection. Closing a tab clears the selection for that tab."
+    }
+  },
+  {
+    "id": "TW10",
+    "chapter": "27-team",
+    "category": "edge_case",
+    "intent": "explain",
+    "queries": {
+      "he": "מה קורה אם הבעלים מסיר את הגישה שלי בזמן שאני עובד ב־Workspace משותף?",
+      "en": "What happens if the owner removes my access while I am working in a shared workspace?"
+    },
+    "relevant": {
+      "27-team.md::6::0": 3,
+      "record::27-team#choosing-which-application-you-are-in": 1,
+      "27-team.md::5::0": 3
+    },
+    "expected": {
+      "he": "הבקשה הבאה נכשלת, המערכת מחזירה אותך ל־Workspace שבבעלותך ומציגה הודעה שהגישה לסביבה הקודמת הוסרה.",
+      "en": "The next request fails, the system returns you to your own workspace, and a notice says that you no longer have access to the previous workspace."
+    }
+  }
+]
