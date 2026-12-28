@@ -1,0 +1,331 @@
+{
+  "$namespace": "guide",
+  "guideWizRecord": {
+    "en": "Record a conversation with the bot? The scenario is built from it.",
+    "he": "להקליט שיחה עם הבוט? התרחיש ייבנה ממנה."
+  },
+  "guideWizRecordYes": {
+    "en": "Yes, record",
+    "he": "כן, להקליט"
+  },
+  "guideWizRecordNo": {
+    "en": "No, build it with questions",
+    "he": "לא, לבנות עם שאלות"
+  },
+  "guideWizRecordGo": {
+    "en": "Start a recording from the scenario's Playback screen.",
+    "he": "מתחילים הקלטה ממסך ה־Playback של התרחיש."
+  },
+  "guideWizName": {
+    "en": "What is the scenario called?",
+    "he": "איך לקרוא לתרחיש?"
+  },
+  "guideWizEvent": {
+    "en": "Who opens the conversation?",
+    "he": "מי פותח את השיחה?"
+  },
+  "guideWizEventTrigger": {
+    "en": "The bot (Trigger)",
+    "he": "הבוט (Trigger)"
+  },
+  "guideWizEventScheduler": {
+    "en": "We do, on a schedule (Scheduler)",
+    "he": "אנחנו, לפי תזמון (Scheduler)"
+  },
+  "guideWizInterval": {
+    "en": "Wait between steps?",
+    "he": "המתנה בין צעדים?"
+  },
+  "guideWizDefault": {
+    "en": "Default",
+    "he": "ברירת מחדל"
+  },
+  "guideWizFirstSend": {
+    "en": "What do we send first? Pick its template in the designer afterwards.",
+    "he": "מה שולחים ראשון? את התבנית בוחרים אחר כך בעורך."
+  },
+  "guideWizExpectType": {
+    "en": "What does the bot send now?",
+    "he": "מה הבוט שולח עכשיו?"
+  },
+  "guideWizTypeText": {
+    "en": "Text",
+    "he": "טקסט"
+  },
+  "guideWizTypeMenu": {
+    "en": "Menu",
+    "he": "תפריט"
+  },
+  "guideWizTypeButtons": {
+    "en": "Buttons",
+    "he": "כפתורים"
+  },
+  "guideWizTypeSms": {
+    "en": "A code by SMS",
+    "he": "קוד ב־SMS"
+  },
+  "guideWizTypeMail": {
+    "en": "A code by mail",
+    "he": "קוד במייל"
+  },
+  "guideWizTypeAgent": {
+    "en": "A transfer to an agent",
+    "he": "העברה לנציג"
+  },
+  "guideWizDone": {
+    "en": "Done",
+    "he": "סיימתי"
+  },
+  "guideWizTextMatch": {
+    "en": "How should the reply be compared?",
+    "he": "איך להשוות את התשובה?"
+  },
+  "guideWizMatchExact": {
+    "en": "Exactly",
+    "he": "מדויק"
+  },
+  "guideWizMatchContain": {
+    "en": "Contains",
+    "he": "מכיל"
+  },
+  "guideWizMatchPattern": {
+    "en": "By a pattern",
+    "he": "לפי דפוס"
+  },
+  "guideWizMatchAny": {
+    "en": "Any message",
+    "he": "כל הודעה"
+  },
+  "guideWizTextValue": {
+    "en": "What is the message?",
+    "he": "מה ההודעה?"
+  },
+  "guideWizPatternDesc": {
+    "en": "Describe the message in words — the pattern is written for you.",
+    "he": "תאר את ההודעה במילים — הדפוס ייכתב בשבילך."
+  },
+  "guideWizMenuValue": {
+    "en": "What is the menu's title?",
+    "he": "מה כותרת התפריט?"
+  },
+  "guideWizMenuItems": {
+    "en": "What are the items? One per line, or separated by commas.",
+    "he": "מה הפריטים? אחד בשורה, או מופרדים בפסיקים."
+  },
+  "guideWizButtonsHeader": {
+    "en": "What is the text above the buttons?",
+    "he": "מה הטקסט מעל הכפתורים?"
+  },
+  "guideWizButtonsItems": {
+    "en": "What are the buttons? Up to 3, separated by commas.",
+    "he": "מה הכפתורים? עד 3, מופרדים בפסיקים."
+  },
+  "guideWizCapture": {
+    "en": "Which code should be caught?",
+    "he": "איזה קוד לתפוס?"
+  },
+  "guideWizCapture6": {
+    "en": "6 digits",
+    "he": "6 ספרות"
+  },
+  "guideWizCapture4": {
+    "en": "4 digits",
+    "he": "4 ספרות"
+  },
+  "guideWizCapture33": {
+    "en": "3+3 digits, like 123-456",
+    "he": "3+3 ספרות, כמו 123-456"
+  },
+  "guideWizCaptureOther": {
+    "en": "Something else — finish it in the designer",
+    "he": "משהו אחר — להשלים בעורך"
+  },
+  "guideWizAgentKind": {
+    "en": "Who takes over?",
+    "he": "מי מקבל את השיחה?"
+  },
+  "guideWizAgentHuman": {
+    "en": "A human agent",
+    "he": "נציג אנושי"
+  },
+  "guideWizAgentAi": {
+    "en": "An AI agent",
+    "he": "נציג AI"
+  },
+  "guideWizAgentUnknown": {
+    "en": "Not known",
+    "he": "לא ידוע"
+  },
+  "guideWizAgentMatch": {
+    "en": "How is the transfer recognised?",
+    "he": "איך מזהים את ההעברה?"
+  },
+  "guideWizAgentAny": {
+    "en": "By the next message, whatever it is",
+    "he": "לפי ההודעה הבאה, מה שלא תהיה"
+  },
+  "guideWizAgentFormat": {
+    "en": "By its text, like \"Transferring you to agent <?>\"",
+    "he": "לפי הטקסט, כמו \"Transferring you to agent <?>\""
+  },
+  "guideWizAgentFormatText": {
+    "en": "Write the transfer message, with <?> where the agent's name is.",
+    "he": "כתוב את הודעת ההעברה, עם <?> במקום שם הנציג."
+  },
+  "guideWizNeedName": {
+    "en": "Put exactly one <?> where the name is.",
+    "he": "צריך <?> אחד בדיוק במקום השם."
+  },
+  "guideWizAdvanced": {
+    "en": "Anything special for this step?",
+    "he": "משהו מיוחד בצעד הזה?"
+  },
+  "guideWizAdvancedYes": {
+    "en": "Yes — waiting, timeout, a wrong reply",
+    "he": "כן — המתנה, זמן, תשובה לא נכונה"
+  },
+  "guideWizNo": {
+    "en": "No",
+    "he": "לא"
+  },
+  "guideWizArrowBefore": {
+    "en": "Before this step?",
+    "he": "לפני הצעד הזה?"
+  },
+  "guideWizNothing": {
+    "en": "Nothing",
+    "he": "כלום"
+  },
+  "guideWizWaitUntil": {
+    "en": "Ignore replies that don't match",
+    "he": "להתעלם מתשובות שלא מתאימות"
+  },
+  "guideWizArrowMax": {
+    "en": "How many replies may be ignored?",
+    "he": "מכמה תשובות להתעלם לכל היותר?"
+  },
+  "guideWizOnFailure": {
+    "en": "If the reply is wrong?",
+    "he": "אם התשובה לא נכונה?"
+  },
+  "guideWizFailSkip": {
+    "en": "Skip to the next step",
+    "he": "לדלג לצעד הבא"
+  },
+  "guideWizFailRetry": {
+    "en": "Retry",
+    "he": "לנסות שוב"
+  },
+  "guideWizFailStop": {
+    "en": "Stop the scenario",
+    "he": "לעצור את התרחיש"
+  },
+  "guideWizRetryCount": {
+    "en": "How many attempts?",
+    "he": "כמה ניסיונות?"
+  },
+  "guideWizTtl": {
+    "en": "How long may this step wait? For example 2m30s.",
+    "he": "כמה זמן הצעד יחכה? למשל 2m30s."
+  },
+  "guideWizTtlNone": {
+    "en": "The scenario's interval",
+    "he": "כמו בתרחיש"
+  },
+  "guideWizSendKind": {
+    "en": "And what do we answer?",
+    "he": "ומה עונים?"
+  },
+  "guideWizSendText": {
+    "en": "Text",
+    "he": "טקסט"
+  },
+  "guideWizSendCode": {
+    "en": "A code card — finish it in the designer",
+    "he": "Code card — להשלים בעורך"
+  },
+  "guideWizSendMenu": {
+    "en": "Pick an item",
+    "he": "לבחור פריט"
+  },
+  "guideWizSendButton": {
+    "en": "Tap a button",
+    "he": "ללחוץ על כפתור"
+  },
+  "guideWizSendSms": {
+    "en": "Send the code from the SMS",
+    "he": "לשלוח את הקוד מה־SMS"
+  },
+  "guideWizSendMail": {
+    "en": "Send the code from the mail",
+    "he": "לשלוח את הקוד מהמייל"
+  },
+  "guideWizSendAgent": {
+    "en": "Write to the agent",
+    "he": "לכתוב לנציג"
+  },
+  "guideWizSendValue": {
+    "en": "What do we send?",
+    "he": "מה שולחים?"
+  },
+  "guideWizMenuPick": {
+    "en": "Which item?",
+    "he": "איזה פריט?"
+  },
+  "guideWizButtonPick": {
+    "en": "Which button?",
+    "he": "איזה כפתור?"
+  },
+  "guideWizAgentReply": {
+    "en": "What do we write to the agent? {{AgentName}} is the agent's name.",
+    "he": "מה כותבים לנציג? {{AgentName}} הוא שם הנציג."
+  },
+  "guideWizSendPause": {
+    "en": "A pause before sending? For example 5s.",
+    "he": "השהיה לפני השליחה? למשל 5s."
+  },
+  "guideWizNoPause": {
+    "en": "No pause",
+    "he": "בלי השהיה"
+  },
+  "guideWizBadTime": {
+    "en": "Write a time like 5s, 1m or 2m30s.",
+    "he": "כתוב זמן כמו 5s, 1m או 2m30s."
+  },
+  "guideWizBadNumber": {
+    "en": "Write a number.",
+    "he": "כתוב מספר."
+  },
+  "guideWizBadChoice": {
+    "en": "Pick one of the buttons.",
+    "he": "בחר אחד מהכפתורים."
+  },
+  "guideWizEmpty": {
+    "en": "Write something.",
+    "he": "כתוב משהו."
+  },
+  "guideWizFinishDesigner": {
+    "en": "To finish in the designer:",
+    "he": "להשלים בעורך:"
+  },
+  "guideWizWarnTemplate": {
+    "en": "Pick the template of the first message — publishing needs it.",
+    "he": "לבחור את התבנית של ההודעה הראשונה — בלי זה אי אפשר לפרסם."
+  },
+  "guideWizWarnCode": {
+    "en": "Write the code of the code card.",
+    "he": "לכתוב את הקוד של ה־Code card."
+  },
+  "guideWizWarnCapture": {
+    "en": "Set what the SMS or mail step catches.",
+    "he": "להגדיר מה צעד ה־SMS או המייל תופס."
+  },
+  "guideWizCopy": {
+    "en": "Copy",
+    "he": "העתק"
+  },
+  "guideWizDownload": {
+    "en": "Download .json",
+    "he": "הורד ‎.json"
+  }
+}
