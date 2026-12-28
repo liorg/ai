@@ -1,0 +1,61 @@
+﻿model,id,lang,verdict,recall,precision,valid,tries,ms,why
+gemma-3-12b,SJ01,he,correct,0.9,0.9,True,[0],10596,"recall 0.90 · precision 0.90 · seq ✓ · valid · miss: canvas[0].onFailure.action: expected 'stop', got '<missing>'"
+gemma-3-12b,SJ01,en,correct,0.9,0.9,True,[0],9028,"recall 0.90 · precision 0.90 · seq ✓ · valid · miss: canvas[0].onFailure.action: expected 'stop', got '<missing>'"
+gemma-3-12b,SJ02,he,correct,0.9,0.86,True,[0],13808,"recall 0.90 · precision 0.86 · seq ✓ · valid · miss: canvas[2].value: expected 'Invoice number', got 'response contains ""Invoice number""'; canvas[2].matchMode: "
+gemma-3-12b,SJ02,en,correct,1.0,0.95,True,[0],11849,recall 1.00 · precision 0.95 · seq ✓ · valid
+gemma-3-12b,SJ03,he,correct,1.0,0.95,True,[0],14862,recall 1.00 · precision 0.95 · seq ✓ · valid
+gemma-3-12b,SJ03,en,correct,1.0,0.95,True,[0],11380,recall 1.00 · precision 0.95 · seq ✓ · valid
+gemma-3-12b,SJ04,he,partial,0.84,0.84,True,[0],14679,"recall 0.84 · precision 0.84 · seq ✓ · valid · miss: canvas[0].matchMode: expected 'exact', got 'contain'; canvas[2].ttl.mins: expected 2, got '<missing>'; canv"
+gemma-3-12b,SJ04,en,wrong,0.53,0.77,False,"[1, 1]",13153,"recall 0.53 · precision 0.77 · seq ✗ · invalid: the request's text ""Processed"" is not in the file · miss: canvas[0].matchMode: expected 'exact', got 'contain'; "
+gemma-3-12b,SJ05,he,partial,0.72,0.92,True,[0],12833,"recall 0.72 · precision 0.92 · seq ✓ · valid · miss: arrowData.1.type: expected 'time', got '<missing>'; arrowData.1.mins: expected 0, got '<missing>'; arrowDat"
+gemma-3-12b,SJ05,en,partial,0.72,0.92,True,[0],10350,"recall 0.72 · precision 0.92 · seq ✓ · valid · miss: arrowData.1.type: expected 'time', got '<missing>'; arrowData.1.mins: expected 0, got '<missing>'; arrowDat"
+gemma-3-12b,SJ06,he,wrong,0.55,0.65,True,"[1, 0]",21361,"recall 0.55 · precision 0.65 · seq ✗ · valid · miss: canvas[0].capture.mode: expected '4', got '<missing>'; canvas[0].capture.format: expected '', got '<missing"
+gemma-3-12b,SJ06,en,partial,0.65,0.76,True,"[1, 0]",19040,"recall 0.65 · precision 0.76 · seq ✓ · valid · miss: canvas[0].capture.mode: expected '4', got '<missing>'; canvas[0].capture.format: expected '', got '<missing"
+gemma-3-12b,SJ07,he,wrong,0.56,0.71,True,[0],14830,"recall 0.56 · precision 0.71 · seq ✗ · valid · miss: canvas[0].capture.mode: expected '33', got '<missing>'; canvas[0].capture.format: expected '', got '<missin"
+gemma-3-12b,SJ07,en,partial,0.83,0.75,True,[0],11535,"recall 0.83 · precision 0.75 · seq ✗ · valid · miss: canvas[0].compiled.text_regex: expected '(?i)(?<!\\d)(\\d{3}-?\\d{3})(?!\\d)', got '(?i)(?<!\\\\d)(\\\\d{3}"
+gemma-3-12b,SJ08,he,wrong,0.42,0.56,True,"[2, 0]",17030,"recall 0.42 · precision 0.56 · seq ✗ · valid · miss: canvas[0].type: expected 'agent_transfer', got 'text'; canvas[0].agentKind: expected 'human', got '<missing"
+gemma-3-12b,SJ08,en,wrong,0.25,0.3,True,[0],8815,"recall 0.25 · precision 0.30 · seq ✗ · valid · miss: fileName: expected 'Human handoff', got 'Human Handoff'; canvas[0].type: expected 'agent_transfer', got 'te"
+gemma-3-12b,SJ09,he,correct,1.0,0.89,True,[0],10809,recall 1.00 · precision 0.89 · seq ✓ · valid
+gemma-3-12b,SJ09,en,correct,1.0,0.89,True,"[1, 0]",11244,recall 1.00 · precision 0.89 · seq ✓ · valid
+gemma-3-12b,SJ10,he,wrong,0.44,0.31,True,[0],14213,"recall 0.44 · precision 0.31 · seq ✗ · valid · miss: canvas[0].value: expected '^ORDER-[0-9]{5}$', got 'ORDER-'; canvas[0].matchMode: expected 'pattern', got 'e"
+gemma-3-12b,SJ10,en,partial,0.67,0.6,True,[0],9760,"recall 0.67 · precision 0.60 · seq ✓ · valid · miss: canvas[0].value: expected '^ORDER-[0-9]{5}$', got 'ORDER- followed by five digits'; canvas[0].matchMode: ex"
+Qwen3-4B-AWQ,SJ01,he,partial,0.8,0.8,False,"[1, 1]",6138,"recall 0.80 · precision 0.80 · seq ✗ · invalid: step 1 (text): side must be expect (rule 2) · miss: canvas[0].onFailure.action: expected 'stop', got '<missing>'"
+Qwen3-4B-AWQ,SJ01,en,partial,0.9,0.64,True,"[1, 0]",4717,"recall 0.90 · precision 0.64 · seq ✓ · valid · miss: canvas[0].onFailure.action: expected 'stop', got '<missing>'"
+Qwen3-4B-AWQ,SJ02,he,correct,1.0,0.83,True,[0],6117,recall 1.00 · precision 0.83 · seq ✓ · valid
+Qwen3-4B-AWQ,SJ02,en,partial,0.95,0.68,True,[0],4607,"recall 0.95 · precision 0.68 · seq ✓ · valid · miss: fileName: expected 'Billing path', got 'Billing menu'"
+Qwen3-4B-AWQ,SJ03,he,partial,1.0,0.74,True,[0],6562,recall 1.00 · precision 0.74 · seq ✓ · valid
+Qwen3-4B-AWQ,SJ03,en,partial,0.85,0.76,True,[0],3927,"recall 0.85 · precision 0.76 · seq ✗ · valid · miss: canvas[2].side: expected 'expect', got '<missing>'; canvas[2].type: expected 'text', got '<missing>'; canva"
+Qwen3-4B-AWQ,SJ04,he,partial,0.84,0.57,False,"[2, 2]",11252,recall 0.84 · precision 0.57 · seq ✗ · invalid: step 1 (text): side must be expect (rule 2); step 3 (text): side must be expect (rule 2) · miss: canvas[1].type:
+Qwen3-4B-AWQ,SJ04,en,partial,0.89,0.65,False,"[1, 1]",6354,"recall 0.89 · precision 0.65 · seq ✗ · invalid: step 1 (text): side must be expect (rule 2) · miss: canvas[1].type: expected 'input', got 'text'; canvas[2].matc"
+Qwen3-4B-AWQ,SJ05,he,partial,0.72,0.42,False,"[2, 2]",12802,"recall 0.72 · precision 0.42 · seq ✗ · invalid: step 1 (time): unknown type — allowed: ['agent_send_back', 'agent_transfer', 'button_select', 'buttons', 'card_e"
+Qwen3-4B-AWQ,SJ05,en,partial,0.83,0.62,False,"[1, 1]",8096,"recall 0.83 · precision 0.62 · seq ✗ · invalid: step 1 (text): side must be expect (rule 2) · miss: canvas[1].type: expected 'input', got 'text'; arrowData.2.ty"
+Qwen3-4B-AWQ,SJ06,he,partial,0.85,0.63,True,"[1, 0]",11843,"recall 0.85 · precision 0.63 · seq ✓ · valid · miss: canvas[0].senders: expected [], got '<missing>'; canvas[0].capture.format: expected '', got '<missing>'; ca"
+Qwen3-4B-AWQ,SJ06,en,partial,0.85,0.63,True,"[1, 0]",9900,"recall 0.85 · precision 0.63 · seq ✓ · valid · miss: canvas[0].capture.format: expected '', got '<missing>'; canvas[0].capture.regex: expected '', got '<missing"
+Qwen3-4B-AWQ,SJ07,he,partial,0.94,0.63,True,"[1, 0]",10839,"recall 0.94 · precision 0.63 · seq ✓ · valid · miss: canvas[0].compiled.text_regex: expected '(?i)(?<!\\d)(\\d{3}-?\\d{3})(?!\\d)', got '""(?i)(?<!\\\\d)(\\\\d{3"
+Qwen3-4B-AWQ,SJ07,en,partial,0.78,0.56,False,"[1, 1]",8398,recall 0.78 · precision 0.56 · seq ✓ · invalid: arrowData key '0' must be the position of a step below an arrow (1..1) · miss: canvas[0].capture.mode: expected 
+Qwen3-4B-AWQ,SJ08,he,correct,0.92,0.85,True,[0],7093,"recall 0.92 · precision 0.85 · seq ✓ · valid · miss: canvas[0].compiled.text_regex: expected 'Transferring\\s+you\\s+to\\s+agent\\s+(?<name>[^\\n.,!?;:]+)', got"
+Qwen3-4B-AWQ,SJ08,en,partial,0.92,0.55,False,"[1, 1]",9606,recall 0.92 · precision 0.55 · seq ✓ · invalid: arrowData key '0' must be the position of a step below an arrow (1..1) · miss: canvas[0].compiled.text_regex: ex
+Qwen3-4B-AWQ,SJ09,he,partial,0.78,0.41,True,"[1, 0]",7172,"recall 0.78 · precision 0.41 · seq ✗ · valid · miss: canvas[0].side: expected 'send', got 'expect'; canvas[0].type: expected 'input', got 'text' · no templateId"
+Qwen3-4B-AWQ,SJ09,en,partial,0.78,0.5,True,[0],3479,"recall 0.78 · precision 0.50 · seq ✗ · valid · miss: canvas[0].side: expected 'send', got 'expect'; canvas[0].type: expected 'input', got 'text' · no templateId"
+Qwen3-4B-AWQ,SJ10,he,partial,0.67,0.29,True,"[1, 0]",9000,"recall 0.67 · precision 0.29 · seq ✓ · valid · miss: canvas[0].value: expected '^ORDER-[0-9]{5}$', got 'ORDER-\\d{5}'; canvas[0].matchMode: expected 'pattern', "
+Qwen3-4B-AWQ,SJ10,en,partial,0.67,0.32,True,"[1, 0]",6468,"recall 0.67 · precision 0.32 · seq ✓ · valid · miss: canvas[0].value: expected '^ORDER-[0-9]{5}$', got 'ORDER- followed by five digits'; canvas[0].matchMode: ex"
+Qwen3-14B-AWQ,SJ01,he,correct,0.9,1.0,True,[0],7720,"recall 0.90 · precision 1.00 · seq ✓ · valid · miss: canvas[0].onFailure.action: expected 'stop', got '<missing>'"
+Qwen3-14B-AWQ,SJ01,en,correct,0.9,1.0,True,[0],5549,"recall 0.90 · precision 1.00 · seq ✓ · valid · miss: canvas[0].onFailure.action: expected 'stop', got '<missing>'"
+Qwen3-14B-AWQ,SJ02,he,correct,1.0,1.0,True,[0],11662,recall 1.00 · precision 1.00 · seq ✓ · valid
+Qwen3-14B-AWQ,SJ02,en,partial,0.8,0.94,True,[0],8257,"recall 0.80 · precision 0.94 · seq ✓ · valid · miss: fileName: expected 'Billing path', got '<missing>'; canvas[0].items[0].description: expected '', got '<miss"
+Qwen3-14B-AWQ,SJ03,he,partial,0.85,1.0,True,[0],9128,"recall 0.85 · precision 1.00 · seq ✓ · valid · miss: fileName: expected 'Decline appointment', got '<missing>'; canvas[0].buttons[0].description: expected '', g"
+Qwen3-14B-AWQ,SJ03,en,partial,0.65,0.73,False,"[1, 1]",13321,recall 0.65 · precision 0.73 · seq ✓ · invalid: step 1 (button_select): buttonId 'no' is not in the buttons above (rule 3) · miss: fileName: expected 'Decline a
+Qwen3-14B-AWQ,SJ04,he,correct,0.95,1.0,True,[0],10347,"recall 0.95 · precision 1.00 · seq ✓ · valid · miss: canvas[2].matchMode: expected 'contain', got '<missing>'"
+Qwen3-14B-AWQ,SJ04,en,partial,0.74,0.81,True,[0],8129,"recall 0.74 · precision 0.81 · seq ✓ · valid · miss: canvas[2].matchMode: expected 'contain', got '<missing>'; canvas[2].ttl.mins: expected 2, got '<missing>'; "
+Qwen3-14B-AWQ,SJ05,he,partial,0.89,1.0,True,[0],8830,"recall 0.89 · precision 1.00 · seq ✓ · valid · miss: arrowData.2.type: expected 'waitUntil', got '<missing>'; arrowData.2.maxSkips: expected 2, got '<missing>'"
+Qwen3-14B-AWQ,SJ05,en,wrong,0.5,0.44,True,[0],9159,"recall 0.50 · precision 0.44 · seq ✗ · valid · miss: canvas[1].value: expected 'Check', got 'Wait 5 seconds'; canvas[2].side: expected 'expect', got 'send'; can"
+Qwen3-14B-AWQ,SJ06,he,correct,0.9,0.95,True,"[1, 0]",14986,"recall 0.90 · precision 0.95 · seq ✓ · valid · miss: canvas[0].capture.format: expected '', got '<missing>'; canvas[0].compiled.text_regex: expected '(?i)(?<!\\"
+Qwen3-14B-AWQ,SJ06,en,wrong,0.45,0.62,True,"[1, 0]",11733,"recall 0.45 · precision 0.62 · seq ✓ · valid · miss: fileName: expected 'SMS fixture', got '<missing>'; canvas[0].senders: expected [], got '<missing>'; canvas["
+Qwen3-14B-AWQ,SJ07,he,wrong,0.5,0.75,True,[0],9874,"recall 0.50 · precision 0.75 · seq ✓ · valid · miss: canvas[0].capture.format: expected '', got '123-456'; canvas[0].capture.regex: expected '', got '<missing>'"
+Qwen3-14B-AWQ,SJ07,en,wrong,0.33,0.75,True,[0],8065,"recall 0.33 · precision 0.75 · seq ✓ · valid · miss: canvas[0].senders: expected [], got '<missing>'; canvas[0].subjects: expected [], got '<missing>'; canvas[0"
+Qwen3-14B-AWQ,SJ08,he,partial,0.67,0.73,True,[0],10534,"recall 0.67 · precision 0.73 · seq ✓ · valid · miss: canvas[0].match.mode: expected 'format', got '<missing>'; canvas[0].match.format: expected 'Transferring yo"
+Qwen3-14B-AWQ,SJ08,en,partial,0.67,0.8,True,"[1, 0]",11213,"recall 0.67 · precision 0.80 · seq ✓ · valid · miss: canvas[0].match.mode: expected 'format', got '<missing>'; canvas[0].match.format: expected 'Transferring yo"
+Qwen3-14B-AWQ,SJ09,he,partial,0.78,0.5,True,[0],7999,"recall 0.78 · precision 0.50 · seq ✗ · valid · miss: canvas[0].side: expected 'send', got 'expect'; canvas[0].type: expected 'input', got 'text' · no templateId"
+Qwen3-14B-AWQ,SJ09,en,partial,0.78,0.5,True,[0],6915,"recall 0.78 · precision 0.50 · seq ✗ · valid · miss: canvas[0].side: expected 'send', got 'expect'; canvas[0].type: expected 'input', got 'text' · no templateId"
+Qwen3-14B-AWQ,SJ10,he,partial,0.67,0.46,True,[0],8306,"recall 0.67 · precision 0.46 · seq ✓ · valid · miss: canvas[0].value: expected '^ORDER-[0-9]{5}$', got 'ORDER-\\d{5}'; canvas[0].matchMode: expected 'pattern', "
+Qwen3-14B-AWQ,SJ10,en,wrong,0.56,0.62,True,[0],6627,"recall 0.56 · precision 0.62 · seq ✓ · valid · miss: fileName: expected 'Order reference', got '<missing>'; canvas[0].value: expected '^ORDER-[0-9]{5}$', got 'O"
