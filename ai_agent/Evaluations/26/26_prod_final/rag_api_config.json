@@ -1272,27 +1272,49 @@
     }
   },
   "regex_ai": {
-    "service": "qwen-api",
-    "model": "Qwen/Qwen3-4B-AWQ",
+    "service": "llm",
+    "model": "gaunernst/gemma-3-12b-it-qat-compressed-tensors",
     "endpoint": "/v1/chat/completions",
     "temperature": 0.0,
     "max_tokens": 512,
     "response_format": "json_schema \"conditions\" = compiler.SCHEMA (strict)",
-    "rules": "RULES unchanged",
-    "rules_suffix": null,
-    "guard": null,
-    "remove": [],
+    "rules": "RULES (services/regex_ai/rules.py, unchanged) + rules_suffix",
+    "rules_suffix": "\n\n==================================================\n19. VALUES COME ONLY FROM THE REQUEST\n==================================================\n\nThe examples in these instructions are illustrations only.\nNEVER copy a value from an example.\nEvery value you output must be written in the user's requirement.\nIf the user did not quote a value, take it from the user's words exactly as written.\n",
+    "guard": {
+      "values_must_appear_in_request": true,
+      "retries": 1,
+      "drop_unrequested_space": "type space / whitespace-only value / edge spaces, unless the request has a word from i18n regexWordSpace",
+      "alternatives_selfcheck": "\"X\", \"Y\" <regexWordOr> \"Z\" → every quoted value must match, else retry",
+      "words_from_i18n": {
+        "namespace": "regex",
+        "keys": [
+          "regexWordSpace",
+          "regexWordOr"
+        ],
+        "split": "/",
+        "langs": [
+          "en",
+          "he",
+          "ar",
+          "ru"
+        ]
+      },
+      "retry_message": "These values are not written in my requirement: {values}. Use only values from my requirement. Return the JSON again."
+    },
+    "remove": [
+      "chat_template_kwargs.enable_thinking (Qwen only)"
+    ],
     "compiler": "normalize_dsl → compile_condition (unchanged)",
     "results": {
       "cases": 20,
       "rules_as_is": 19,
-      "rules_gemma_guard": 18,
-      "retries": 0,
-      "ms_median": 2064,
+      "rules_gemma_guard": 20,
+      "retries": 1,
+      "ms_median": 2249,
       "wizard_cases": 8,
       "wizard_regex_ai": 8,
       "wizard_direct": 6,
-      "on_gemma": false
+      "on_gemma": true
     }
   },
   "services": {
@@ -1304,7 +1326,8 @@
         "answers",
         "translation",
         "json",
-        "wizard pattern"
+        "wizard pattern",
+        "regex_ai"
       ]
     },
     "rerank": {
@@ -1322,11 +1345,6 @@
     },
     "indexer": {
       "gpu": false
-    },
-    "qwen-api": {
-      "model": "Qwen/Qwen3-4B-AWQ",
-      "gpu_memory_utilization": 0.2,
-      "warning": "does not fit on L4 next to llm 0.55 + rerank 0.25"
     },
     "measured": {
       "gpu": "NVIDIA L4",
