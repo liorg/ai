@@ -1,0 +1,13 @@
+﻿variant,repo,official,note,rev,load_s,weights_gib,gpu_mib,sanity_modes,sanity,pairs,pairs_per_s,pearson,spearman,mad,max_diff,flip@0.2,flip@0.35,flip@0.95,decisions_ok,hit1,hit5,no_info_blocked,decisions_changed,top1_changed,blocked_changed,p50@1,p50@4,p50@8,qps@8,status
+vllm-bf16,Qwen/Qwen3-Reranker-4B,True,"ייחוס, בלי דחיסה",22e683669bc0f0bd69640a1354a6d0aebcfeede5,33.0,7.56,11499.0,"{'classify_ids': {'mad': 0.0501, 'max': 0.5825, 'spearman': 0.978, 'sample': [[0.0, 0.0], [0.006, 0.003], [0.183, 0.073], [0.888, 0.699]]}}","{'mad': 0.05, 'max': 0.5824, 'spearman': 0.9787, 'sample': [[0.0, 0.0], [0.006, 0.003], [0.19, 0.073], [0.889, 0.699]]}",24532.0,30.0,0.9633,0.9759,0.0539,0.9455,1439.0,1427.0,914.0,0.988,0.538,0.917,6/9,4.0,186.0,5.0,1.566,6.009,12.143,0.64,ok
+vllm-fp8,Qwen/Qwen3-Reranker-4B,True,FP8 בזמן הטעינה,22e683669bc0f0bd69640a1354a6d0aebcfeede5,63.0,4.34,7861.0,,"{'mad': 0.0472, 'max': 0.3254, 'spearman': 0.9732, 'sample': [[0.0, 0.0], [0.005, 0.003], [0.118, 0.073], [0.876, 0.699]]}",24532.0,74.4,0.9625,0.9747,0.0526,0.9202,1474.0,1437.0,773.0,0.986,0.574,0.921,7/9,5.0,172.0,6.0,0.656,2.387,4.905,1.57,ok
+vllm-bnb4,Qwen/Qwen3-Reranker-4B,True,NF4 בזמן הטעינה — כמו היום,,,,,,,,,,,,,,,,,,,,,,,,,,,"RuntimeError: השרת נעצר:
+sformers modules configuration.
+[0;36m(APIServer pid=6744)[0;0m [32mINFO[0m [90m12-28 19:05:59[0m [90m[model.py:2479][0m Using max model len 2048
+Traceback (most recent call last):
+  File ""/root/retrieval_lab_local/vllm_env/bin/vllm"", line 10, in <module>
+    sys.exit(main())
+    "
+fp8-dynamic,DCC-BS/Qwen3-Reranker-4B-FP8-Dynamic,False,W8A8 דחוס מראש,d8c73748705813c7ef6a3f69440e8d589db4164f,87.0,4.18,7807.0,,"{'mad': 0.0654, 'max': 0.5616, 'spearman': 0.9732, 'sample': [[0.0, 0.0], [0.003, 0.003], [0.203, 0.073], [0.906, 0.699]]}",24532.0,74.5,0.9613,0.9737,0.0534,0.9205,1443.0,1421.0,836.0,0.989,0.538,0.912,9/9,2.0,200.0,3.0,0.655,2.419,4.879,1.58,ok
+gptq-w4a16,boboliu/Qwen3-Reranker-4B-W4A16-G128,False,GPTQ 4 ביט (כיול גם על T2Ranking),84d3701aa6a3a7e581389c666ec340f91e7936c6,72.0,2.49,6127.0,,"{'mad': 0.0591, 'max': 0.3062, 'spearman': 0.982, 'sample': [[0.0, 0.0], [0.003, 0.003], [0.345, 0.073], [0.898, 0.699]]}",24532.0,49.1,0.9561,0.9684,0.0578,0.8574,1634.0,1530.0,825.0,0.988,0.547,0.92,6/9,4.0,184.0,6.0,0.972,3.612,7.41,1.04,ok
+awq-int4,drawais/Qwen3-Reranker-4B-AWQ-INT4,False,AWQ 4 ביט,9be08773edc9daf243846e2e92cf45f3dd451930,63.0,2.49,6127.0,,"{'mad': 0.0732, 'max': 0.3468, 'spearman': 0.912, 'sample': [[0.0, 0.0], [0.005, 0.003], [0.139, 0.073], [0.883, 0.699]]}",24532.0,49.1,0.9381,0.9562,0.0693,0.8984,2019.0,1861.0,882.0,0.985,0.564,0.914,6/9,9.0,244.0,12.0,0.971,3.615,7.418,1.04,ok

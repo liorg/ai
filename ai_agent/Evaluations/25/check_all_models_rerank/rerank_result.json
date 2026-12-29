@@ -1,0 +1,415 @@
+{
+  "embed": {
+    "cosine_min": 0.99997,
+    "cosine_mean": 1.0,
+    "same_top_set": "1001/1023",
+    "same_top_order": "859/1023",
+    "decisions_changed": 0,
+    "hit1": 0.552,
+    "hit5": 0.906,
+    "no_info_blocked": "9/9",
+    "speed": {
+      "gpu": {
+        "1": {
+          "p50_ms": 18.6,
+          "p95_ms": 21.8
+        },
+        "4": {
+          "p50_ms": 144.8,
+          "p95_ms": 180.9
+        },
+        "8": {
+          "p50_ms": 490.3,
+          "p95_ms": 626.5
+        }
+      },
+      "cpu": {
+        "1": {
+          "p50_ms": 176.4,
+          "p95_ms": 232.3
+        },
+        "4": {
+          "p50_ms": 1399.4,
+          "p95_ms": 2014.4
+        },
+        "8": {
+          "p50_ms": 5000.0,
+          "p95_ms": 6182.5
+        }
+      }
+    },
+    "threads": 8,
+    "cpu_ok": false
+  },
+  "vllm": "0.36.0",
+  "mode": "classify_ids",
+  "nf4": {
+    "decisions_ok": 0.992,
+    "hit1": 0.552,
+    "hit5": 0.906,
+    "no_info_blocked": "9/9",
+    "speed": {
+      "1": {
+        "p50": 4.054,
+        "p95": 4.3,
+        "q_per_s": 0.25
+      },
+      "4": {
+        "p50": 15.614,
+        "p95": 27.347,
+        "q_per_s": 0.25
+      },
+      "8": {
+        "p50": 31.468,
+        "p95": 34.075,
+        "q_per_s": 0.25
+      }
+    }
+  },
+  "variants": [
+    {
+      "variant": "vllm-bf16",
+      "repo": "Qwen/Qwen3-Reranker-4B",
+      "official": true,
+      "note": "ייחוס, בלי דחיסה",
+      "rev": "22e683669bc0f0bd69640a1354a6d0aebcfeede5",
+      "load_s": 33.0,
+      "weights_gib": 7.56,
+      "gpu_mib": 11499.0,
+      "sanity_modes": {
+        "classify_ids": {
+          "mad": 0.0501,
+          "max": 0.5825,
+          "spearman": 0.978,
+          "sample": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.006,
+              0.003
+            ],
+            [
+              0.183,
+              0.073
+            ],
+            [
+              0.888,
+              0.699
+            ]
+          ]
+        }
+      },
+      "sanity": {
+        "mad": 0.05,
+        "max": 0.5824,
+        "spearman": 0.9787,
+        "sample": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.006,
+            0.003
+          ],
+          [
+            0.19,
+            0.073
+          ],
+          [
+            0.889,
+            0.699
+          ]
+        ]
+      },
+      "pairs": 24532.0,
+      "pairs_per_s": 30.0,
+      "pearson": 0.9633,
+      "spearman": 0.9759,
+      "mad": 0.0539,
+      "max_diff": 0.9455,
+      "flip@0.2": 1439.0,
+      "flip@0.35": 1427.0,
+      "flip@0.95": 914.0,
+      "decisions_ok": 0.988,
+      "hit1": 0.538,
+      "hit5": 0.917,
+      "no_info_blocked": "6/9",
+      "decisions_changed": 4.0,
+      "top1_changed": 186.0,
+      "blocked_changed": 5.0,
+      "p50@1": 1.566,
+      "p50@4": 6.009,
+      "p50@8": 12.143,
+      "qps@8": 0.64,
+      "status": "ok"
+    },
+    {
+      "variant": "vllm-fp8",
+      "repo": "Qwen/Qwen3-Reranker-4B",
+      "official": true,
+      "note": "FP8 בזמן הטעינה",
+      "rev": "22e683669bc0f0bd69640a1354a6d0aebcfeede5",
+      "load_s": 63.0,
+      "weights_gib": 4.34,
+      "gpu_mib": 7861.0,
+      "sanity_modes": null,
+      "sanity": {
+        "mad": 0.0472,
+        "max": 0.3254,
+        "spearman": 0.9732,
+        "sample": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.005,
+            0.003
+          ],
+          [
+            0.118,
+            0.073
+          ],
+          [
+            0.876,
+            0.699
+          ]
+        ]
+      },
+      "pairs": 24532.0,
+      "pairs_per_s": 74.4,
+      "pearson": 0.9625,
+      "spearman": 0.9747,
+      "mad": 0.0526,
+      "max_diff": 0.9202,
+      "flip@0.2": 1474.0,
+      "flip@0.35": 1437.0,
+      "flip@0.95": 773.0,
+      "decisions_ok": 0.986,
+      "hit1": 0.574,
+      "hit5": 0.921,
+      "no_info_blocked": "7/9",
+      "decisions_changed": 5.0,
+      "top1_changed": 172.0,
+      "blocked_changed": 6.0,
+      "p50@1": 0.656,
+      "p50@4": 2.387,
+      "p50@8": 4.905,
+      "qps@8": 1.57,
+      "status": "ok"
+    },
+    {
+      "variant": "vllm-bnb4",
+      "repo": "Qwen/Qwen3-Reranker-4B",
+      "official": true,
+      "note": "NF4 בזמן הטעינה — כמו היום",
+      "rev": null,
+      "load_s": null,
+      "weights_gib": null,
+      "gpu_mib": null,
+      "sanity_modes": null,
+      "sanity": null,
+      "pairs": null,
+      "pairs_per_s": null,
+      "pearson": null,
+      "spearman": null,
+      "mad": null,
+      "max_diff": null,
+      "flip@0.2": null,
+      "flip@0.35": null,
+      "flip@0.95": null,
+      "decisions_ok": null,
+      "hit1": null,
+      "hit5": null,
+      "no_info_blocked": null,
+      "decisions_changed": null,
+      "top1_changed": null,
+      "blocked_changed": null,
+      "p50@1": null,
+      "p50@4": null,
+      "p50@8": null,
+      "qps@8": null,
+      "status": "RuntimeError: השרת נעצר:\nsformers modules configuration.\n\u001b[0;36m(APIServer pid=6744)\u001b[0;0m \u001b[32mINFO\u001b[0m \u001b[90m12-28 19:05:59\u001b[0m \u001b[90m[model.py:2479]\u001b[0m Using max model len 2048\nTraceback (most recent call last):\n  File \"/root/retrieval_lab_local/vllm_env/bin/vllm\", line 10, in <module>\n    sys.exit(main())\n    "
+    },
+    {
+      "variant": "fp8-dynamic",
+      "repo": "DCC-BS/Qwen3-Reranker-4B-FP8-Dynamic",
+      "official": false,
+      "note": "W8A8 דחוס מראש",
+      "rev": "d8c73748705813c7ef6a3f69440e8d589db4164f",
+      "load_s": 87.0,
+      "weights_gib": 4.18,
+      "gpu_mib": 7807.0,
+      "sanity_modes": null,
+      "sanity": {
+        "mad": 0.0654,
+        "max": 0.5616,
+        "spearman": 0.9732,
+        "sample": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.003,
+            0.003
+          ],
+          [
+            0.203,
+            0.073
+          ],
+          [
+            0.906,
+            0.699
+          ]
+        ]
+      },
+      "pairs": 24532.0,
+      "pairs_per_s": 74.5,
+      "pearson": 0.9613,
+      "spearman": 0.9737,
+      "mad": 0.0534,
+      "max_diff": 0.9205,
+      "flip@0.2": 1443.0,
+      "flip@0.35": 1421.0,
+      "flip@0.95": 836.0,
+      "decisions_ok": 0.989,
+      "hit1": 0.538,
+      "hit5": 0.912,
+      "no_info_blocked": "9/9",
+      "decisions_changed": 2.0,
+      "top1_changed": 200.0,
+      "blocked_changed": 3.0,
+      "p50@1": 0.655,
+      "p50@4": 2.419,
+      "p50@8": 4.879,
+      "qps@8": 1.58,
+      "status": "ok"
+    },
+    {
+      "variant": "gptq-w4a16",
+      "repo": "boboliu/Qwen3-Reranker-4B-W4A16-G128",
+      "official": false,
+      "note": "GPTQ 4 ביט (כיול גם על T2Ranking)",
+      "rev": "84d3701aa6a3a7e581389c666ec340f91e7936c6",
+      "load_s": 72.0,
+      "weights_gib": 2.49,
+      "gpu_mib": 6127.0,
+      "sanity_modes": null,
+      "sanity": {
+        "mad": 0.0591,
+        "max": 0.3062,
+        "spearman": 0.982,
+        "sample": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.003,
+            0.003
+          ],
+          [
+            0.345,
+            0.073
+          ],
+          [
+            0.898,
+            0.699
+          ]
+        ]
+      },
+      "pairs": 24532.0,
+      "pairs_per_s": 49.1,
+      "pearson": 0.9561,
+      "spearman": 0.9684,
+      "mad": 0.0578,
+      "max_diff": 0.8574,
+      "flip@0.2": 1634.0,
+      "flip@0.35": 1530.0,
+      "flip@0.95": 825.0,
+      "decisions_ok": 0.988,
+      "hit1": 0.547,
+      "hit5": 0.92,
+      "no_info_blocked": "6/9",
+      "decisions_changed": 4.0,
+      "top1_changed": 184.0,
+      "blocked_changed": 6.0,
+      "p50@1": 0.972,
+      "p50@4": 3.612,
+      "p50@8": 7.41,
+      "qps@8": 1.04,
+      "status": "ok"
+    },
+    {
+      "variant": "awq-int4",
+      "repo": "drawais/Qwen3-Reranker-4B-AWQ-INT4",
+      "official": false,
+      "note": "AWQ 4 ביט",
+      "rev": "9be08773edc9daf243846e2e92cf45f3dd451930",
+      "load_s": 63.0,
+      "weights_gib": 2.49,
+      "gpu_mib": 6127.0,
+      "sanity_modes": null,
+      "sanity": {
+        "mad": 0.0732,
+        "max": 0.3468,
+        "spearman": 0.912,
+        "sample": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.005,
+            0.003
+          ],
+          [
+            0.139,
+            0.073
+          ],
+          [
+            0.883,
+            0.699
+          ]
+        ]
+      },
+      "pairs": 24532.0,
+      "pairs_per_s": 49.1,
+      "pearson": 0.9381,
+      "spearman": 0.9562,
+      "mad": 0.0693,
+      "max_diff": 0.8984,
+      "flip@0.2": 2019.0,
+      "flip@0.35": 1861.0,
+      "flip@0.95": 882.0,
+      "decisions_ok": 0.985,
+      "hit1": 0.564,
+      "hit5": 0.914,
+      "no_info_blocked": "6/9",
+      "decisions_changed": 9.0,
+      "top1_changed": 244.0,
+      "blocked_changed": 12.0,
+      "p50@1": 0.971,
+      "p50@4": 3.615,
+      "p50@8": 7.418,
+      "qps@8": 1.04,
+      "status": "ok"
+    }
+  ],
+  "pick": {
+    "variant": "fp8-dynamic",
+    "repo": "DCC-BS/Qwen3-Reranker-4B-FP8-Dynamic",
+    "revision": "d8c73748705813c7ef6a3f69440e8d589db4164f",
+    "weights_gib": 4.18,
+    "l4_util": 0.25,
+    "endpoint": "/classify",
+    "request": {
+      "input": "RR_PREFIX + body + RR_SUFFIX"
+    },
+    "serve": "vllm serve DCC-BS/Qwen3-Reranker-4B-FP8-Dynamic --revision d8c73748705813c7ef6a3f69440e8d589db4164f --served-model-name rerank --runner pooling --hf-overrides '{\"architectures\":[\"Qwen3ForSequenceClassification\"],\"classifier_from_token\":[\"no\",\"yes\"],\"is_original_qwen3_reranker\":true}' --max-model-len 2048 --gpu-memory-utilization 0.25"
+  }
+}
