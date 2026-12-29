@@ -1,0 +1,9 @@
+﻿desc,direct,direct_rx,regex_ai,regex_ai_rx,ms_direct,ms_regex_ai,failed
+Exactly ORDER- followed by five digits,True,^ORDER-\d{5}$,True,^ORDER-[0-9]{5}$,314,3011,
+בדיוק 6 ספרות,True,^\d{6}$,True,^[0-9]{6}$,253,1907,
+"מתחיל במילה קוד, רווח ואז 4 ספרות",True,^קוד\s\d{4}$,True,^קוד\s+[0-9]{4}(?![0-9]),443,4118,
+yes or no only,True,^\byes\b$|^no$,True,^(?:yes|no)$,389,1299,
+contains the word confirmed,True,^.*confirmed.*$,True,^(?=[\s\S]*confirmed),253,1908,
+"ההודעה מכילה ""אושר"" ולא מכילה ""בוטל""",False,^.*אושר.*$,True,^(?![\s\S]*בוטל)(?=[\s\S]*אושר),306,3128,
+Starts with Hello,False,^Hello$,True,^Hello,184,1983,
+"5 ספרות, מקף ואז 2 אותיות",True,^\d{5}-\w{2}$,True,^[0-9]{5}-[A-Za-zא-תء-يА-яЁё]{2}$,409,3965,

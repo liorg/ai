@@ -1,0 +1,21 @@
+﻿id,lang,verdict,recall,precision,valid,questions,todo,problem,why
+SJ01,he,correct,1.0,1.0,True,15,[],,recall 1.00 · precision 1.00 · seq ✓ · valid
+SJ01,en,correct,1.0,1.0,True,15,[],,recall 1.00 · precision 1.00 · seq ✓ · valid
+SJ02,he,correct,1.0,1.0,True,16,[],,recall 1.00 · precision 1.00 · seq ✓ · valid
+SJ02,en,correct,1.0,1.0,True,16,[],,recall 1.00 · precision 1.00 · seq ✓ · valid
+SJ03,he,correct,1.0,1.0,True,16,[],,recall 1.00 · precision 1.00 · seq ✓ · valid
+SJ03,en,correct,1.0,1.0,True,16,[],,recall 1.00 · precision 1.00 · seq ✓ · valid
+SJ04,he,correct,1.0,1.0,True,20,[],,recall 1.00 · precision 1.00 · seq ✓ · valid
+SJ04,en,correct,1.0,1.0,True,20,[],,recall 1.00 · precision 1.00 · seq ✓ · valid
+SJ05,he,correct,1.0,1.0,True,20,[],,recall 1.00 · precision 1.00 · seq ✓ · valid
+SJ05,en,correct,1.0,1.0,True,20,[],,recall 1.00 · precision 1.00 · seq ✓ · valid
+SJ06,he,correct,1.0,1.0,True,14,[],,recall 1.00 · precision 1.00 · seq ✓ · valid
+SJ06,en,correct,1.0,1.0,True,14,[],,recall 1.00 · precision 1.00 · seq ✓ · valid
+SJ07,he,correct,1.0,1.0,True,10,[],,recall 1.00 · precision 1.00 · seq ✓ · valid
+SJ07,en,correct,1.0,1.0,True,10,[],,recall 1.00 · precision 1.00 · seq ✓ · valid
+SJ08,he,correct,1.0,1.0,True,13,[],,recall 1.00 · precision 1.00 · seq ✓ · valid
+SJ08,en,correct,1.0,1.0,True,13,[],,recall 1.00 · precision 1.00 · seq ✓ · valid
+SJ09,he,correct,1.0,1.0,True,10,['guideWizWarnTemplate'],,recall 1.00 · precision 1.00 · seq ✓ · valid
+SJ09,en,correct,1.0,1.0,True,10,['guideWizWarnTemplate'],,recall 1.00 · precision 1.00 · seq ✓ · valid
+SJ10,he,partial,0.89,0.89,True,11,['guideWizWarnCode'],,"recall 0.89 · precision 0.89 · seq ✓ · valid · miss: canvas[1].code: expected 'export default async function (payload: ScenarioPayload) {\n  return { success: true, selectedValue: ""Reference: "" + payl"
+SJ10,en,partial,0.89,0.89,True,11,['guideWizWarnCode'],,"recall 0.89 · precision 0.89 · seq ✓ · valid · miss: canvas[1].code: expected 'export default async function (payload: ScenarioPayload) {\n  return { success: true, selectedValue: ""Reference: "" + payl"
